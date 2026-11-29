@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261129-546e67dd4b",
+    "topic": "科学",
+    "title": "图书作者指控英伟达做种盗版电子书",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86020",
+    "date": "2026-11-29",
+    "publishedDate": "2026-11-29",
+    "lengthCategory": "short",
+    "durationSec": 50,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，图书作者指控英伟达做种盗版电子书。图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261129-546e67dd4b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261129-546e67dd4b.mp3"
+    }
+  },
+  {
+    "id": "daily-20261129-55eb4bee83",
+    "topic": "科学",
+    "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86019",
+    "date": "2026-11-29",
+    "publishedDate": "2026-11-29",
+    "lengthCategory": "medium",
+    "durationSec": 80,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“前沿 AI 实验室可能找到了 RSA 的弱点”的新进展。具体是怎么回事呢？原来，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261129-55eb4bee83.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261129-55eb4bee83.mp3"
+    }
+  },
+  {
     "id": "daily-20261128-01ec354ffe",
     "topic": "科学",
     "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-c4adfb6d10.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-c4adfb6d10.mp3"
-    }
-  },
-  {
-    "id": "daily-20261125-71363bc73f",
-    "topic": "科学",
-    "title": "基因工程烟草能用于高效合成抗癌药",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85981",
-    "date": "2026-11-25",
-    "publishedDate": "2026-11-25",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，基因工程烟草能用于高效合成抗癌药。紫杉醇（paclitaxel）是临床上应用最广泛的化疗药物之一，被大量用于治疗乳腺癌、卵巢癌和肺癌等多种恶性肿瘤。然而这种救命药最初提取自太平洋红豆杉的树皮，天然含量极低。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261125-71363bc73f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261125-71363bc73f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261125-64da9ece60",
-    "topic": "科学",
-    "title": "神舟二十四号计划 25 日 8 时发射",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85977",
-    "date": "2026-11-25",
-    "publishedDate": "2026-11-25",
-    "lengthCategory": "medium",
-    "durationSec": 89,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“神舟二十四号计划 25 日 8 时发射”的新进展。具体是怎么回事呢？原来，中国载人航天工程办公室星期二（11月24日）宣布，神舟二十四号计划于星期三（11月25日）早上8时18分发射。航天员乘组由汤洪波（指令长）、武毅以及巴基斯坦航天员穆罕默德·齐尚·阿里（载荷专家）组成。其中巴基斯坦航天员穆罕默德·齐尚·阿里（Muhammad Zeeshan Ali）将成为首位到访中国天宫空间站的外籍航天员，执行短期任务后将随神舟二十三号乘组返回地球。航天员汤洪波执行过神舟十二号、神舟十七号载人飞行任务。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261125-64da9ece60.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261125-64da9ece60.mp3"
     }
   },
   {

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-28T17:03:09.194440+00:00",
+  "builtAt": "2026-11-29T03:13:06.852122+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,27 +8,60 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261114-1cbd2bca9b",
-    "daily-20261125-fe02521d12",
-    "daily-20261117-afd4e721f2",
-    "daily-20261117-f170088113",
-    "daily-20261126-91374f1def",
-    "daily-20261121-13c3774efe",
-    "daily-20261121-f025afeb57",
-    "daily-20261123-82c4c0f6e8",
-    "daily-20261128-0830969252",
-    "daily-20261128-01ec354ffe",
-    "daily-20261120-63dbb453e5",
-    "daily-20261118-49c56cb191",
-    "daily-20261122-8e4de45f3a",
-    "daily-20261116-e15cdaf632",
-    "daily-20261122-b05e0b3ce5",
-    "daily-20261124-23e31b5322",
-    "daily-20261120-d52fe17139",
-    "daily-20261123-6f1ac1be76",
-    "daily-20261120-cced664dad"
+    "daily-20261122-755196a364",
+    "daily-20261123-fb014a1e7e",
+    "daily-20261121-2aa33f0a58",
+    "daily-20261121-3539869953",
+    "daily-20261114-96900f78b2",
+    "daily-20261127-c08efae596",
+    "daily-20261120-9115d4a0e3",
+    "daily-20261124-e75a87b1c5",
+    "daily-20261129-55eb4bee83",
+    "daily-20261126-397544c32c",
+    "daily-20261123-d1e96f4988",
+    "daily-20261123-5db93cc56e",
+    "daily-20261118-ce0abca3bd",
+    "daily-20261119-1b9ca0bf70",
+    "daily-20261118-dda1d187ca",
+    "daily-20261123-0ac3b8d6d8"
   ],
   "stories": [
+    {
+      "id": "daily-20261129-546e67dd4b",
+      "topic": "科学",
+      "title": "图书作者指控英伟达做种盗版电子书",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "date": "2026-11-29",
+      "publishedDate": "2026-11-29",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，图书作者指控英伟达做种盗版电子书。图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 50,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261129-546e67dd4b.mp3",
+        "male": "./audio/clips/male/daily-20261129-546e67dd4b.mp3"
+      },
+      "updatedAt": "2026-11-29T03:12:03.731783+00:00"
+    },
+    {
+      "id": "daily-20261129-55eb4bee83",
+      "topic": "科学",
+      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86019",
+      "date": "2026-11-29",
+      "publishedDate": "2026-11-29",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“前沿 AI 实验室可能找到了 RSA 的弱点”的新进展。具体是怎么回事呢？原来，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+      "durationSec": 80,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261129-55eb4bee83.mp3",
+        "male": "./audio/clips/male/daily-20261129-55eb4bee83.mp3"
+      },
+      "updatedAt": "2026-11-29T03:12:12.621181+00:00"
+    },
     {
       "id": "daily-20261128-01ec354ffe",
       "topic": "科学",
@@ -37,7 +70,7 @@
       "url": "https://www.solidot.org/story?sid=86015",
       "date": "2026-11-28",
       "publishedDate": "2026-11-28",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，Kimi 向科学家提供最高 2 万美元 API 免费额度。Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 47,
@@ -55,7 +88,7 @@
       "url": "https://www.solidot.org/story?sid=86009",
       "date": "2026-11-28",
       "publishedDate": "2026-11-28",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“旅行者 1 号发回无法解读的信息”的新进展。具体是怎么回事呢？原来，北京时间 11 月 18 日 18 时 16 分 07 秒，旅行者 1 号与地球的距离达到约 259 亿公里，相当于光在真空中传播 24 小时的距离，也就是一光日。但与此同时旅行者 1 号出现了技术故障，给这一里程碑时刻蒙上了一层阴影。11 月 14 日旅行者 1 号发回的信号缺乏帧同步信息，意味着 NASA 无法解读接收到的科学数据或工程数据。遥测数据的缺乏让任务控制人员无法监测其运行状态，也无法获取其在星际空间收集到的测量结果。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
       "durationSec": 88,
@@ -73,7 +106,7 @@
       "url": "https://www.solidot.org/story?sid=86018",
       "date": "2026-11-28",
       "publishedDate": "2026-11-28",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。根据Solidot 奇客科学的最新分享，能在PC上启动的 Lisp machine 仅 7KB 还带个打方块。Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 57,
@@ -984,24 +1017,6 @@
       "updatedAt": "2026-11-23T03:01:29.437371+00:00"
     },
     {
-      "id": "daily-20261123-2f795dcf53",
-      "topic": "科学",
-      "title": "爱因斯坦的相对论刚刚颠覆了化学的基本规则",
-      "source": "ScienceDaily Matter & Energy",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
-      "date": "2026-11-23",
-      "publishedDate": "2026-11-23",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily Matter & Energy报道了一条关于“爱因斯坦的相对论刚刚颠覆了化学的基本规则”的新进展。具体是怎么回事呢？原来，布朗大学的一项令人惊讶的发现正在挑战化学教科书中最基本的解释之一。研究人员发现了直接证据，表明爱因斯坦的相对论改变了重原子形成三键的方式，导致通常不同类型的化学键混合在一起。这一突破证实了几十年前的预测，并表明传统的化学规则并不完全适用于铋等重元素。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-      "durationSec": 74,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261123-2f795dcf53.mp3",
-        "male": "./audio/clips/male/daily-20261123-2f795dcf53.mp3"
-      },
-      "updatedAt": "2026-11-23T03:01:30.244563+00:00"
-    },
-    {
       "id": "daily-20261123-fb014a1e7e",
       "topic": "科技",
       "title": "星际太阳帆在75%光速时遇到奇怪问题",
@@ -1126,24 +1141,6 @@
         "male": "./audio/clips/male/daily-20261123-0ac3b8d6d8.mp3"
       },
       "updatedAt": "2026-11-23T20:25:15.475446+00:00"
-    },
-    {
-      "id": "daily-20261122-0cffe0f044",
-      "topic": "科学",
-      "title": "人类免疫系统衰老在 40 岁和 60 岁后会加速",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85954",
-      "date": "2026-11-22",
-      "publishedDate": "2026-11-22",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，人类免疫系统衰老在 40 岁和 60 岁后会加速。生死之旅从来不是平坦的。人体的衰老会呈现突然的跳跃加速，科学家正试图弄清楚衰老加速在细胞层面是何时发生的。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 41,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261122-0cffe0f044.mp3",
-        "male": "./audio/clips/male/daily-20261122-0cffe0f044.mp3"
-      },
-      "updatedAt": "2026-11-22T02:34:26.010360+00:00"
     },
     {
       "id": "daily-20261122-fa6a07c6e9",
