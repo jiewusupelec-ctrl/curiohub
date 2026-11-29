@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T03:13:06.852122+00:00",
+  "builtAt": "2026-11-29T17:02:47.771551+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,22 +8,23 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261122-755196a364",
-    "daily-20261123-fb014a1e7e",
-    "daily-20261121-2aa33f0a58",
-    "daily-20261121-3539869953",
-    "daily-20261114-96900f78b2",
-    "daily-20261127-c08efae596",
-    "daily-20261120-9115d4a0e3",
-    "daily-20261124-e75a87b1c5",
-    "daily-20261129-55eb4bee83",
-    "daily-20261126-397544c32c",
-    "daily-20261123-d1e96f4988",
-    "daily-20261123-5db93cc56e",
-    "daily-20261118-ce0abca3bd",
-    "daily-20261119-1b9ca0bf70",
-    "daily-20261118-dda1d187ca",
-    "daily-20261123-0ac3b8d6d8"
+    "daily-20261126-20ed4c2ea0",
+    "daily-20261118-7caf86df74",
+    "daily-20261117-c718faf160",
+    "daily-20261121-e9c9aa2f21",
+    "daily-20261116-48082d7653",
+    "daily-20261120-93aa0cf86e",
+    "daily-20261126-f340aa54b5",
+    "daily-20261121-3056a00ebe",
+    "daily-20261129-546e67dd4b",
+    "daily-20261117-5aff358b7a",
+    "daily-20261126-dc6fbeafb8",
+    "daily-20261121-b8d42cb957",
+    "daily-20261126-3ab0165421",
+    "daily-20261123-a47ec283e1",
+    "daily-20261123-a8f50cc898",
+    "daily-20261120-807000b746",
+    "daily-20261127-a25c35016f"
   ],
   "stories": [
     {
