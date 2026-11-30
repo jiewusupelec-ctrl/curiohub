@@ -36,6 +36,96 @@
     "updatedAt": "2026-11-30T03:41:14.122389+00:00"
   },
   {
+    "id": "daily-20261130-5be2c5a579",
+    "topic": "AI",
+    "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86033",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "isToday": true,
+    "lengthCategory": "long",
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Signal 将阻止 AI 助手通过屏幕读取消息。故事要从研究人员观察到的具体线索说起：越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户需要将 Signal 更新至 v8.35.1 或更高版本。在 iPhone 上，如果运行 iOS 27 和 Signal 8.37 或更高版本，那么 Block Siri AI 功能默认启用了。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小听众来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "durationSec": 135,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261130-5be2c5a579.mp3",
+      "male": "./audio/clips/male/daily-20261130-5be2c5a579.mp3"
+    },
+    "updatedAt": "2026-11-30T21:33:29.548914+00:00"
+  },
+  {
+    "id": "daily-20261130-e4263d14cf",
+    "topic": "生物",
+    "title": "罕见基因突变对身高影响最多高达 17 厘米",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86032",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Solidot 奇客科学报道了一条关于“罕见基因突变对身高影响最多高达 17 厘米”的新进展。具体是怎么回事呢？原来，美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 77,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261130-e4263d14cf.mp3",
+      "male": "./audio/clips/male/daily-20261130-e4263d14cf.mp3"
+    },
+    "updatedAt": "2026-11-30T21:33:38.134034+00:00"
+  },
+  {
+    "id": "daily-20261130-8e976f85e0",
+    "topic": "金融",
+    "title": "加纳金融系统在遭网络攻击后限制取款",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86031",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，加纳金融系统在遭网络攻击后限制取款。在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 42,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261130-8e976f85e0.mp3",
+      "male": "./audio/clips/male/daily-20261130-8e976f85e0.mp3"
+    },
+    "updatedAt": "2026-11-30T21:33:44.299959+00:00"
+  },
+  {
+    "id": "daily-20261130-8e8f08a153",
+    "topic": "发明",
+    "title": "微软将弃用其 Telnet 应用",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86028",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，微软将弃用其 Telnet 应用。微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 37,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261130-8e8f08a153.mp3",
+      "male": "./audio/clips/male/daily-20261130-8e8f08a153.mp3"
+    },
+    "updatedAt": "2026-11-30T21:33:59.765927+00:00"
+  },
+  {
+    "id": "daily-20261130-8dae21c3cc",
+    "topic": "大自然",
+    "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86026",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：全世界 20 年内净减少 1.77 亿公顷天然林。故事要从研究人员观察到的具体线索说起：天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小听众来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "durationSec": 111,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261130-8dae21c3cc.mp3",
+      "male": "./audio/clips/male/daily-20261130-8dae21c3cc.mp3"
+    },
+    "updatedAt": "2026-11-30T21:34:12.523318+00:00"
+  },
+  {
     "id": "daily-20261129-546e67dd4b",
     "topic": "科学",
     "title": "图书作者指控英伟达做种盗版电子书",
@@ -1242,24 +1332,6 @@
     "updatedAt": "2026-11-21T03:25:15.868319+00:00"
   },
   {
-    "id": "daily-20261121-b8d42cb957",
-    "topic": "AI",
-    "title": "阿里巴巴警告未来两年算力紧缺",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85947",
-    "date": "2026-11-21",
-    "publishedDate": "2026-11-21",
-    "isToday": false,
-    "lengthCategory": "medium",
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“阿里巴巴警告未来两年算力紧缺”的新进展。具体是怎么回事呢？原来，阿里巴巴集团首席执行官吴泳铭在星期四召开的二季度业绩电话会上说，全球各区域的算力政策出现了非常大的变化，将对阿里云的数据中心建设产生影响。根据目前的初步评估，阿里此前制定的到 2032 年全球数据中心规模超过 20 吉瓦的目标有可能下调，资本开支可能有一定程度降低。不过公司管理层相信，美国商务部的算力管制新规对 AI 产品进度的影响短暂，公司目前已经运用自行研发的晶片训练下一代大模型。阿里巴巴预测，2027 年及 2028 年将是中国算力市场最紧缺的两年。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "durationSec": 90,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261121-b8d42cb957.mp3",
-      "male": "./audio/clips/male/daily-20261121-b8d42cb957.mp3"
-    },
-    "updatedAt": "2026-11-21T03:25:23.435727+00:00"
-  },
-  {
     "id": "daily-20261121-d03ae3ab66",
     "topic": "大自然",
     "title": "微软测试对被盗或丢失设备远程锁定",
@@ -1782,24 +1854,6 @@
     "updatedAt": "2026-11-20T17:07:38.739531+00:00"
   },
   {
-    "id": "daily-20261119-d8ca96db67",
-    "topic": "生物",
-    "title": "研究发现，加拿大的政策变化对动物抗生素的销售影响不大",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-11-policy-canada-effect-sales-antibiotics.html",
-    "date": "2026-11-19",
-    "publishedDate": "2026-11-19",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，研究发现，加拿大的政策变化对动物抗生素的销售影响不大。自 2018 年以来，加拿大用于食用动物的抗生素销量下降了 11%，但这并不是因为联邦政策变化。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 39,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261119-d8ca96db67.mp3",
-      "male": "./audio/clips/male/daily-20261119-d8ca96db67.mp3"
-    },
-    "updatedAt": "2026-11-19T03:48:22.488347+00:00"
-  },
-  {
     "id": "daily-20261119-4be9bd60e3",
     "topic": "大自然",
     "title": "史前生态系统可能为预防未来野火提供线索",
@@ -2032,24 +2086,6 @@
       "male": "./audio/clips/male/daily-20261118-370bb2e933.mp3"
     },
     "updatedAt": "2026-11-18T03:50:35.874242+00:00"
-  },
-  {
-    "id": "daily-20261118-3104d57ba2",
-    "topic": "大自然",
-    "title": "不丹因保持 70% 的森林覆盖率而获得 130 万美元的 Earthsho…",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/11/bhutan-wins-1-3m-earthshot-prize-for-maintaining-70-forest-cover/",
-    "date": "2026-11-18",
-    "publishedDate": "2026-11-18",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "今天的大自然广播，带大家去看看地球生态圈里的一场奇妙变化。根据Mongabay Wildlife的最新分享，不丹因保持 70% 的森林覆盖率而获得 130 万美元的 Earthsho…。不丹因其在保护喜马拉雅森林方面所做的工作而被授予 2026 年 Earthshot 奖获得者之一，并获得 100 万英镑（约合 130 万美元），以扩大其国家景观恢复工作。不丹是一个拥有 80 万人口的喜马拉雅王国，因书写自然而获得“保护和恢复自然”类别的认可。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 53,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261118-3104d57ba2.mp3",
-      "male": "./audio/clips/male/daily-20261118-3104d57ba2.mp3"
-    },
-    "updatedAt": "2026-11-18T17:23:46.806115+00:00"
   },
   {
     "id": "daily-20261118-bb697c9704",
@@ -2394,24 +2430,6 @@
     "updatedAt": "2026-11-16T02:21:49.510178+00:00"
   },
   {
-    "id": "daily-20261116-548258716d",
-    "topic": "金融",
-    "title": "95 岁的洪水受害者一直住在 Wetherspoons，直到她的房屋被毁后…",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cqe8r8ngjepjo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-16",
-    "publishedDate": "2026-11-16",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。最近，BBC Science & Environment报道了一条关于“95 岁的洪水受害者一直住在 Wetherspoons，直到她的房屋被毁后…”的新进展。具体是怎么回事呢？原来，吉恩·鲍威尔一直问她什么时候可以回到她的公寓，蒙诺河决堤时，她的公寓被洪水淹没了。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-    "durationSec": 57,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261116-548258716d.mp3",
-      "male": "./audio/clips/male/daily-20261116-548258716d.mp3"
-    },
-    "updatedAt": "2026-11-16T02:21:49.611895+00:00"
-  },
-  {
     "id": "daily-20261116-48082d7653",
     "topic": "发明",
     "title": "微软称下一代 Xbox 游戏机能玩 PC 游戏",
@@ -2536,24 +2554,6 @@
       "male": "./audio/clips/male/daily-20261114-77436d5bd3.mp3"
     },
     "updatedAt": "2026-11-14T15:45:51.576124+00:00"
-  },
-  {
-    "id": "daily-20261114-96900f78b2",
-    "topic": "发明",
-    "title": "给玻璃装上看不见的“蜘蛛丝”：为什么鸟儿再也不会误撞透明落地窗了？",
-    "source": "AskNature 仿生发明",
-    "url": "https://asknature.org/spider-web-uv-glass",
-    "date": "2026-11-14",
-    "publishedDate": "2026-11-14",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "城市里许多明亮的图书馆和科技馆都有大面积的透明玻璃幕墙。可对飞翔的小鸟来说，透明玻璃映出蓝天和树影，小鸟以为那里可以飞过去，结果常常一头撞上玻璃受伤。如果在玻璃上贴满深色贴纸，屋里又会变暗。德国工程师向森林里的圆网蜘蛛请教了一个好办法！原来，蜘蛛为了防止飞鸟撞破自己辛辛苦苦织好的蛛网，会在蛛网上织入一种能强烈反射紫外线的特殊丝线。鸟类的眼睛能看见紫外线，老远就能绕开蛛网，而人类的眼睛却看不见紫外线！工程师模仿蜘蛛丝，在建筑玻璃内部镀上一层人眼看完全透明、但在鸟儿眼里像亮起醒目网格一样的紫外线反射涂层，既保住了明亮的窗户，又守护了成千上万只飞鸟。",
-    "durationSec": 59,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261114-96900f78b2.mp3",
-      "male": "./audio/clips/male/daily-20261114-96900f78b2.mp3"
-    },
-    "updatedAt": "2026-11-14T15:53:46.514742+00:00"
   },
   {
     "id": "daily-20261113-03c2d7073a",
