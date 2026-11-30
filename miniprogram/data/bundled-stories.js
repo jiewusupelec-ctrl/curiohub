@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261130-052c05acd3",
+    "topic": "科学",
+    "title": "天文学家在月球表面下发现巨大隧道证据",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86022",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "lengthCategory": "short",
+    "durationSec": 42,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，天文学家在月球表面下发现巨大隧道证据。科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-052c05acd3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-052c05acd3.mp3"
+    }
+  },
+  {
+    "id": "daily-20261130-bb497f4c39",
+    "topic": "科学",
+    "title": "科学家用海鸟监视关闭 AIS 信号的船只",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86016",
+    "date": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "lengthCategory": "short",
+    "durationSec": 69,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，Solidot 奇客科学报道了一条关于“科学家用海鸟监视关闭 AIS 信号的船只”的新进展。具体是怎么回事呢？原来，并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-bb497f4c39.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-bb497f4c39.mp3"
+    }
+  },
+  {
     "id": "daily-20261129-546e67dd4b",
     "topic": "科学",
     "title": "图书作者指控英伟达做种盗版电子书",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-688c220e8b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-688c220e8b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-20d103939f",
-    "topic": "科学",
-    "title": "EA Sports FC 利用 AI 数字重现已故解说员 John Mot…",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85993",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，EA Sports FC 利用 AI 数字重现已故解说员 John Mot…。EA 透露其足球游戏《EA Sports FC 27》利用 AI 数字重现了已故解说员 John Motson 的声音。Motson 于 2023 年去世，他曾长期担任 BBC Sport 首席解说员，也曾为 EA 足球游戏解说。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-20d103939f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-20d103939f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-c4adfb6d10",
-    "topic": "科学",
-    "title": "Claude 和 ChatGPT 在蛋白质结构预测和设计上挑战 Alpha…",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85992",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“Claude 和 ChatGPT 在蛋白质结构预测和设计上挑战 Alpha…”的新进展。具体是怎么回事呢？原来，AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊。Anthropic 最新版本的Claude 表现不仅优于其它大模型，而且超过了针对蛋白质序列训练过的专门工具。他与哈佛医学院的 Leo Chen 分享的这一发现在计算生物学界引发了热议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-c4adfb6d10.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-c4adfb6d10.mp3"
     }
   },
   {
