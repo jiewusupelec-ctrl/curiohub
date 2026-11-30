@@ -23,12 +23,31 @@ class KidsRadioAudioService {
   }
 
   _initManager() {
+    this._usingInnerFallback = false;
     if (typeof wx !== "undefined" && typeof wx.getBackgroundAudioManager === "function") {
       this.bgAudio = wx.getBackgroundAudioManager();
     } else if (typeof wx !== "undefined" && typeof wx.createInnerAudioContext === "function") {
       this.bgAudio = wx.createInnerAudioContext();
+      this._usingInnerFallback = true;
     }
 
+    if (!this.bgAudio) return;
+    this._bindAudioEvents();
+  }
+
+  _switchToInnerAudioFallback() {
+    if (typeof wx === "undefined" || typeof wx.createInnerAudioContext !== "function") return;
+    try {
+      if (this.bgAudio && typeof this.bgAudio.stop === "function") {
+        this.bgAudio.stop();
+      }
+    } catch (_) {}
+    this._usingInnerFallback = true;
+    this.bgAudio = wx.createInnerAudioContext();
+    this._bindAudioEvents();
+  }
+
+  _bindAudioEvents() {
     if (!this.bgAudio) return;
 
     if (typeof this.bgAudio.onPlay === "function") {
@@ -77,9 +96,28 @@ class KidsRadioAudioService {
 
     if (typeof this.bgAudio.onError === "function") {
       this.bgAudio.onError((err) => {
+        // If BackgroundAudioManager fails in DevTools/client, try InnerAudioContext fallback once before reporting error
+        if (!this._usingInnerFallback && typeof wx !== "undefined" && typeof wx.createInnerAudioContext === "function") {
+          const retryUrl = this.currentSrc;
+          const retryOffset = this.clipCurrentTime || 0;
+          this._switchToInnerAudioFallback();
+          if (retryUrl) {
+            this.currentSrc = retryUrl;
+            this.bgAudio.src = retryUrl;
+            if (retryOffset > 0 && "startTime" in this.bgAudio) {
+              this.bgAudio.startTime = Math.floor(retryOffset);
+            }
+            try {
+              this.bgAudio.play();
+              return;
+            } catch (_) {
+              // Continue to error handler below
+            }
+          }
+        }
         this.playing = false;
         this.paused = false;
-        this._emit("error", { error: err });
+        this._emit("error", { error: err, failedStory: this.getCurrentStory(), failedIndex: this.currentIndex });
       });
     }
 

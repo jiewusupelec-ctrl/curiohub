@@ -654,6 +654,11 @@
   }
 
   function handleAudioFailure() {
+    state.consecutiveErrors = (state.consecutiveErrors || 0) + 1;
+    if (state.consecutiveErrors <= 3 && state.playlist.length > 1 && state.index < state.playlist.length - 1) {
+      nextClip();
+      return;
+    }
     state.playing = false;
     state.paused = false;
     el.playerCard.classList.remove("is-playing");
@@ -811,6 +816,7 @@
     });
     state.audio.addEventListener("timeupdate", updateProgress);
     state.audio.addEventListener("loadedmetadata", () => {
+      state.consecutiveErrors = 0;
       updateProgress();
     });
     state.timer = window.setInterval(updateProgress, 500);

@@ -768,11 +768,9 @@ def refresh_story_bank(max_new_fetch: int = 22) -> tuple[list[dict[str, Any]], s
 
     # Sort combined bank newest first so today's stories across all topics appear at the top
     balanced_stories.sort(key=story_date_key)
-    kept_ids = {s["id"] for s in balanced_stories}
-    for stale in removed_stories:
-        if stale["id"] not in kept_ids:
-            for voice in VOICES:
-                (AUDIO_ROOT / voice / f"{stale['id']}.mp3").unlink(missing_ok=True)
+    # Retain existing MP3 clips in audio/clips/{female,male}/ on disk even when older
+    # stories rotate out of stories-v2.json, so already-published WeChat Mini Program
+    # bundles (bundled-stories.js) and cached clients never encounter 404 MP3 errors.
 
     stories = balanced_stories
     history["seenUrls"] = list(seen_urls)
@@ -930,10 +928,18 @@ def export_miniprogram_bundled_stories(stories: list[dict[str, Any]]) -> None:
         prefix = current_js.split(marker, 1)[0]
         base_url = "https://jiewusupelec-ctrl.github.io/curiohub"
 
-        # Pick up to 8 stories per topic (88 total) so every topic is equally represented in the Mini Program bundle
+        # Pick up to 8 verified stories per topic (88 total) whose MP3 clips exist for both voices
         bundled: list[dict[str, Any]] = []
         for topic in TOPICS:
-            t_items = [s for s in stories if s.get("topic") == topic][:8]
+            t_items = [
+                s for s in stories
+                if s.get("topic") == topic
+                and all(
+                    (AUDIO_ROOT / voice / f"{s['id']}.mp3").is_file()
+                    and (AUDIO_ROOT / voice / f"{s['id']}.mp3").stat().st_size > 1000
+                    for voice in VOICES
+                )
+            ][:8]
             for s in t_items:
                 sid = s["id"]
                 bundled.append({

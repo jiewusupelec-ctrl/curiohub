@@ -294,14 +294,15 @@ Page({
   },
 
   async _initStoryBank() {
-    // 1. Load bundled stories immediately for instant zero-wait startup
+    this._consecutiveAudioErrors = 0;
+    // 1. Load bundled stories immediately for instant zero-wait startup (do not record into storage yet)
     this._allStories = BUNDLED_STORIES.map(decorateStory).filter(Boolean);
     if (this.data.refreshes === 0) {
       this._shownTodayIds = new Set();
     }
     const initSeed = hashSeed(`${todayKey()}-init-${this.data.refreshes}`);
     const initialPlaylist = this._makePlaylist(initSeed);
-    this._applyPlaylist(initialPlaylist, false, "今日故事已准备好，点击播放开始（支持锁屏后台收听）。");
+    this._applyPlaylist(initialPlaylist, false, "今日故事已准备好，点击播放开始（支持锁屏后台收听）。", false);
     this.setData({ dataSourceBadge: "内置精选库" });
 
     // 2. Asynchronously fetch latest daily stories from GitHub Pages
@@ -311,21 +312,29 @@ Page({
         this._fetchRemoteSessionMeta()
       ]);
       if (remoteStories && remoteStories.length >= 44) {
-        this._allStories = remoteStories.map(decorateStory).filter(Boolean);
+        const decoratedRemote = remoteStories.map(decorateStory).filter(Boolean);
+        const remoteIdSet = new Set(decoratedRemote.map((s) => s.id));
+        this._allStories = decoratedRemote;
         const dateTag = sessionMeta && sessionMeta.updatedAt
           ? String(sessionMeta.updatedAt).slice(0, 10)
           : todayKey();
         this.setData({
           dataSourceBadge: `每日云端已同步 (${dateTag})`
         });
-        // If user hasn't started playing yet, refresh initial playlist from latest remote bank
-        if (!this.data.playing && !this.data.paused && this.data.refreshes === 0) {
-          this._shownTodayIds = new Set();
-          const freshPlaylist = this._makePlaylist(hashSeed(`${todayKey()}-remote-0`));
+        const hasStaleStory = this.data.playlist.some((s) => !remoteIdSet.has(s.id));
+        if (!this.data.playing || hasStaleStory) {
+          const wasPlaying = this.data.playing;
+          if (this.data.refreshes === 0) {
+            this._shownTodayIds = new Set();
+          }
+          const freshPlaylist = this._makePlaylist(
+            hashSeed(`${todayKey()}-remote-${this.data.refreshes}`)
+          );
           this._applyPlaylist(
             freshPlaylist,
-            false,
-            `今日云端故事已就绪（${freshPlaylist.length} 条长短搭配），点击播放开始。`
+            wasPlaying,
+            `今日云端故事已就绪（${freshPlaylist.length} 条长短搭配），点击播放开始。`,
+            true
           );
         }
       }
@@ -456,11 +465,13 @@ Page({
     return selected;
   },
 
-  _applyPlaylist(playlist, autoplay = false, statusMessage = "") {
-    playlist.forEach((story) => {
-      this._shownTodayIds.add(story.id);
-    });
-    this._saveUsageToStorage();
+  _applyPlaylist(playlist, autoplay = false, statusMessage = "", recordShown = true) {
+    if (recordShown) {
+      playlist.forEach((story) => {
+        this._shownTodayIds.add(story.id);
+      });
+      this._saveUsageToStorage();
+    }
     this._lastSignature = playlist.map((s) => s.id).join(",");
 
     audioService.setPlaylist(playlist, autoplay);
@@ -533,6 +544,12 @@ Page({
 
   _onAudioServiceEvent(eventType, snapshot) {
     if (eventType === "error") {
+      this._consecutiveAudioErrors = (this._consecutiveAudioErrors || 0) + 1;
+      if (this._consecutiveAudioErrors <= 3 && this.data.playlist.length > 1) {
+        const nextIdx = (snapshot.currentIndex + 1) % this.data.playlist.length;
+        audioService.playTrack(nextIdx, true, 0);
+        return;
+      }
       this.setData({
         playing: false,
         paused: false,
@@ -541,6 +558,10 @@ Page({
         statusTone: "error"
       });
       return;
+    }
+
+    if (eventType === "statechange" && snapshot.playing) {
+      this._consecutiveAudioErrors = 0;
     }
 
     if (eventType === "ended" && snapshot.completed) {
