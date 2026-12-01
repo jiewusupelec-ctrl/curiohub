@@ -29,7 +29,6 @@ App({
   },
 
   onLaunch() {
-    // Keep screen audio session cooperative with background lock-screen playback
     if (wx.setInnerAudioOption) {
       wx.setInnerAudioOption({
         mixWithOther: false,

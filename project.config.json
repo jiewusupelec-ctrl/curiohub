@@ -1,5 +1,5 @@
 {
-  "description": "好奇心补给站 · 小小知识电台 微信小程序（仓库根目录入口）",
+  "description": "好奇心补给站 · 少儿科普知识卡 微信小程序（仓库根目录入口）",
   "miniprogramRoot": "miniprogram/",
   "packOptions": {
     "ignore": [
@@ -54,6 +54,6 @@
   "compileType": "miniprogram",
   "libVersion": "3.3.4",
   "appid": "wx_placeholder_appid",
-  "projectname": "WonderPod 小小知识电台",
+  "projectname": "WonderPod 少儿科普知识卡",
   "condition": {}
 }

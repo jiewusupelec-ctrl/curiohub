@@ -20,27 +20,27 @@
       <view class="masthead-main">
         <view class="eyebrow">
           <text class="live-dot"></text>
-          <text>WonderPod · 每天更新 · 锁屏伴听</text>
+          <text>WonderPod · 每日更新 · 图文共读与语音伴读</text>
         </view>
         <view class="title-block">
           <text class="brand-main">好奇心补给站</text>
-          <text class="brand-sub">小小知识电台</text>
+          <text class="brand-sub">少儿科普知识卡</text>
         </view>
       </view>
     </view>
-    <text class="dek">把科学、自然与世界的好问题，讲成一段可以慢慢听懂的故事。</text>
+    <text class="dek">把科学、自然与世界的好问题，整理成可以慢慢读懂、也能连续听讲的知识卡片。</text>
 
     <view class="day-card">
       <view class="day-card-row">
-        <text class="day-card-title">今日广播</text>
-        <text class="about-link" bindtap="onOpenAbout">关于电台 ›</text>
+        <text class="day-card-title">今日知识</text>
+        <text class="about-link" bindtap="onOpenAbout">阅读说明 ›</text>
       </view>
-      <text class="day-card-sub">约 20 分钟（≤22 分钟）</text>
+      <text class="day-card-sub">整组伴读约 20 分钟（≤22 分钟）</text>
       <text class="day-card-count">{{storyCountLabel}}</text>
     </view>
   </view>
 
-  <!-- Hero Player Card -->
+  <!-- Primary Knowledge Reading & Companion Card -->
   <view class="player-card {{heroClassName}} {{playing ? 'is-playing' : ''}}">
     <!-- Cartoon SVG Stage for all 11 topics -->
     <view class="hero-art {{artChanging ? 'is-changing' : ''}}">
@@ -50,12 +50,12 @@
 
     <view class="player-head">
       <view class="now-info">
-        <text class="kicker player-kicker">正在播报</text>
+        <text class="kicker player-kicker">正在讲解</text>
         <text class="now-title">{{nowTitle}}</text>
         <text class="now-topic">{{nowTopic}}</text>
       </view>
 
-      <view class="voice-toggle" role="group" aria-label="选择声音">
+      <view class="voice-toggle" role="group" aria-label="选择伴读声音">
         <button
           class="voice-btn {{voice === 'female' ? 'active' : ''}}"
           data-voice="female"
@@ -69,7 +69,16 @@
       </view>
     </view>
 
-    <!-- Interactive Timeline & Progress Slider -->
+    <!-- Prominent Default-Expanded Knowledge Text Card -->
+    <view class="script-toggle-bar" bindtap="onToggleScript">
+      <text class="script-toggle-label">{{showScript ? '当前知识卡片正文（点击可折叠 ▲）' : '展开当前知识卡片正文 ▼'}}</text>
+      <text class="sync-badge">{{dataSourceBadge}}</text>
+    </view>
+    <view class="script-box" wx:if="{{showScript && currentStory}}">
+      <text class="script-text" user-select="true">{{currentStory.script}}</text>
+    </view>
+
+    <!-- Companion Voice Reading Progress & Controls -->
     <view class="timeline" bindtap="onTapProgressBar">
       <view class="progress-track">
         <view class="progress-fill" style="width: {{progressPercent}}%;"></view>
@@ -93,12 +102,12 @@
       </view>
     </view>
 
-    <!-- Primary Controls: Play/Pause + Status + 5x Refresh -->
+    <!-- Voice Reading Companion Controls + 5x Refresh -->
     <view class="player-actions">
       <button
         class="play-button {{playing ? 'playing' : ''}}"
         bindtap="onTogglePlay"
-        aria-label="{{playing ? '暂停' : '播放'}}"
+        aria-label="{{playing ? '暂停伴读' : '开始伴读'}}"
       >
         <image
           class="play-svg-icon"
@@ -119,19 +128,10 @@
       >
         <text class="switch-icon">↻</text>
         <view class="switch-copy">
-          <text class="switch-title">换一批</text>
+          <text class="switch-title">换一批知识</text>
           <text class="switch-sub">{{remainingLabel}}</text>
         </view>
       </button>
-    </view>
-
-    <!-- Expandable Story Script Reader -->
-    <view class="script-toggle-bar" bindtap="onToggleScript">
-      <text class="script-toggle-label">{{showScript ? '收起故事文稿 ▲' : '展开当前故事文稿 ▼'}}</text>
-      <text class="sync-badge">{{dataSourceBadge}}</text>
-    </view>
-    <view class="script-box" wx:if="{{showScript && currentStory}}">
-      <text class="script-text" user-select="true">{{currentStory.script}}</text>
     </view>
 
     <view class="loading-bar" wx:if="{{refreshing}}">
@@ -139,14 +139,14 @@
     </view>
   </view>
 
-  <!-- Content Grid: Playlist + 11-Topic Knowledge Map -->
+  <!-- Content Grid: Today's Knowledge List + 11-Topic Knowledge Map -->
   <view class="content-grid">
-    <!-- Today's Playlist -->
+    <!-- Today's Knowledge List -->
     <view class="panel segments-panel">
       <view class="panel-heading">
         <view>
-          <text class="kicker">今日播放单</text>
-          <text class="panel-title">长短搭配，约 20 分钟（不超过 22 分钟）</text>
+          <text class="kicker">今日知识列表</text>
+          <text class="panel-title">长短搭配，整组学习约 20 分钟（≤22 分钟）</text>
         </view>
         <text class="pill">{{playlistPill}}</text>
       </view>
@@ -177,7 +177,7 @@
     <view class="panel topics-panel">
       <text class="kicker">知识地图</text>
       <text class="panel-title">11 个主题</text>
-      <text class="topic-intro">每日自动更新不同故事，短篇快讯、中篇故事与深度长篇自然搭配；点击任一主题即可立即预览收听。</text>
+      <text class="topic-intro">每日更新不同科普卡片，短篇精读、中篇故事与深度长篇自然搭配；点击任一主题即可切换阅读与语音伴读。</text>
 
       <view class="topic-cloud">
         <button
@@ -191,7 +191,7 @@
 
       <view class="source-note">
         <text class="kicker">内容来源与说明</text>
-        <text class="source-desc">每日从 NASA、Spaceflight News、ScienceDaily、Phys.org、BBC Science、维基百科科学史上的今天、Science News Explores、Solidot 等公开科普源更新，改写成适合儿童收听的中文故事。</text>
+        <text class="source-desc">每日从 NASA、Spaceflight、ScienceDaily、Phys.org、BBC Science、维基百科科学史上的今天、Science Explores、Solidot 等公开科普源整理，改写成适合儿童阅读与伴读的中文知识卡片。</text>
         <button class="about-btn" bindtap="onOpenAbout">查看内容原则、信息来源与隐私说明 ›</button>
       </view>
     </view>
@@ -199,6 +199,6 @@
 
   <!-- Footer -->
   <view class="footer">
-    <text class="footer-text">声音：zh-CN-XiaoxiaoNeural 女声 · zh-CN-YunxiNeural 男声</text>
+    <text class="footer-text">伴读语音：zh-CN-XiaoxiaoNeural 女声 · zh-CN-YunxiNeural 男声</text>
   </view>
 </view>

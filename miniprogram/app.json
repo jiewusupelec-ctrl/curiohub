@@ -11,9 +11,6 @@
     "backgroundTextStyle": "dark",
     "enablePullDownRefresh": true
   },
-  "requiredBackgroundModes": [
-    "audio"
-  ],
   "lazyCodeLoading": "requiredComponents",
   "sitemapLocation": "sitemap.json"
 }

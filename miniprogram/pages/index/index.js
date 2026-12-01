@@ -18,8 +18,8 @@ const TARGET_SECONDS = 20 * 60;
 const MIN_SESSION_SECONDS = 19 * 60;
 const MAX_SESSION_SECONDS = 22 * 60; // Strictly <= 22 minutes (1320s)
 const LIMIT = 5; // 5 daily refreshes
-const STORAGE_KEY = "kids-news-mp-v3";
-const HISTORY_KEY = "kids-news-mp-history-v3";
+const STORAGE_KEY = "wonderpod-knowledge-mp-v3";
+const HISTORY_KEY = "wonderpod-knowledge-mp-history-v3";
 const REMOTE_STORIES_URL = "https://jiewusupelec-ctrl.github.io/curiohub/stories-v2.json";
 const REMOTE_META_URL = "https://jiewusupelec-ctrl.github.io/curiohub/session-meta.json";
 
@@ -84,15 +84,26 @@ function getLengthCategory(story) {
   return "long";
 }
 
+function sanitizeCardText(text) {
+  if (!text) return "";
+  return String(text)
+    .replace(/\u4eca\u5929\u7684\u5927\u81ea\u7136\u5e7f\u64ad/g, "今天的大自然探索")
+    .replace(/\u6b63\u5728\u542c\u5e7f\u64ad\u7684\u4f60/g, "热爱科学的你")
+    .replace(/\u7535\u89c6\u9891\u9053/g, "视频专栏")
+    .replace(/\u8be5\u9891\u9053\u5c06\u5145\u6ee1\u4e3a\u4f60\u91cf\u8eab\u5b9a\u5236\u7684\u8282\u76ee/g, "该专栏将充满为你量身定制的内容");
+}
+
 function decorateStory(story) {
   if (!story || !story.id) return null;
   const dur = getStoryDuration(story);
   const cat = getLengthCategory(story);
   return {
     ...story,
+    title: sanitizeCardText(story.title),
+    script: sanitizeCardText(story.script),
     durationSec: dur,
     lengthCategory: cat,
-    lengthBadge: LENGTH_LABELS[cat] || "精选故事",
+    lengthBadge: LENGTH_LABELS[cat] || "精选知识",
     durationFormatted: formatTime(dur)
   };
 }
@@ -108,19 +119,19 @@ Page({
     artChanging: false,
 
     nowTitle: "准备开始",
-    nowTopic: "从 11 个知识主题中选出今日新故事",
+    nowTopic: "从 11 个知识主题中选出今日新卡片",
     voice: "female",
     playing: false,
     paused: false,
-    playLabel: "点击播放",
-    statusText: "正在准备今日故事……",
+    playLabel: "语音伴读",
+    statusText: "正在准备今日知识卡片……",
     statusTone: "",
 
     elapsedSeconds: 0,
     totalSeconds: TARGET_SECONDS,
     progressPercent: 0,
     timeLabel: "00:00 / 20:00",
-    actualLabel: "本场总长约 20:00（≤22:00）",
+    actualLabel: "整组总长约 20:00（≤22:00）",
 
     refreshes: 0,
     remainingRefreshes: LIMIT,
@@ -128,11 +139,11 @@ Page({
     refreshing: false,
 
     storyCountLabel: "长短搭配",
-    playlistPill: `今日第 1 批（共 ${LIMIT + 1} 批）`,
+    playlistPill: `今日第 1 组（共 ${LIMIT + 1} 组）`,
     playlist: [],
     currentIndex: 0,
     currentStory: null,
-    showScript: false,
+    showScript: true,
     dataSourceBadge: "云端同步中…"
   },
 
@@ -168,8 +179,8 @@ Page({
       .then((stories) => {
         if (stories && stories.length >= 44) {
           this._allStories = stories.map(decorateStory).filter(Boolean);
-          this.setData({ dataSourceBadge: `已同步最新库（${this._allStories.length} 条）` });
-          wx.showToast({ title: "已同步最新故事库", icon: "success" });
+          this.setData({ dataSourceBadge: `已同步最新库（${this._allStories.length} 篇）` });
+          wx.showToast({ title: "已同步最新知识库", icon: "success" });
         }
       })
       .catch(() => {
@@ -184,8 +195,8 @@ Page({
     const current = this.data.currentStory;
     return {
       title: current
-        ? `正在听：${current.title} · WonderPod 好奇心补给站`
-        : "WonderPod · 好奇心补给站（每天 20 分钟中文儿童科普电台）",
+        ? `今日共读：${current.title} · WonderPod 好奇心补给站`
+        : "WonderPod · 好奇心补给站（每天 20 分钟少儿科普知识卡）",
       path: "/pages/index/index",
       imageUrl: "https://jiewusupelec-ctrl.github.io/curiohub/assets/icons/wonderpod-banner-preview.png"
     };
@@ -295,14 +306,14 @@ Page({
 
   async _initStoryBank() {
     this._consecutiveAudioErrors = 0;
-    // 1. Load bundled stories immediately for instant zero-wait startup (do not record into storage yet)
+    // 1. Load bundled stories immediately for instant zero-wait startup
     this._allStories = BUNDLED_STORIES.map(decorateStory).filter(Boolean);
     if (this.data.refreshes === 0) {
       this._shownTodayIds = new Set();
     }
     const initSeed = hashSeed(`${todayKey()}-init-${this.data.refreshes}`);
     const initialPlaylist = this._makePlaylist(initSeed);
-    this._applyPlaylist(initialPlaylist, false, "今日故事已准备好，点击播放开始（支持锁屏后台收听）。", false);
+    this._applyPlaylist(initialPlaylist, false, "今日知识卡片已就绪，可图文共读或点击开启连续语音伴读。", false);
     this.setData({ dataSourceBadge: "内置精选库" });
 
     // 2. Asynchronously fetch latest daily stories from GitHub Pages
@@ -333,7 +344,7 @@ Page({
           this._applyPlaylist(
             freshPlaylist,
             wasPlaying,
-            `今日云端故事已就绪（${freshPlaylist.length} 条长短搭配），点击播放开始。`,
+            `今日云端知识卡已就绪（${freshPlaylist.length} 篇长短搭配），支持图文阅读与连续语音伴读。`,
             true
           );
         }
@@ -487,12 +498,12 @@ Page({
       elapsedSeconds: 0,
       progressPercent: 0,
       timeLabel: `00:00 / ${formatTime(totalSec)}`,
-      actualLabel: `本场总长 ${formatTime(totalSec)}（≤22:00）`,
-      storyCountLabel: `${playlist.length} 条故事 · 长短搭配`,
-      playlistPill: `今日第 ${this.data.refreshes + 1} 批（共 ${LIMIT + 1} 批）`,
+      actualLabel: `整组总长 ${formatTime(totalSec)}（≤22:00）`,
+      storyCountLabel: `${playlist.length} 篇知识卡 · 长短搭配`,
+      playlistPill: `今日第 ${this.data.refreshes + 1} 组（共 ${LIMIT + 1} 组）`,
       remainingRefreshes: remaining,
       remainingLabel: `今日还可切换 ${remaining} / ${LIMIT} 次`,
-      statusText: statusMessage || "今日故事已准备好，点击播放开始。",
+      statusText: statusMessage || "今日知识卡片已就绪，点击即可语音伴读。",
       statusTone: ""
     });
 
@@ -553,8 +564,8 @@ Page({
       this.setData({
         playing: false,
         paused: false,
-        playLabel: "音频未能播放",
-        statusText: "自然音频加载失败，请检查网络或配置小程序合法域名后重试。",
+        playLabel: "语音未能加载",
+        statusText: "伴读音频加载失败，请先阅读上方文字卡片或检查网络后重试。",
         statusTone: "error"
       });
       return;
@@ -572,8 +583,8 @@ Page({
         elapsedSeconds: total,
         progressPercent: 100,
         timeLabel: `${formatTime(total)} / ${formatTime(total)}`,
-        playLabel: "播放完成",
-        statusText: "今天的 20 分钟广播听完了，可以点击“换一批”听全新故事。",
+        playLabel: "伴读完成",
+        statusText: "本组 20 分钟知识卡片已全部学完，可点击“换一批知识”学习新内容。",
         statusTone: ""
       });
       return;
@@ -592,11 +603,11 @@ Page({
       let statusText = this.data.statusText;
 
       if (snapshot.playing) {
-        playLabel = "正在播放";
-        statusText = `${voiceName} · 第 ${snapshot.currentIndex + 1}/${snapshot.playlist.length} 条 · 支持锁屏播放`;
+        playLabel = "正在伴读";
+        statusText = `${voiceName}讲解中 · 第 ${snapshot.currentIndex + 1}/${snapshot.playlist.length} 篇（自动连读下一篇）`;
       } else if (snapshot.paused) {
         playLabel = "已暂停";
-        statusText = "已暂停，点击继续收听";
+        statusText = "伴读已暂停，点击继续学习";
       }
 
       this.setData({
@@ -609,7 +620,7 @@ Page({
         totalSeconds: denom,
         progressPercent: percent,
         timeLabel: `${formatTime(elapsed)} / ${formatTime(denom)}`,
-        actualLabel: `本场总长 ${formatTime(denom)}（≤22:00）`,
+        actualLabel: `整组总长 ${formatTime(denom)}（≤22:00）`,
         playLabel,
         statusText,
         statusTone: ""
@@ -628,7 +639,7 @@ Page({
     const label = voice === "female" ? "女声（晓晓）" : "男声（云希）";
     this.setData({
       voice,
-      statusText: `${label}已切换，当前播放单保持不变`,
+      statusText: `${label}已切换，当前知识列表保持不变`,
       statusTone: ""
     });
   },
@@ -637,7 +648,7 @@ Page({
     if (this.data.refreshing) return;
     if (this.data.refreshes >= LIMIT) {
       this.setData({
-        statusText: "今日 5 次换批额度已用完，明天会自动恢复并更新新内容。",
+        statusText: "今日 5 次换批额度已用完，明天会自动恢复并更新新卡片。",
         statusTone: "error"
       });
       return;
@@ -647,7 +658,7 @@ Page({
     this.setData({
       refreshing: true,
       refreshes: nextRefreshes,
-      statusText: "正在换一批不重样的新故事，请稍候……",
+      statusText: "正在换一批不重样的新知识卡片，请稍候……",
       statusTone: ""
     });
 
@@ -662,11 +673,12 @@ Page({
       this._applyPlaylist(
         playlist,
         false,
-        `已切换到今日第 ${nextRefreshes + 1} 批全新故事（共 ${playlist.length} 条，长短搭配 ${formatTime(totalSec)}）。`
+        `已切换到今日第 ${nextRefreshes + 1} 组全新知识卡（共 ${playlist.length} 篇，长短搭配 ${formatTime(totalSec)}）。`,
+        true
       );
       this.setData({
         refreshing: false,
-        playLabel: "点击播放"
+        playLabel: "语音伴读"
       });
     }, 220);
   },
@@ -684,7 +696,7 @@ Page({
         elapsedSeconds: beforeSec,
         progressPercent: Math.min(100, Number(((beforeSec / totalSec) * 100).toFixed(2))),
         timeLabel: `${formatTime(beforeSec)} / ${formatTime(totalSec)}`,
-        statusText: `已选第 ${index + 1} 条「${this.data.playlist[index].topic}」，点击播放即可收听。`
+        statusText: `已选第 ${index + 1} 篇「${this.data.playlist[index].topic}」，可阅读正文或点击语音伴读。`
       });
     }
   },
@@ -704,7 +716,7 @@ Page({
         elapsedSeconds: beforeSec,
         progressPercent: Math.min(100, Number(((beforeSec / totalSec) * 100).toFixed(2))),
         timeLabel: `${formatTime(beforeSec)} / ${formatTime(totalSec)}`,
-        statusText: `已预览「${topic}」主题，点击播放即可收听。`,
+        statusText: `已切换至「${topic}」主题卡片，可阅读正文或点击语音伴读。`,
         statusTone: ""
       });
       return;
@@ -724,7 +736,7 @@ Page({
     ) {
       nextList.pop();
     }
-    this._applyPlaylist(nextList, false, `已把「${topic}」主题放到播放单第一段。`);
+    this._applyPlaylist(nextList, false, `已把「${topic}」主题知识卡放到今日知识列表第一篇。`, true);
   },
 
   onSliderChanging(e) {

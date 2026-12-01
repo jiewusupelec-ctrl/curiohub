@@ -5,11 +5,10 @@
  */
 
 const REMOTE_BASE_URL = "https://jiewusupelec-ctrl.github.io/curiohub";
-const DEFAULT_COVER_URL = "https://jiewusupelec-ctrl.github.io/curiohub/assets/icons/wonderpod-icon-512.png";
 
-class KidsRadioAudioService {
+class KidsKnowledgeAudioService {
   constructor() {
-    this.bgAudio = null;
+    this.innerAudio = null;
     this.playlist = [];
     this.currentIndex = 0;
     this.voice = "female";
@@ -23,51 +22,48 @@ class KidsRadioAudioService {
   }
 
   _initManager() {
-    this._usingInnerFallback = false;
-    if (typeof wx !== "undefined" && typeof wx.getBackgroundAudioManager === "function") {
-      this.bgAudio = wx.getBackgroundAudioManager();
-    } else if (typeof wx !== "undefined" && typeof wx.createInnerAudioContext === "function") {
-      this.bgAudio = wx.createInnerAudioContext();
-      this._usingInnerFallback = true;
+    if (typeof wx !== "undefined" && typeof wx.createInnerAudioContext === "function") {
+      this.innerAudio = wx.createInnerAudioContext();
+      this.innerAudio.obeyMuteSwitch = false;
     }
 
-    if (!this.bgAudio) return;
+    if (!this.innerAudio) return;
     this._bindAudioEvents();
   }
 
-  _switchToInnerAudioFallback() {
+  _resetInnerContext() {
     if (typeof wx === "undefined" || typeof wx.createInnerAudioContext !== "function") return;
     try {
-      if (this.bgAudio && typeof this.bgAudio.stop === "function") {
-        this.bgAudio.stop();
+      if (this.innerAudio && typeof this.innerAudio.destroy === "function") {
+        this.innerAudio.destroy();
       }
     } catch (_) {}
-    this._usingInnerFallback = true;
-    this.bgAudio = wx.createInnerAudioContext();
+    this.innerAudio = wx.createInnerAudioContext();
+    this.innerAudio.obeyMuteSwitch = false;
     this._bindAudioEvents();
   }
 
   _bindAudioEvents() {
-    if (!this.bgAudio) return;
+    if (!this.innerAudio) return;
 
-    if (typeof this.bgAudio.onPlay === "function") {
-      this.bgAudio.onPlay(() => {
+    if (typeof this.innerAudio.onPlay === "function") {
+      this.innerAudio.onPlay(() => {
         this.playing = true;
         this.paused = false;
         this._emit("statechange", { event: "play" });
       });
     }
 
-    if (typeof this.bgAudio.onPause === "function") {
-      this.bgAudio.onPause(() => {
+    if (typeof this.innerAudio.onPause === "function") {
+      this.innerAudio.onPause(() => {
         this.playing = false;
         this.paused = true;
         this._emit("statechange", { event: "pause" });
       });
     }
 
-    if (typeof this.bgAudio.onStop === "function") {
-      this.bgAudio.onStop(() => {
+    if (typeof this.innerAudio.onStop === "function") {
+      this.innerAudio.onStop(() => {
         this.playing = false;
         this.paused = false;
         this.clipCurrentTime = 0;
@@ -75,16 +71,16 @@ class KidsRadioAudioService {
       });
     }
 
-    if (typeof this.bgAudio.onEnded === "function") {
-      this.bgAudio.onEnded(() => {
+    if (typeof this.innerAudio.onEnded === "function") {
+      this.innerAudio.onEnded(() => {
         this.next(true);
       });
     }
 
-    if (typeof this.bgAudio.onTimeUpdate === "function") {
-      this.bgAudio.onTimeUpdate(() => {
-        this.clipCurrentTime = Number(this.bgAudio.currentTime) || 0;
-        this.clipDuration = Number(this.bgAudio.duration) || this.getCurrentStoryDuration();
+    if (typeof this.innerAudio.onTimeUpdate === "function") {
+      this.innerAudio.onTimeUpdate(() => {
+        this.clipCurrentTime = Number(this.innerAudio.currentTime) || 0;
+        this.clipDuration = Number(this.innerAudio.duration) || this.getCurrentStoryDuration();
         this._emit("timeupdate", {
           clipCurrentTime: this.clipCurrentTime,
           clipDuration: this.clipDuration,
@@ -94,42 +90,11 @@ class KidsRadioAudioService {
       });
     }
 
-    if (typeof this.bgAudio.onError === "function") {
-      this.bgAudio.onError((err) => {
-        // If BackgroundAudioManager fails in DevTools/client, try InnerAudioContext fallback once before reporting error
-        if (!this._usingInnerFallback && typeof wx !== "undefined" && typeof wx.createInnerAudioContext === "function") {
-          const retryUrl = this.currentSrc;
-          const retryOffset = this.clipCurrentTime || 0;
-          this._switchToInnerAudioFallback();
-          if (retryUrl) {
-            this.currentSrc = retryUrl;
-            this.bgAudio.src = retryUrl;
-            if (retryOffset > 0 && "startTime" in this.bgAudio) {
-              this.bgAudio.startTime = Math.floor(retryOffset);
-            }
-            try {
-              this.bgAudio.play();
-              return;
-            } catch (_) {
-              // Continue to error handler below
-            }
-          }
-        }
+    if (typeof this.innerAudio.onError === "function") {
+      this.innerAudio.onError((err) => {
         this.playing = false;
         this.paused = false;
         this._emit("error", { error: err, failedStory: this.getCurrentStory(), failedIndex: this.currentIndex });
-      });
-    }
-
-    if (typeof this.bgAudio.onNext === "function") {
-      this.bgAudio.onNext(() => {
-        this.next(true);
-      });
-    }
-
-    if (typeof this.bgAudio.onPrev === "function") {
-      this.bgAudio.onPrev(() => {
-        this.prev(true);
       });
     }
   }
@@ -218,9 +183,9 @@ class KidsRadioAudioService {
     this.paused = false;
     this.clipCurrentTime = 0;
     this.currentSrc = "";
-    if (this.bgAudio && typeof this.bgAudio.stop === "function") {
+    if (this.innerAudio && typeof this.innerAudio.stop === "function") {
       try {
-        this.bgAudio.stop();
+        this.innerAudio.stop();
       } catch (_) {
         // Ignore stop errors when idle
       }
@@ -245,26 +210,26 @@ class KidsRadioAudioService {
       return;
     }
 
-    if (!this.bgAudio) return;
+    if (!this.innerAudio) {
+      this._initManager();
+    }
+    if (!this.innerAudio) return;
 
-    const voiceLabel = this.voice === "female" ? "晓晓女声" : "云希男声";
-    this.bgAudio.title = story.title || "WonderPod 小小知识电台";
-    this.bgAudio.epname = `${story.topic || "科学"} · WonderPod 好奇心电台`;
-    this.bgAudio.singer = `WonderPod 好奇心电台（${voiceLabel}）`;
-    this.bgAudio.coverImgUrl = DEFAULT_COVER_URL;
-    if (startOffsetSec > 0 && "startTime" in this.bgAudio) {
-      this.bgAudio.startTime = Math.floor(startOffsetSec);
-    } else if ("startTime" in this.bgAudio) {
-      this.bgAudio.startTime = 0;
+    try {
+      this.innerAudio.stop();
+    } catch (_) {}
+
+    if (startOffsetSec > 0 && "startTime" in this.innerAudio) {
+      this.innerAudio.startTime = Math.floor(startOffsetSec);
+    } else if ("startTime" in this.innerAudio) {
+      this.innerAudio.startTime = 0;
     }
     this.currentSrc = url;
-    this.bgAudio.src = url;
-    if (typeof this.bgAudio.play === "function") {
+    this.innerAudio.src = url;
+    if (typeof this.innerAudio.play === "function") {
       try {
-        this.bgAudio.play();
-      } catch (_) {
-        // BackgroundAudioManager auto-plays once src is assigned
-      }
+        this.innerAudio.play();
+      } catch (_) {}
     }
     this.playing = true;
     this.paused = false;
@@ -283,9 +248,9 @@ class KidsRadioAudioService {
   }
 
   pause() {
-    if (!this.bgAudio) return;
+    if (!this.innerAudio) return;
     try {
-      this.bgAudio.pause();
+      this.innerAudio.pause();
       this.playing = false;
       this.paused = true;
       this._emit("statechange", { event: "pause" });
@@ -295,7 +260,7 @@ class KidsRadioAudioService {
   }
 
   resume() {
-    if (!this.bgAudio) return;
+    if (!this.innerAudio) return;
     const story = this.getCurrentStory();
     const expectedUrl = this.resolveClipUrl(story, this.voice);
     if (!this.currentSrc || this.currentSrc !== expectedUrl) {
@@ -303,7 +268,7 @@ class KidsRadioAudioService {
       return;
     }
     try {
-      this.bgAudio.play();
+      this.innerAudio.play();
       this.playing = true;
       this.paused = false;
       this._emit("statechange", { event: "play" });
@@ -354,9 +319,9 @@ class KidsRadioAudioService {
     const maxSec = this.getStoryDuration(story);
     const target = Math.max(0, Math.min(maxSec - 1, Number(seconds) || 0));
     this.clipCurrentTime = target;
-    if (this.bgAudio && this.currentSrc && typeof this.bgAudio.seek === "function") {
+    if (this.innerAudio && this.currentSrc && typeof this.innerAudio.seek === "function") {
       try {
-        this.bgAudio.seek(target);
+        this.innerAudio.seek(target);
       } catch (_) {
         // Ignore seek error when paused
       }
@@ -405,9 +370,9 @@ class KidsRadioAudioService {
   }
 }
 
-const audioService = new KidsRadioAudioService();
+const audioService = new KidsKnowledgeAudioService();
 
 module.exports = {
   audioService,
-  KidsRadioAudioService
+  KidsKnowledgeAudioService
 };
