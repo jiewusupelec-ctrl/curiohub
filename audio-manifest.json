@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T03:19:15.197632+00:00",
+  "builtAt": "2026-12-01T11:09:10.885438+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,24 +8,25 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261120-fddde9ec8f",
-    "daily-20261126-91374f1def",
-    "daily-20261118-344d190c61",
-    "daily-20261121-776e6026b4",
-    "daily-20261119-363e00042c",
-    "daily-20261127-96c1b34048",
-    "daily-20261201-49affaf22c",
-    "daily-20261127-14c68956e4",
-    "daily-20261120-90aae4b26a",
-    "daily-20261122-755196a364",
-    "daily-20261119-d2727c0a8b",
-    "daily-20261123-17d3f552bb",
-    "daily-20261120-0c57e789aa",
-    "daily-20261120-807000b746",
-    "daily-20261124-bec09af73a",
-    "daily-20261126-f340aa54b5",
-    "daily-20261124-e75a87b1c5",
-    "daily-20261128-01ec354ffe"
+    "daily-20261201-b64f0e0f4a",
+    "daily-20261201-d90eb4ed5d",
+    "daily-20261114-77436d5bd3",
+    "daily-20261201-4a20a0001a",
+    "daily-20261201-abde05bdc8",
+    "daily-20261201-4893106bbd",
+    "daily-20261201-bf105b925c",
+    "daily-20261201-241faaaaaf",
+    "daily-20261201-a16b819862",
+    "daily-20261201-97c545b0d1",
+    "daily-20261201-8da7f467bc",
+    "daily-20261120-d24dce5338",
+    "daily-20261123-a8f50cc898",
+    "daily-20261119-9ddcace2dd",
+    "daily-20261124-88c68fb4d3",
+    "daily-20261126-5ee00321b7",
+    "daily-20261128-0830969252",
+    "daily-20261130-052c05acd3",
+    "daily-20261122-fa6a07c6e9"
   ],
   "stories": [
     {
@@ -45,6 +46,312 @@
         "male": "./audio/clips/male/daily-20261201-49affaf22c.mp3"
       },
       "updatedAt": "2026-12-01T03:18:35.442362+00:00"
+    },
+    {
+      "id": "daily-20261201-97c545b0d1",
+      "topic": "AI",
+      "title": "运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-nonprofit-sat-student-accounts-hacked.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击。故事要从研究人员观察到的具体线索说起：负责 SAT 和其他标准化考试的非营利组织美国大学理事会 (College Board) 表示，其系统遭到了“复杂的人工智能工具”的黑客攻击——这一漏洞发生在充满焦虑的大学招生季的高峰期。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 88,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-97c545b0d1.mp3",
+        "male": "./audio/clips/male/daily-20261201-97c545b0d1.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:31.656237+00:00"
+    },
+    {
+      "id": "daily-20261201-bf105b925c",
+      "topic": "科学",
+      "title": "普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能",
+      "source": "ScienceDaily AI & Math",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，ScienceDaily AI & Math报道了一条关于“普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能”的新进展。具体是怎么回事呢？原来，普林斯顿大学的科学家将数以万计的活脑细胞与微型电子设备融合在一起，创造出一种新型生物计算设备。创新的 3D 系统成功学会了区分不同的电信号模式，展示了活神经元的计算潜力。该技术可以帮助研究人员利用大脑卓越的能量效率来开发更可持续的人工智能系统。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+      "durationSec": 75,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-bf105b925c.mp3",
+        "male": "./audio/clips/male/daily-20261201-bf105b925c.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:31.753944+00:00"
+    },
+    {
+      "id": "daily-20261201-4a20a0001a",
+      "topic": "生物",
+      "title": "只饲养健康的狗可能会适得其反——从长远来看，预防腊肠犬疾病的努力会带来怎样…",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-11-healthy-dogs-backfire-efforts-disease.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，只饲养健康的狗可能会适得其反——从长远来看，预防腊肠犬疾病的努力会带来怎样…。如果你在狗身上发现了遗传病，那么显而易见的解决方案难道不是只培育最健康的动物吗。理论上，这样做可以尽快消除致病基因，因为父母都不会将该基因遗传给后代。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-4a20a0001a.mp3",
+        "male": "./audio/clips/male/daily-20261201-4a20a0001a.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:31.851847+00:00"
+    },
+    {
+      "id": "daily-20261201-e96a2bd9c4",
+      "topic": "生物",
+      "title": "科学家在1000年前的瓜子中发现了意想不到的东西",
+      "source": "ScienceDaily Plants & Animals",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，ScienceDaily Plants & Animals报道了一条关于“科学家在1000年前的瓜子中发现了意想不到的东西”的新进展。具体是怎么回事呢？原来，从中世纪中国港口发现的古代瓜子表明，几个世纪前种植的瓜子可能远不如现代品种甜，而且起源于南亚。它们翠绿的果肉也暗示了农作物的进化与中国古代艺术传统之间的显着联系。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+      "durationSec": 66,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-e96a2bd9c4.mp3",
+        "male": "./audio/clips/male/daily-20261201-e96a2bd9c4.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:31.945888+00:00"
+    },
+    {
+      "id": "daily-20261201-4893106bbd",
+      "topic": "简单政治",
+      "title": "新拨款支持南部非洲六个主要保护区的当地管理",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，Mongabay Wildlife报道了一条关于“新拨款支持南部非洲六个主要保护区的当地管理”的新进展。具体是怎么回事呢？原来，和平公园基金会是一家致力于保护南部非洲自然保护区的非营利组织，已获得 2920 万美元的赠款，用于加强该地区六个重要保护区的当地管理。这笔资金来自美国罗伯·沃尔顿基金会（Rob Walton Foundation）——由沃尔玛前董事长、美国零售商创始人的儿子建立——。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
+      "durationSec": 70,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-4893106bbd.mp3",
+        "male": "./audio/clips/male/daily-20261201-4893106bbd.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:32.570184+00:00"
+    },
+    {
+      "id": "daily-20261201-b39753607e",
+      "topic": "大自然",
+      "title": "降雨仍在继续，零售公园被淹近 200 人获救",
+      "source": "BBC Science & Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，BBC Science & Environment报道了一条关于“降雨仍在继续，零售公园被淹近 200 人获救”的新进展。具体是怎么回事呢？原来，经过一天的暴雨和洪水之后，苏格兰部分地区的道路和铁路仍然中断。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+      "durationSec": 53,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-b39753607e.mp3",
+        "male": "./audio/clips/male/daily-20261201-b39753607e.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:32.757291+00:00"
+    },
+    {
+      "id": "daily-20261201-abde05bdc8",
+      "topic": "大自然",
+      "title": "法官命令巴西加强扑灭森林火灾",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-brazil-forest.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Phys.org Earth的最新分享，法官命令巴西加强扑灭森林火灾。巴西最高法院法官周一命令政府加大对亚马逊地区森林火灾的扑灭力度，那里的烟雾笼罩着整个城市。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 38,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-abde05bdc8.mp3",
+        "male": "./audio/clips/male/daily-20261201-abde05bdc8.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:33.184139+00:00"
+    },
+    {
+      "id": "daily-20261201-d90eb4ed5d",
+      "topic": "地理",
+      "title": "地球的构造引擎可能在 25 亿年前就已启动",
+      "source": "ScienceDaily Earth & Climate",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。今天我们要深入聊聊来自ScienceDaily Earth & Climate的一篇特别报道：地球的构造引擎可能在 25 亿年前就已启动。故事要从研究人员观察到的具体线索说起：隐藏在古代岩石中的神秘化学指纹揭示了大约 25 亿年前地球地质历史的根本转变。科学家发现，地球最早地壳的痕迹突然从地质记录中消失，这标志着地球表面演化的巨大变化。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+      "durationSec": 88,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-d90eb4ed5d.mp3",
+        "male": "./audio/clips/male/daily-20261201-d90eb4ed5d.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:33.351458+00:00"
+    },
+    {
+      "id": "daily-20261201-74660c33b3",
+      "topic": "科技",
+      "title": "这种阻止子弹的金属泡沫可以使汽车变得更加安全",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。根据ScienceDaily Matter & Energy的最新分享，这种阻止子弹的金属泡沫可以使汽车变得更加安全。轻质金属泡沫可以彻底改变汽车安全性，模拟显示与传统设计相比，碰撞严重程度可降低高达 94%。该材料可以在不增加重量的情况下更有效地吸收冲击能量，还可以帮助保护电动汽车电池免受损坏和火灾。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-74660c33b3.mp3",
+        "male": "./audio/clips/male/daily-20261201-74660c33b3.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:33.572651+00:00"
+    },
+    {
+      "id": "daily-20261201-a16b819862",
+      "topic": "太空",
+      "title": "哈勃研究与银河系相似的星系",
+      "source": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，NASA Image of the Day报道了一条关于“哈勃研究与银河系相似的星系”的新进展。具体是怎么回事呢？原来，在今天的欧空局/哈勃本月图片中，一个带有银河棒的明亮星系占据了中心舞台。这个星系被称为 NGC 4394，位于后发座（Berenice's Hair）。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+      "durationSec": 59,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-a16b819862.mp3",
+        "male": "./audio/clips/male/daily-20261201-a16b819862.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:33.891447+00:00"
+    },
+    {
+      "id": "daily-20261201-0c478b2766",
+      "topic": "AI",
+      "title": "你的写作方式会影响人工智能对你的评价吗？研究发现隐藏的偏见",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自TechXplore AI的一篇特别报道：你的写作方式会影响人工智能对你的评价吗？研究发现隐藏的偏见。故事要从研究人员观察到的具体线索说起：随着大型语言模型 (LLM) 越来越多地参与日常决策——从公司筛选求职者、住房平台选择租户到健康诊所对患者进行分类——达尔豪斯研究人员正在深入研究这些工具是否继承了构建它们的人类的偏见。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 90,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-0c478b2766.mp3",
+        "male": "./audio/clips/male/daily-20261201-0c478b2766.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:34.647848+00:00"
+    },
+    {
+      "id": "daily-20261201-ab6a375bb9",
+      "topic": "金融",
+      "title": "朝霞让喜马拉雅山沐浴在金色之中",
+      "source": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，NASA Earth Observatory报道了一条关于“朝霞让喜马拉雅山沐浴在金色之中”的新进展。具体是怎么回事呢？原来，低角度的阳光照亮了最高的山峰，而周围的山谷则陷入了阴影。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+      "durationSec": 51,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-ab6a375bb9.mp3",
+        "male": "./audio/clips/male/daily-20261201-ab6a375bb9.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:34.760541+00:00"
+    },
+    {
+      "id": "daily-20261201-80d925ea49",
+      "topic": "地理",
+      "title": "科学家表示，最近发生的许多地震更多的是巧合，而不是令人担忧",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：科学家表示，最近发生的许多地震更多的是巧合，而不是令人担忧。故事要从研究人员观察到的具体线索说起：过去 11 天内发生了 15 次强烈地震，其中两次相对较大的地震在周日至周一之间仅相隔 10.5 小时。地震学家表示，虽然这似乎不常见，但这并不意外，也不是即将发生更大地震的迹象。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+      "durationSec": 89,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-80d925ea49.mp3",
+        "male": "./audio/clips/male/daily-20261201-80d925ea49.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:34.859992+00:00"
+    },
+    {
+      "id": "daily-20261201-8da7f467bc",
+      "topic": "科技",
+      "title": "哈佛大学的微型紫外线芯片可以帮助缩小量子计算机的尺寸",
+      "source": "ScienceDaily AI & Math",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。根据ScienceDaily AI & Math的最新分享，哈佛大学的微型紫外线芯片可以帮助缩小量子计算机的尺寸。哈佛大学领导的研究人员开发了一种微型装置，通过有效地将红光转换为紫外线，产生的紫外线比以前的同类方法多 120 倍。这一突破可以解锁更小的量子计算机、超精密原子钟和紧凑的环境传感器。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-8da7f467bc.mp3",
+        "male": "./audio/clips/male/daily-20261201-8da7f467bc.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:35.018645+00:00"
+    },
+    {
+      "id": "daily-20261201-241faaaaaf",
+      "topic": "航天",
+      "title": "碳足迹超越食品标签——减排需要涉及整个供应链",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-11-carbon-footprints-food-emissions-involve.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据Phys.org Earth的最新分享，碳足迹超越食品标签——减排需要涉及整个供应链。当您在超市购买食品时，您可能会看到有关可回收包装、负责任来源的成分或减少碳足迹的环保声明。但很难看到生产食品对环境的影响：种植农作物、制造化肥、生产动物饲料、加工原料和运输货物所产生的排放。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 49,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-241faaaaaf.mp3",
+        "male": "./audio/clips/male/daily-20261201-241faaaaaf.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:35.115690+00:00"
+    },
+    {
+      "id": "daily-20261201-696306cad3",
+      "topic": "简单政治",
+      "title": "黑洞碰撞可能遵循一个令人惊讶的简单自然法则",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据ScienceDaily Matter & Energy的最新分享，黑洞碰撞可能遵循一个令人惊讶的简单自然法则。物理学家可能发现了一个令人惊讶的简单规则，它控制着宇宙中最剧烈的现象之一：黑洞碰撞。研究人员发现，熵最大化原理可以非常准确地预测由此产生的黑洞的质量和自旋，而不是依赖极其复杂的计算。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 51,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-696306cad3.mp3",
+        "male": "./audio/clips/male/daily-20261201-696306cad3.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:35.227306+00:00"
+    },
+    {
+      "id": "daily-20261201-b64f0e0f4a",
+      "topic": "金融",
+      "title": "它正在为您列出清单并检查价格：人工智能假日购物",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-11-price-holiday-ai.html",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，TechXplore AI报道了一条关于“它正在为您列出清单并检查价格：人工智能假日购物”的新进展。具体是怎么回事呢？原来，从销售似乎每年都提早开始，到购物者清晨在大型商店外扎营抢购最优惠商品的愿望逐渐减弱，黑色星期五多年来发生了变化。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+      "durationSec": 58,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261201-b64f0e0f4a.mp3",
+        "male": "./audio/clips/male/daily-20261201-b64f0e0f4a.mp3"
+      },
+      "updatedAt": "2026-12-01T11:08:36.018173+00:00"
     },
     {
       "id": "daily-20261130-052c05acd3",
@@ -695,24 +1002,6 @@
       "updatedAt": "2026-11-25T05:00:23.332336+00:00"
     },
     {
-      "id": "daily-20261125-64da9ece60",
-      "topic": "科学",
-      "title": "神舟二十四号计划 25 日 8 时发射",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85977",
-      "date": "2026-11-25",
-      "publishedDate": "2026-11-25",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“神舟二十四号计划 25 日 8 时发射”的新进展。具体是怎么回事呢？原来，中国载人航天工程办公室星期二（11月24日）宣布，神舟二十四号计划于星期三（11月25日）早上8时18分发射。航天员乘组由汤洪波（指令长）、武毅以及巴基斯坦航天员穆罕默德·齐尚·阿里（载荷专家）组成。其中巴基斯坦航天员穆罕默德·齐尚·阿里（Muhammad Zeeshan Ali）将成为首位到访中国天宫空间站的外籍航天员，执行短期任务后将随神舟二十三号乘组返回地球。航天员汤洪波执行过神舟十二号、神舟十七号载人飞行任务。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-      "durationSec": 89,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261125-64da9ece60.mp3",
-        "male": "./audio/clips/male/daily-20261125-64da9ece60.mp3"
-      },
-      "updatedAt": "2026-11-25T05:00:46.895844+00:00"
-    },
-    {
       "id": "daily-20261125-cd3b3bc672",
       "topic": "航天",
       "title": "NASA 计划 2028 年发射验证核电推进技术的探测器",
@@ -1271,24 +1560,6 @@
       "updatedAt": "2026-11-22T02:34:35.966544+00:00"
     },
     {
-      "id": "daily-20261122-8e4de45f3a",
-      "topic": "AI",
-      "title": "在珊瑚礁海底安装“AI听诊器”：为什么健康的珊瑚礁听起来像噼里啪啦的篝火？",
-      "source": " Woods Hole / 海洋生物声学",
-      "url": "https://www.whoi.edu/coral-reef-acoustics-ai",
-      "date": "2026-11-22",
-      "publishedDate": "2026-11-22",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "如果潜入海底，你以为水下是一片寂静无声的世界吗？其实恰恰相反！一片健康的珊瑚礁，是海洋里最热闹的“交响乐团”。当海洋生物学家把水下麦克风放进生机勃勃的珊瑚礁时，耳机里传来的是一阵阵像篝火燃烧、又像煎培根一样噼里啪啦的响声，中间还夹杂着小丑鱼的咕噜声、鹦嘴鱼啃食珊瑚藻类的咔嚓声。那些噼里啪啦的底噪，其实是成千上万只躲在珊瑚缝隙里的鼓虾挥动大螯时打出的高压气泡破裂声！相反，如果一片珊瑚礁因为海水变暖发生了白化、鱼群和虾蟹纷纷离开，水下就会变得死气沉沉。过去，科学家要想检查几十平方公里的珊瑚礁健康状况，必须背着氧气瓶一次次潜水拍照，或者坐在实验室里听上千个小时的录音。现在，生态学家训练了一套专门倾听海底声音的AI声学模型。水下太阳能浮标每天二十四小时把海底录音传给AI，AI能自动分离出不同鱼类和无脊椎动物的发声频率，哪怕在浑浊的夜晚或大浪天，也能算出这片珊瑚礁的生物多样性得分。更有意思的是，科学家还在正在修复的人工珊瑚礁旁放上水下扬声器，播放AI精选的“健康珊瑚礁热闹音乐”，结果真的把远处的幼鱼和珊瑚虫幼虫吸引过来安家落户了！",
-      "durationSec": 99,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261122-8e4de45f3a.mp3",
-        "male": "./audio/clips/male/daily-20261122-8e4de45f3a.mp3"
-      },
-      "updatedAt": "2026-11-22T02:34:58.661525+00:00"
-    },
-    {
       "id": "daily-20261122-7ed9eb58c1",
       "topic": "金融",
       "title": "Waymo 无人驾驶出租车因旧金山洪水而陷入困境",
@@ -1341,24 +1612,6 @@
         "male": "./audio/clips/male/daily-20261122-b05e0b3ce5.mp3"
       },
       "updatedAt": "2026-11-22T16:29:56.139526+00:00"
-    },
-    {
-      "id": "daily-20261121-f88f017e1e",
-      "topic": "AI",
-      "title": "Anthropic 的数论学家声称证明黎曼猜想",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85949",
-      "date": "2026-11-21",
-      "publishedDate": "2026-11-21",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Anthropic 的数论学家声称证明黎曼猜想。故事要从研究人员观察到的具体线索说起：美国数学家 Levent Alpöge 以数论和算术统计方面的工作著称，他目前在 AI 公司 Anthropic 工作。他发表声明，声称与公司 AI 工具 Claude 合作获得了数论经典难题黎曼猜想的一般性证明。他们发现了黎曼猜想的一个证明，而这个证明方法可以进一步证明广义黎曼猜想和扩展黎曼猜想。他称论证过程极其冗长，形式化工作已经完成，但产生的文档难以阅读，他表示正致力于对其进行简化，使其更通俗易懂。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 108,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261121-f88f017e1e.mp3",
-        "male": "./audio/clips/male/daily-20261121-f88f017e1e.mp3"
-      },
-      "updatedAt": "2026-11-21T03:25:15.868319+00:00"
     },
     {
       "id": "daily-20261121-d03ae3ab66",
@@ -1595,24 +1848,6 @@
       "updatedAt": "2026-11-21T16:16:39.420539+00:00"
     },
     {
-      "id": "daily-20261120-8613064aae",
-      "topic": "生物",
-      "title": "云南发现蒙多草新品种",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-11-mondo-grass-species-yunnan.html",
-      "date": "2026-11-20",
-      "publishedDate": "2026-11-20",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“云南发现蒙多草新品种”的新进展。具体是怎么回事呢？原来，植物学家在中国东南部的云南文山国家级自然保护区描述了一种新的麦冬物种。他们将其命名为麦冬 (Ophiopogon longiscapus)，因为它具有异常长的花茎或花葶。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-      "durationSec": 59,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261120-8613064aae.mp3",
-        "male": "./audio/clips/male/daily-20261120-8613064aae.mp3"
-      },
-      "updatedAt": "2026-11-20T03:41:42.577594+00:00"
-    },
-    {
       "id": "daily-20261120-cced664dad",
       "topic": "大自然",
       "title": "科学家测试了 212 种植物性食品。每一颗都含有真菌毒素",
@@ -1719,24 +1954,6 @@
         "male": "./audio/clips/male/daily-20261120-63dbb453e5.mp3"
       },
       "updatedAt": "2026-11-20T03:41:44.167669+00:00"
-    },
-    {
-      "id": "daily-20261120-93aa0cf86e",
-      "topic": "生物",
-      "title": "深海猪的皮下生活着一些奇怪的东西",
-      "source": "ScienceDaily Plants & Animals",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261118065512.htm",
-      "date": "2026-11-20",
-      "publishedDate": "2026-11-20",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，ScienceDaily Plants & Animals报道了一条关于“深海猪的皮下生活着一些奇怪的东西”的新进展。具体是怎么回事呢？原来，科学家们在被称为海猪的深海生物的皮肤下发现了一种奇怪的细菌，揭示了一种意想不到的生物伙伴关系。这种微生物的基因组异常微小，但其超过四分之一的 DNA 用于制造表面蛋白，其中一些蛋白异常大。研究人员怀疑它的生存很大程度上依赖于宿主，但海猪得到的回报仍然是个谜。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-      "durationSec": 73,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261120-93aa0cf86e.mp3",
-        "male": "./audio/clips/male/daily-20261120-93aa0cf86e.mp3"
-      },
-      "updatedAt": "2026-11-20T03:41:44.381178+00:00"
     },
     {
       "id": "daily-20261120-25b27a09eb",
@@ -1883,24 +2100,6 @@
       "updatedAt": "2026-11-20T17:07:38.739531+00:00"
     },
     {
-      "id": "daily-20261119-4be9bd60e3",
-      "topic": "大自然",
-      "title": "史前生态系统可能为预防未来野火提供线索",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-11-prehistoric-ecosystems-clues-future-wildfires.html",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：史前生态系统可能为预防未来野火提供线索。故事要从研究人员观察到的具体线索说起：带回大型食草动物有助于保护欧洲乡村景观并降低野火风险吗。这是萨拉戈萨大学最近发表在《生态系统服务》杂志上的一项国际研究探讨的关键问题之一。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-      "durationSec": 81,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-4be9bd60e3.mp3",
-        "male": "./audio/clips/male/daily-20261119-4be9bd60e3.mp3"
-      },
-      "updatedAt": "2026-11-19T03:48:23.619755+00:00"
-    },
-    {
       "id": "daily-20261119-dd372e073c",
       "topic": "地理",
       "title": "超过十亿年的地球历史消失了。科学家可能终于知道原因了",
@@ -1971,24 +2170,6 @@
         "male": "./audio/clips/male/daily-20261119-d2727c0a8b.mp3"
       },
       "updatedAt": "2026-11-19T03:48:26.902284+00:00"
-    },
-    {
-      "id": "daily-20261119-363e00042c",
-      "topic": "大自然",
-      "title": "暴雨导致南佛罗里达州大范围洪水泛滥",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/videos/crgj3205jv98o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据BBC Science & Environment的最新分享，暴雨导致南佛罗里达州大范围洪水泛滥。由于学校、道路、医院和机场受到影响，整个社区仍然被水淹没。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 36,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-363e00042c.mp3",
-        "male": "./audio/clips/male/daily-20261119-363e00042c.mp3"
-      },
-      "updatedAt": "2026-11-19T03:48:29.201645+00:00"
     },
     {
       "id": "daily-20261119-947da179bb",
@@ -2117,42 +2298,6 @@
       "updatedAt": "2026-11-18T03:50:35.874242+00:00"
     },
     {
-      "id": "daily-20261118-bb697c9704",
-      "topic": "地理",
-      "title": "塞拉雪季开始了",
-      "source": "NASA Earth Observatory",
-      "url": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
-      "date": "2026-11-18",
-      "publishedDate": "2026-11-18",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。今天我们要深入聊聊来自NASA Earth Observatory的一篇特别报道：塞拉雪季开始了。故事要从研究人员观察到的具体线索说起：2026 年 11 月中旬，一场大范围的早季暴风雪将加利福尼亚的山脉覆盖为白色。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-      "durationSec": 75,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261118-bb697c9704.mp3",
-        "male": "./audio/clips/male/daily-20261118-bb697c9704.mp3"
-      },
-      "updatedAt": "2026-11-18T17:23:47.731561+00:00"
-    },
-    {
-      "id": "daily-20261118-dda1d187ca",
-      "topic": "地理",
-      "title": "印度尼西亚可能需要 350 年才能恢复 2026 年山火烧毁的土地",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-11-indonesia-years-recover-wildfires.html",
-      "date": "2026-11-18",
-      "publishedDate": "2026-11-18",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“印度尼西亚可能需要 350 年才能恢复 2026 年山火烧毁的土地”的新进展。具体是怎么回事呢？原来，2026 年的大部分时间里，从巴布亚岛的稀树草原到苏门答腊岛和婆罗洲的泥炭地，印度尼西亚各地都发生了火灾。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-      "durationSec": 58,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261118-dda1d187ca.mp3",
-        "male": "./audio/clips/male/daily-20261118-dda1d187ca.mp3"
-      },
-      "updatedAt": "2026-11-18T17:23:49.131810+00:00"
-    },
-    {
       "id": "daily-20261118-ce0abca3bd",
       "topic": "科技",
       "title": "科学家利用维生素 B12 创造出一种非凡的新型可充电电池",
@@ -2187,24 +2332,6 @@
         "male": "./audio/clips/male/daily-20261118-7caf86df74.mp3"
       },
       "updatedAt": "2026-11-18T17:23:53.550152+00:00"
-    },
-    {
-      "id": "daily-20261118-1a2db6ffed",
-      "topic": "简单政治",
-      "title": "特斯拉以 3 万美元向客户出售 Cybercab 然后每月收 299 美元",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85926",
-      "date": "2026-11-18",
-      "publishedDate": "2026-11-18",
-      "isToday": false,
-      "lengthCategory": "long",
-      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：特斯拉以 3 万美元向客户出售 Cybercab 然后每月收 299 美元。故事要从研究人员观察到的具体线索说起：特斯拉宣布以 3 万美元向特选客户出售无人驾驶汽车 Cybercab，然后每月必须支付 299 美元否则汽车不会启动。Cybercab 类似 Waymo 旗下的无人驾驶出租车，没有方向盘也没有刹车踏板，但不同的是 Waymo 的汽车提供的网约车服务，而特斯拉计划将其提供给少许客户。分析师认为这类似花 3 万美元买下一个特许经营权。特斯拉称，如果 Cybercab 车主未能按时足额缴纳费用，汽车会停止工作。如果车主试图在不支持该服务的区域（目前仅限于佛罗里达州和德克萨斯州部分城市）使用汽车，它同样无法工作。如果车主有任何被认定为未经授权或不当的行为，特斯拉有权暂停或取消其订阅，届时汽车将停止工作。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-      "durationSec": 132,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261118-1a2db6ffed.mp3",
-        "male": "./audio/clips/male/daily-20261118-1a2db6ffed.mp3"
-      },
-      "updatedAt": "2026-11-18T17:23:54.764692+00:00"
     },
     {
       "id": "daily-20261118-49c56cb191",
@@ -2315,42 +2442,6 @@
       "updatedAt": "2026-11-17T04:44:15.394068+00:00"
     },
     {
-      "id": "daily-20261117-a9455a6e08",
-      "topic": "简单政治",
-      "title": "科学史上的今天（2009年）：东安格利亚大学气候研究小组的管理员发现他们的…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/University_of_East_Anglia",
-      "date": "2026-11-17",
-      "publishedDate": "2026-11-17",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（2009年）：东安格利亚大学气候研究小组的管理员发现他们的…”的新进展。具体是怎么回事呢？原来，东安格利亚大学（UEA）是英国诺里奇的一所公立研究型大学。该大学成立于 1963 年，位于市中心以西，校园占地 360 英亩（150 公顷），拥有四个院系和 26 个学院。它是 BBSRC 资助的五个研究园区之一，拥有 40 家企业、四个独立研究机构和一家教学医院。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-      "durationSec": 78,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261117-a9455a6e08.mp3",
-        "male": "./audio/clips/male/daily-20261117-a9455a6e08.mp3"
-      },
-      "updatedAt": "2026-11-17T04:44:17.053991+00:00"
-    },
-    {
-      "id": "daily-20261117-c718faf160",
-      "topic": "金融",
-      "title": "科学史上的今天（1989年）：华特迪士尼影业在影院上映了《小美人鱼》，开启…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/Walt_Disney_Pictures",
-      "date": "2026-11-17",
-      "publishedDate": "2026-11-17",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（1989年）：华特迪士尼影业在影院上映了《小美人鱼》，开启…。故事要从研究人员观察到的具体线索说起：华特迪士尼影业是一家美国电影制作公司，是华特迪士尼工作室的一个部门，而华特迪士尼工作室是华特迪士尼公司旗下迪士尼娱乐部门的一个部门。该工作室成立于 1923 年 10 月 16 日，是华特迪士尼影城旗下真人故事片的旗舰制作商，总部位于加利福尼亚州伯班克的华特迪士尼影城。Animated films produced by Walt Disney Animation Studios and Pixar Animation Studios are also released under the studio banner. Walt Disney Studios Motion Pictures distributes and markets the films produced by Walt Disney Pictures.。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
-      "durationSec": 115,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261117-c718faf160.mp3",
-        "male": "./audio/clips/male/daily-20261117-c718faf160.mp3"
-      },
-      "updatedAt": "2026-11-17T04:44:21.532022+00:00"
-    },
-    {
       "id": "daily-20261117-5aff358b7a",
       "topic": "航天",
       "title": "发射预览：阿丽亚娜 6 号将发射亚马逊卫星，猎鹰 9 号将发射政府任务",
@@ -2367,42 +2458,6 @@
         "male": "./audio/clips/male/daily-20261117-5aff358b7a.mp3"
       },
       "updatedAt": "2026-11-17T04:44:24.542897+00:00"
-    },
-    {
-      "id": "daily-20261117-f170088113",
-      "topic": "金融",
-      "title": "古代丝绸之路上的骆驼商队，隔着几千公里不带现金怎么付钱？飞钱与汇票的发明",
-      "source": "中国金融博物馆 / 丝路历史",
-      "url": "http://www.cnm.com.cn/feiqian-history",
-      "date": "2026-11-17",
-      "publishedDate": "2026-11-17",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "在一千两百多年前的唐朝，长安城的市场上热闹非凡，来自中亚、波斯和江南的商人每天都在买卖丝绸、茶叶、瓷器和香料。当时的商人们遇到了一个头疼的大难题：唐朝通用的货币是铜钱，一串“一贯钱”有一千枚铜钱，足足有六斤多重！假如一位江西茶商把一整船茶叶运到长安城卖掉，赚了一万贯铜钱，总重量高达六万斤！如果他要把这笔钱运回江西老家，不仅要雇几十辆马车和船只，路上翻山越水还可能遇到山洪或强盗，运费甚至比茶叶利润还要高。怎样才能不搬运一粒铜钱，就把巨款安全送回千里之外的老家呢？唐朝人发明了一种极其聪明的金融工具——“飞钱”，意思是“会飞的钱”！具体怎么操作呢？江西各地的官府或大商号在首都长安设有办事处，叫做“进奏院”。茶商在长安卖完茶叶后，直接把沉甸甸的铜钱交给江西驻长安的办事处；办事处收下钱，开给他一张特制的凭证纸条，把纸条从中间一撕为二，茶商拿右半张，办事处把左半张通过快马驿站寄回江西老家。茶商自己只需把薄薄的半张纸条贴身藏在衣服里，轻松骑马回江西。到家后，把两半纸条放在一起核对字迹、印章和撕口，只要严丝合缝，当地库房立刻把一万贯铜钱如数付给他！与此同时，长安办事处收下的那笔铜钱，正好可以直接留在京城缴纳地方税款或者采购北方货物，两边都不需要来回拉铜钱了。唐朝的“飞钱”，就是全世界最早的异地汇票，用一张对账凭证代替了千万斤金属的奔波。",
-      "durationSec": 120,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261117-f170088113.mp3",
-        "male": "./audio/clips/male/daily-20261117-f170088113.mp3"
-      },
-      "updatedAt": "2026-11-17T04:44:24.694613+00:00"
-    },
-    {
-      "id": "daily-20261116-5d04dde750",
-      "topic": "科技",
-      "title": "物理学家使用激光来解锁晶体隐藏的电力",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261112230500.htm",
-      "date": "2026-11-16",
-      "publishedDate": "2026-11-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。最近，ScienceDaily AI & Math报道了一条关于“物理学家使用激光来解锁晶体隐藏的电力”的新进展。具体是怎么回事呢？原来，科学家们发现了如何使用激光闪光来组织晶体内的微小电子区域，解决了数十年来有关材料行为的谜团。激光诱导对准仅持续万亿分之一秒，但这一突破可能为处理和存储信息的新方法打开大门。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
-      "durationSec": 64,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261116-5d04dde750.mp3",
-        "male": "./audio/clips/male/daily-20261116-5d04dde750.mp3"
-      },
-      "updatedAt": "2026-11-16T02:21:42.617468+00:00"
     },
     {
       "id": "daily-20261116-e3d27973e9",
@@ -2439,24 +2494,6 @@
         "male": "./audio/clips/male/daily-20261116-49eaf882bd.mp3"
       },
       "updatedAt": "2026-11-16T02:21:45.068828+00:00"
-    },
-    {
-      "id": "daily-20261116-e15cdaf632",
-      "topic": "科技",
-      "title": "在这台量子计算机内，内存像吉他弦一样振动",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261109205416.htm",
-      "date": "2026-11-16",
-      "publishedDate": "2026-11-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。根据ScienceDaily AI & Math的最新分享，在这台量子计算机内，内存像吉他弦一样振动。研究人员创造了一种量子计算机，可以在微观振动中存储信息，这有可能使量子计算机更小、更强大、更能保存信息。这一突破成功地展示了先进的量子计算，并有助于克服实际量子计算的主要障碍。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 47,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261116-e15cdaf632.mp3",
-        "male": "./audio/clips/male/daily-20261116-e15cdaf632.mp3"
-      },
-      "updatedAt": "2026-11-16T02:21:49.510178+00:00"
     },
     {
       "id": "daily-20261116-48082d7653",
@@ -2513,24 +2550,6 @@
       "updatedAt": "2026-11-15T02:05:47.144240+00:00"
     },
     {
-      "id": "daily-20261114-59087c8e17",
-      "topic": "航天",
-      "title": "科学史上的今天（1969年）：阿波罗12号从肯尼迪航天中心发射升空，后来成…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/Apollo_12",
-      "date": "2026-11-14",
-      "publishedDate": "2026-11-14",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1969年）：阿波罗12号从肯尼迪航天中心发射升空，后来成…。阿波罗12号是美国阿波罗计划中的第六次载人飞行，也是第二次登陆月球。它于 1969 年 11 月 14 日由美国宇航局从佛罗里达州肯尼迪航天中心发射升空，并于 1969 年 11 月 19 日登陆月球上被称为风暴洋的部分。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 53,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261114-59087c8e17.mp3",
-        "male": "./audio/clips/male/daily-20261114-59087c8e17.mp3"
-      },
-      "updatedAt": "2026-11-14T15:14:13.598773+00:00"
-    },
-    {
       "id": "daily-20261114-a02ce43f3c",
       "topic": "太空",
       "title": "科学史上的今天（1680年）：德国天文学家戈特弗里德·基希发现了1680年…",
@@ -2583,24 +2602,6 @@
         "male": "./audio/clips/male/daily-20261114-77436d5bd3.mp3"
       },
       "updatedAt": "2026-11-14T15:45:51.576124+00:00"
-    },
-    {
-      "id": "daily-20261113-03c2d7073a",
-      "topic": "太空",
-      "title": "APOD：2026 年 11 月 13 日 – NGC 206 和仙女座星云",
-      "source": "Spaceflight News · NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/",
-      "date": "2026-11-13",
-      "publishedDate": "2026-11-13",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自Spaceflight News · NASA的一篇特别报道：APOD：2026 年 11 月 13 日 – NGC 206 和仙女座星云。故事要从研究人员观察到的具体线索说起：APOD 科学 APOD APOD：2026 年 11 月 13 日 – NGC… 今天的 APOD 存档提交索引 搜索日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
-      "durationSec": 97,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261113-03c2d7073a.mp3",
-        "male": "./audio/clips/male/daily-20261113-03c2d7073a.mp3"
-      },
-      "updatedAt": "2026-11-13T16:36:45.428103+00:00"
     }
   ],
   "verifiedClipCount": 286
