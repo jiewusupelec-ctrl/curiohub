@@ -75,6 +75,22 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261201-49affaf22c",
+    "topic": "科学",
+    "title": "新百伦日本逾 370 万客户信息泄露",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86030",
+    "date": "2026-12-01",
+    "publishedDate": "2026-12-01",
+    "lengthCategory": "short",
+    "durationSec": 39,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，新百伦日本逾 370 万客户信息泄露。新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-49affaf22c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-49affaf22c.mp3"
+    }
+  },
+  {
     "id": "daily-20261130-052c05acd3",
     "topic": "科学",
     "title": "天文学家在月球表面下发现巨大隧道证据",
@@ -184,22 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-48a655642b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-48a655642b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261127-688c220e8b",
-    "topic": "科学",
-    "title": "艾滋病疫苗终于触手可及",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86000",
-    "date": "2026-11-27",
-    "publishedDate": "2026-11-27",
-    "lengthCategory": "medium",
-    "durationSec": 119,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：艾滋病疫苗终于触手可及。故事要从研究人员观察到的具体线索说起：本世纪初，南非 KwaZulu-Natal 省的一名年轻女性感染了 HIV。她本可能成为统计数字的一部分，但通过参与 HIV 研究她却给数百万人带来了希望。她被发现能对 HIV 病毒产生极其强烈的免疫反应。她需要在药物的帮助下才能控制病毒，但她体内的抗体被认为至今发现的最强效 HIV 抗体之一。在科学文献里她被称为 CAP256。科学家现在认为，通过模拟她感染 HIV 过程中的部分关键元素，能训练其他人的免疫系统产生同样强效的抗体去阻断多种不同的 HIV 毒株，最终研发出一种能彻底阻断 HIV 感染疫苗。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-688c220e8b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-688c220e8b.mp3"
     }
   },
   {
@@ -584,22 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261124-1029f2057a.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261124-1029f2057a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-5db93cc56e",
-    "topic": "AI",
-    "title": "人工智能代理团队能否重现人类决策的连锁反应？",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-teams-ai-agents-recreate-chain.html",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "medium",
-    "durationSec": 91,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：人工智能代理团队能否重现人类决策的连锁反应？。故事要从研究人员观察到的具体线索说起：2020 年 COVID-19 大流行之初，人们囤积卫生纸。根据 Woolworths 连锁超市 2020 年年度报告，仅澳大利亚人就在一周内从该连锁超市购买了 3970 万个面包卷。这并不是唯一一次对短缺的恐惧升级。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-5db93cc56e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-5db93cc56e.mp3"
     }
   },
   {

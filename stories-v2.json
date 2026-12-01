@@ -1,5 +1,23 @@
 [
   {
+    "id": "daily-20261201-49affaf22c",
+    "topic": "科学",
+    "title": "新百伦日本逾 370 万客户信息泄露",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86030",
+    "date": "2026-12-01",
+    "publishedDate": "2026-12-01",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，新百伦日本逾 370 万客户信息泄露。新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 39,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261201-49affaf22c.mp3",
+      "male": "./audio/clips/male/daily-20261201-49affaf22c.mp3"
+    },
+    "updatedAt": "2026-12-01T03:18:35.442362+00:00"
+  },
+  {
     "id": "daily-20261130-052c05acd3",
     "topic": "科学",
     "title": "天文学家在月球表面下发现巨大隧道证据",
@@ -7,7 +25,7 @@
     "url": "https://www.solidot.org/story?sid=86022",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，天文学家在月球表面下发现巨大隧道证据。科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 42,
@@ -25,7 +43,7 @@
     "url": "https://www.solidot.org/story?sid=86016",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，Solidot 奇客科学报道了一条关于“科学家用海鸟监视关闭 AIS 信号的船只”的新进展。具体是怎么回事呢？原来，并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
     "durationSec": 69,
@@ -43,7 +61,7 @@
     "url": "https://www.solidot.org/story?sid=86033",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "long",
     "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Signal 将阻止 AI 助手通过屏幕读取消息。故事要从研究人员观察到的具体线索说起：越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户需要将 Signal 更新至 v8.35.1 或更高版本。在 iPhone 上，如果运行 iOS 27 和 Signal 8.37 或更高版本，那么 Block Siri AI 功能默认启用了。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "durationSec": 135,
@@ -61,7 +79,7 @@
     "url": "https://www.solidot.org/story?sid=86032",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Solidot 奇客科学报道了一条关于“罕见基因突变对身高影响最多高达 17 厘米”的新进展。具体是怎么回事呢？原来，美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
     "durationSec": 77,
@@ -79,7 +97,7 @@
     "url": "https://www.solidot.org/story?sid=86031",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，加纳金融系统在遭网络攻击后限制取款。在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 42,
@@ -97,7 +115,7 @@
     "url": "https://www.solidot.org/story?sid=86028",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，微软将弃用其 Telnet 应用。微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 37,
@@ -115,7 +133,7 @@
     "url": "https://www.solidot.org/story?sid=86026",
     "date": "2026-11-30",
     "publishedDate": "2026-11-30",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：全世界 20 年内净减少 1.77 亿公顷天然林。故事要从研究人员观察到的具体线索说起：天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "durationSec": 111,
@@ -700,24 +718,6 @@
       "male": "./audio/clips/male/daily-20261125-fe02521d12.mp3"
     },
     "updatedAt": "2026-11-25T18:44:38.575205+00:00"
-  },
-  {
-    "id": "daily-20261124-ec67a59de5",
-    "topic": "科学",
-    "title": "CachyOS 支持 Easy Anti-Cheat v2",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85971",
-    "date": "2026-11-24",
-    "publishedDate": "2026-11-24",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，CachyOS 支持 Easy Anti-Cheat v2。基于 Arch Linux、专注于高性能优化的发行版 CachyOS 释出了最新版本 CachyOS November 2026，主要变化是为需要运行反作弊工具的 Linux 多人游戏提供了 Easy Anti-Cheat v2 支持。其它变化包括：用于回滚受损系统的新恢复环境 cachyos-recovery；引入新 UI 的 CachyOS Package Installer v2；取代 KMS 和 nvidia-module-loader 的 cachyos-drm-awaiter，确保在显示管理器启动前已完成加载 GPU 驱动；等等。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 63,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261124-ec67a59de5.mp3",
-      "male": "./audio/clips/male/daily-20261124-ec67a59de5.mp3"
-    },
-    "updatedAt": "2026-11-24T06:19:13.488110+00:00"
   },
   {
     "id": "daily-20261124-23e31b5322",
@@ -2086,24 +2086,6 @@
       "male": "./audio/clips/male/daily-20261118-370bb2e933.mp3"
     },
     "updatedAt": "2026-11-18T03:50:35.874242+00:00"
-  },
-  {
-    "id": "daily-20261118-3104d57ba2",
-    "topic": "大自然",
-    "title": "不丹因保持 70% 的森林覆盖率而获得 130 万美元的 Earthsho…",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/11/bhutan-wins-1-3m-earthshot-prize-for-maintaining-70-forest-cover/",
-    "date": "2026-11-18",
-    "publishedDate": "2026-11-18",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Mongabay Wildlife的最新分享，不丹因保持 70% 的森林覆盖率而获得 130 万美元的 Earthsho…。不丹因其在保护喜马拉雅森林方面所做的工作而被授予 2026 年 Earthshot 奖获得者之一，并获得 100 万英镑（约合 130 万美元），以扩大其国家景观恢复工作。不丹是一个拥有 80 万人口的喜马拉雅王国，因书写自然而获得“保护和恢复自然”类别的认可。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 53,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261118-3104d57ba2.mp3",
-      "male": "./audio/clips/male/daily-20261118-3104d57ba2.mp3"
-    },
-    "updatedAt": "2026-11-18T17:23:46.806115+00:00"
   },
   {
     "id": "daily-20261118-bb697c9704",
