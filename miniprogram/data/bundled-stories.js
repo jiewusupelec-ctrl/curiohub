@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261202-93a7ba7132",
+    "topic": "科学",
+    "title": "音频世界模型将声源锚定在 3D 场景中",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据TechXplore AI的最新分享，音频世界模型将声源锚定在 3D 场景中。When it comes to realistic immersive technology, what someone hears is as important as what they see.这就是佐治亚理工学院和杜比实验室的研究人员引入新的音频世界模型的原因，该世界模型在 3D 环境中包含身临其境、空间一致的音频。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-93a7ba7132.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-93a7ba7132.mp3"
+    }
+  },
+  {
+    "id": "daily-20261202-ec9194669b",
+    "topic": "科学",
+    "title": "新药即使在富含脂肪和糖的饮食中也能燃烧脂肪",
+    "source": "ScienceDaily All",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "medium",
+    "durationSec": 97,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：新药即使在富含脂肪和糖的饮食中也能燃烧脂肪。故事要从研究人员观察到的具体线索说起：研究人员开发了一种实验药物，尽管小鼠终生饮食富含糖和脂肪，但仍能保持苗条和健康。该药物的作用是限制镁向线粒体的转运，有效释放新陈代谢的隐藏制动器，使细胞更有效地处理脂肪和糖。这一发现可能会带来针对肥胖、脂肪肝疾病和相关代谢疾病的新疗法。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-ec9194669b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-ec9194669b.mp3"
+    }
+  },
+  {
     "id": "daily-20261201-49affaf22c",
     "topic": "科学",
     "title": "新百伦日本逾 370 万客户信息泄露",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261128-01ec354ffe",
-    "topic": "科学",
-    "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86015",
-    "date": "2026-11-28",
-    "publishedDate": "2026-11-28",
-    "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，Kimi 向科学家提供最高 2 万美元 API 免费额度。Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261128-01ec354ffe.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261128-01ec354ffe.mp3"
-    }
-  },
-  {
-    "id": "daily-20261128-c3062005ac",
-    "topic": "科学",
-    "title": "旅行者 1 号发回无法解读的信息",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86009",
-    "date": "2026-11-28",
-    "publishedDate": "2026-11-28",
+    "id": "daily-20261202-fe543ece2f",
+    "topic": "航天",
+    "title": "科学史上的今天（1823年）：美国president James Monr…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/James_Monroe",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
     "lengthCategory": "medium",
-    "durationSec": 88,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“旅行者 1 号发回无法解读的信息”的新进展。具体是怎么回事呢？原来，北京时间 11 月 18 日 18 时 16 分 07 秒，旅行者 1 号与地球的距离达到约 259 亿公里，相当于光在真空中传播 24 小时的距离，也就是一光日。但与此同时旅行者 1 号出现了技术故障，给这一里程碑时刻蒙上了一层阴影。11 月 14 日旅行者 1 号发回的信号缺乏帧同步信息，意味着 NASA 无法解读接收到的科学数据或工程数据。遥测数据的缺乏让任务控制人员无法监测其运行状态，也无法获取其在星际空间收集到的测量结果。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "durationSec": 82,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1823年）：美国president James Monr…”的新进展。具体是怎么回事呢？原来，詹姆斯·门罗 (James Monroe) 是美国开国元勋和第五任总统，任期从 1817 年至 1825 年。他是最后一位担任总统的开国元勋。作为民主共和党成员，他的总统任期恰逢“好感时代”，美国政治的第一党制随着联邦党的垮台而结束。他还颁布了“门罗主义”，将任何形式的外国对西半球的干涉视为针对美国的敌对行为，并且他的主义在进入21世纪后仍然受到谴责、恢复和重新解释。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261128-c3062005ac.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261128-c3062005ac.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-fe543ece2f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-fe543ece2f.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261120-63dbb453e5",
-    "topic": "航天",
-    "title": "现场报道：SpaceX 将为美国太空部队发射机密有效载荷",
-    "source": "Spaceflight News · Spaceflight Now",
-    "url": "https://spaceflightnow.com/2026/11/19/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-2/",
-    "date": "2026-11-20",
-    "publishedDate": "2026-11-20",
+    "id": "daily-20261202-395bd2f74d",
+    "topic": "太空",
+    "title": "哈勃观测星海",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
     "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据Spaceflight News · Spaceflight Now的最新分享，现场报道：SpaceX 将为美国太空部队发射机密有效载荷。此次任务是美国太空军执行的一系列“R”任务中的最新一项。定于晚上 8:32 从东 4 号发射台起飞。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 53,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，NASA Image of the Day报道了一条关于“哈勃观测星海”的新进展。具体是怎么回事呢？原来，这张美国宇航局哈勃太空望远镜的图像充满了彩虹色的星星，将帮助研究人员解释同一地区未来南希·格雷斯·罗马太空望远镜的数据。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261120-63dbb453e5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261120-63dbb453e5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-395bd2f74d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-395bd2f74d.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261119-adb130866a",
-    "topic": "太空",
-    "title": "建造月球基地的秘密可能隐藏在应急毯中",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261115085549.htm",
-    "date": "2026-11-19",
-    "publishedDate": "2026-11-19",
+    "id": "daily-20261202-7392534e36",
+    "topic": "AI",
+    "title": "您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-email-ai-agent-human-machine.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
     "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，ScienceDaily Matter & Energy报道了一条关于“建造月球基地的秘密可能隐藏在应急毯中”的新进展。具体是怎么回事呢？原来，科学家们将应急毯中使用的薄塑料变成了非常坚固的隔热材料，可以帮助宇航员在月球的极端温度下生存。这种材料由数百层堆叠而成，能够承受挤压压力而不会失去热保护能力，这可能为更坚固、更持久的月球栖息地铺平道路。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "durationSec": 68,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？”的新进展。具体是怎么回事呢？原来，在过去的几个月里，我的工作收件箱焕发了活力。Emails are more polished, and typos are gone. Colleagues who once misspelled their own names in a rushed sign-off now send long, well-organized messages with bullet points, bold headings and flawless punctuation.。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261119-adb130866a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261119-adb130866a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-7392534e36.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-7392534e36.mp3"
+    }
+  },
+  {
+    "id": "daily-20261202-56b5965f35",
+    "topic": "AI",
+    "title": "牛津的 2026 年年度单词是 slopaganda",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86041",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "medium",
+    "durationSec": 78,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“牛津的 2026 年年度单词是 slopaganda”的新进展。具体是怎么回事呢？原来，2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-56b5965f35.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-56b5965f35.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-918cfc704c.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-918cfc704c.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-20ed4c2ea0",
-    "topic": "AI",
-    "title": "机器人在新加坡城市人工智能试验场漫游",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-robots-roam-singapore-urban-ai.html",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "short",
-    "durationSec": 38,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据TechXplore AI的最新分享，机器人在新加坡城市人工智能试验场漫游。当咖啡洒在新加坡未来飞地的办公大楼里时，人工智能摄像头和传感器会检测到它并立即发送清洁机器人。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-20ed4c2ea0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-20ed4c2ea0.mp3"
-    }
-  },
-  {
-    "id": "daily-20261125-fe02521d12",
-    "topic": "AI",
-    "title": "日本政府开发智能体打击盗版动漫",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85988",
-    "date": "2026-11-25",
-    "publishedDate": "2026-11-25",
-    "lengthCategory": "medium",
-    "durationSec": 84,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“日本政府开发智能体打击盗版动漫”的新进展。具体是怎么回事呢？原来，日本文化厅正在测试一款 AI 智能体去自动识别和标记可能包含非法或盗版内容的动漫网站。测试结果显示其准确率极高。2025 财年针对国内的一项调查显示，AI 标记的 1168 条可疑 X 推文有 84% 是非法内容；AI 检测的 1564 个动画网站中 89% 含有盗版动画；1935 个漫画网站中盗版漫画比例高达 94%。2026 财年日本政府将监测范围扩大至海外。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261125-fe02521d12.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261125-fe02521d12.mp3"
     }
   },
   {
@@ -715,6 +715,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261202-99e40e55a7",
+    "topic": "金融",
+    "title": "碳定价：船舶估值的新市场信号",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "medium",
+    "durationSec": 81,
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，Phys.org Earth报道了一条关于“碳定价：船舶估值的新市场信号”的新进展。具体是怎么回事呢？原来，随着国际航运碳排放法规的收紧，节能船舶的经济价值重新引起人们的关注。减少碳排放的技术不仅可以帮助船东遵守环境法规：它们还可以提高船舶的市场价值。船舶需要大量资本投资并持续使用数十年，这使得船舶采购和新造船订单成为主要的长期承诺。生态船舶的购买成本通常比传统船舶更高，因此一个重要的问题是对清洁技术的投资是否不仅可以降低运营成本，而且可以提高转售价值。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-99e40e55a7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-99e40e55a7.mp3"
+    }
+  },
+  {
+    "id": "daily-20261202-816a7bdcf1",
+    "topic": "金融",
+    "title": "购物者和工作人员从被洪水淹没的零售公园中获救",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "short",
+    "durationSec": 37,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据BBC Science & Environment的最新分享，购物者和工作人员从被洪水淹没的零售公园中获救。严重洪水过后，基尔马诺克皇后大道零售公园的购物者不得不获救。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-816a7bdcf1.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-816a7bdcf1.mp3"
+    }
+  },
+  {
     "id": "daily-20261201-ab6a375bb9",
     "topic": "金融",
     "title": "朝霞让喜马拉雅山沐浴在金色之中",
@@ -811,35 +843,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261122-7ed9eb58c1",
-    "topic": "金融",
-    "title": "Waymo 无人驾驶出租车因旧金山洪水而陷入困境",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85958",
-    "date": "2026-11-22",
-    "publishedDate": "2026-11-22",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，Waymo 无人驾驶出租车因旧金山洪水而陷入困境。无人驾驶汽车暂时还无法应付洪水淹没道路的情况：今年早些时候 Waymo 的无人驾驶出租车因亚特兰大的洪水而受困；本周旧金山遭遇强降雨，多处街道被淹，这也导致了多辆 Waymo 汽车受困。Golden Gate Park Panhandle 旁的 Oak 街有两条车道被淹，积水从井盖涌出，Waymo 汽车停在了井盖前，堵住了一条可通行的车道，迫使后面的汽车从水更深的车道绕路。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261202-10c4889f62",
+    "topic": "地理",
+    "title": "英格兰的荒山正在增长。为什么他们如此难以阻止？",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "medium",
+    "durationSec": 77,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：英格兰的荒山正在增长。为什么他们如此难以阻止？。故事要从研究人员观察到的具体线索说起：为什么非法倾倒垃圾如此普遍——政府承诺解决这个问题会带来什么影响吗。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261122-7ed9eb58c1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261122-7ed9eb58c1.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-10c4889f62.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-10c4889f62.mp3"
     }
   },
   {
-    "id": "daily-20261122-b05e0b3ce5",
-    "topic": "金融",
-    "title": "丰田尼桑本田同意标准化零部件以降低成本",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85956",
-    "date": "2026-11-22",
-    "publishedDate": "2026-11-22",
+    "id": "daily-20261202-c3265a7b18",
+    "topic": "地理",
+    "title": "为什么化石燃料的最终游戏不需要缔约方会议达成共识",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
     "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，丰田尼桑本田同意标准化零部件以降低成本。日本三大汽车制造商丰田、尼桑和本田同意推进零部件标准化以降低制造成本。短期内标准化工作将从三个方面入手：统一钢材的质量标准、规范塑料和树脂的相关技术要求，统一线束的颜色编码方案。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 42,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，为什么化石燃料的最终游戏不需要缔约方会议达成共识。今年在土耳其安塔利亚举行的联合国气候谈判未能达成协议。近 200 个国家花了两周时间争论最终协议是否可以提及逐步淘汰化石燃料。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261122-b05e0b3ce5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261122-b05e0b3ce5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-c3265a7b18.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-c3265a7b18.mp3"
     }
   },
   {
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-d3a6954b34.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-d3a6954b34.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-a8f50cc898",
-    "topic": "地理",
-    "title": "原住民抗议者登上巴西亚马逊河上的大豆和石油驳船",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/11/indigenous-protesters-board-soy-and-oil-barges-on-brazilian-amazon-river/",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Mongabay Wildlife报道了一条关于“原住民抗议者登上巴西亚马逊河上的大豆和石油驳船”的新进展。具体是怎么回事呢？原来，数百名原住民抗议者乘坐几艘小船和独木舟在亚马逊东部的巴西塔帕若斯河上拦截并登上载有大豆和燃料的驳船。11 月 14 日至 15 日的示威活动要求在工业扩张和法律承认该地区原住民领土的同时保护河流。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-a8f50cc898.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-a8f50cc898.mp3"
-    }
-  },
-  {
-    "id": "daily-20261121-3539869953",
-    "topic": "地理",
-    "title": "非洲最古老的陆地之一内，一条古老的失败裂谷正在重新苏醒",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-11-ancient-rift-reawakening-africa-oldest.html",
-    "date": "2026-11-21",
-    "publishedDate": "2026-11-21",
-    "lengthCategory": "short",
-    "durationSec": 70,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“非洲最古老的陆地之一内，一条古老的失败裂谷正在重新苏醒”的新进展。具体是怎么回事呢？原来，2017 年 4 月，南部非洲发生了一场里氏 6.5 级地震，地点是博茨瓦纳东部卡拉哈里克拉通中部。克拉通是古代大陆的核心，它是由具有 37 亿年历史的地壳块构成的。地质学家长期以来一直认为这些地区太冷、太厚、太坚硬，无法撕裂。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261121-3539869953.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261121-3539869953.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261202-0ed82950a2",
+    "topic": "生物",
+    "title": "当局在秘鲁机场查获 677 只野生动物。两名中国公民被捕",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "medium",
+    "durationSec": 72,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Mongabay Wildlife报道了一条关于“当局在秘鲁机场查获 677 只野生动物。两名中国公民被捕”的新进展。具体是怎么回事呢？原来，On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport.将动物用湿纸巾包裹并装在自封袋和塑料容器中。货物正在运往中国的途中，并且。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-0ed82950a2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-0ed82950a2.mp3"
+    }
+  },
+  {
+    "id": "daily-20261202-35f059a0b7",
+    "topic": "生物",
+    "title": "精确放置的信号诱导干细胞形成人类腹部的开始",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "short",
+    "durationSec": 41,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，精确放置的信号诱导干细胞形成人类腹部的开始。哈佛大学的科学家们发现了一种诱导干细胞形成人体上腹部的方法，为阐明疾病的原因和有朝一日培育替代器官开辟了一条潜在途径。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-35f059a0b7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-35f059a0b7.mp3"
+    }
+  },
+  {
     "id": "daily-20261201-4a20a0001a",
     "topic": "生物",
     "title": "只饲养健康的狗可能会适得其反——从长远来看，预防腊肠犬疾病的努力会带来怎样…",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261126-aaca7c3665",
-    "topic": "生物",
-    "title": "对于鲨鱼和鳐鱼来说，感官威慑并不是“一刀切”的解决方案",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-11-sensory-deterrents-size-solution-sharks.html",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
+    "id": "daily-20261202-12af99f025",
+    "topic": "大自然",
+    "title": "观看：风暴给南加州带来暴雨和山洪",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
     "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，对于鲨鱼和鳐鱼来说，感官威慑并不是“一刀切”的解决方案。一项关于鳐鱼和鲨鱼特定物种如何应对感官威慑的研究证实了为什么没有一种万能的解决方案来防止渔业兼捕。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 36,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据BBC Science & Environment的最新分享，观看：风暴给南加州带来暴雨和山洪。美国国家气象局表示，一些地区可能在短短 24 小时内就会遭遇一个月的降雨量。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-aaca7c3665.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-aaca7c3665.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-12af99f025.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-12af99f025.mp3"
     }
   },
   {
-    "id": "daily-20261124-88c68fb4d3",
-    "topic": "生物",
-    "title": "COP31 气候谈判未达成任何共识",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85963",
-    "date": "2026-11-24",
-    "publishedDate": "2026-11-24",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Solidot 奇客科学报道了一条关于“COP31 气候谈判未达成任何共识”的新进展。具体是怎么回事呢？原来，经过两周密集谈判和两天加时磋商，第三十一届联合国气候变化大会（COP31）周日在土耳其安塔利亚落下帷幕。由于各方围绕化石燃料问题分歧严重，谈判陷入僵局，最终未能就气候协议达成共识。围绕化石燃料问题，各方谈判持续陷入僵局，因而无法就最终文本达成一致。欧盟谈判代表表示，如果最终协议不提及摆脱化石燃料他们就无法接受该协议，欧盟代表团随后退场。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20261202-92738b0332",
+    "topic": "大自然",
+    "title": "野生猴子根据天气和食物供应的变化调整生物钟",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "short",
+    "durationSec": 60,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Biology报道了一条关于“野生猴子根据天气和食物供应的变化调整生物钟”的新进展。具体是怎么回事呢？原来，一项揭示生物钟如何在自然世界不可预测的条件下运作的新研究表明，野生猴子会根据不断变化的天气、日光和季节性食物供应来调整每日体温节律的时间。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261124-88c68fb4d3.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261124-88c68fb4d3.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-92738b0332.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-92738b0332.mp3"
     }
   },
   {
@@ -1323,35 +1355,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261124-d28c3eb78d",
-    "topic": "大自然",
-    "title": "Windows Server 移除对 32 位应用的支持",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85978",
-    "date": "2026-11-24",
-    "publishedDate": "2026-11-24",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Solidot 奇客科学报道了一条关于“Windows Server 移除对 32 位应用的支持”的新进展。具体是怎么回事呢？原来，微软宣布下个版本的 Windows Server—— Windows Server 2028——将移除允许 32 位 Windows 应用运行在 64 位操作系统上的兼容层。这意味着新操作系统不再默认包含 WoW64 兼容层——WoW64 让 32 位应用能在 64 位 Windows 环境中运行。Windows Server 最后一个 32 位版本发布于 2008 年，此后的所有版本均为纯 64 位系统。WoW64 子系统此前一直存在于 64 位 Windows 中，旨在确保 32 位应用能在 64 位系统上继续运行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "id": "daily-20261202-ab99fea8e4",
+    "topic": "简单政治",
+    "title": "新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-eu-environmental-footprint-hotel.html",
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，Phys.org Earth报道了一条关于“新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录”的新进展。具体是怎么回事呢？原来，根据萨里大学和 Therme Group 的同行评审研究，欧盟委员会针对酒店住宿服务提出的产品环境足迹类别规则可适用于酒店已经保存的记录，并且在整个行业中都是可行的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261124-d28c3eb78d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261124-d28c3eb78d.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-82c4c0f6e8",
-    "topic": "大自然",
-    "title": "单根羽毛可能揭示东部黑轨是留在德克萨斯州还是向北迁移",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-11-feathers-reveal-eastern-black-rails.html",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "medium",
-    "durationSec": 71,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Biology报道了一条关于“单根羽毛可能揭示东部黑轨是留在德克萨斯州还是向北迁移”的新进展。具体是怎么回事呢？原来，夜间拖着绳子穿过湿地，就像在军乐队中一样迈着高大的步伐，这会让您思考自己的人生选择。绳子上系着几个塑料瓶，每个塑料瓶里装着两三个吵闹的猫玩具。一片漆黑，我只能听到猫玩具的叮当作响，蚊子在耳边嗡嗡作响，湿地的草在风中弹跳。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-82c4c0f6e8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-82c4c0f6e8.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-ab99fea8e4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-ab99fea8e4.mp3"
     }
   },
   {
@@ -1464,22 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-cfeb5a58b6.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-cfeb5a58b6.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-05ba0b8182",
-    "topic": "简单政治",
-    "title": "家庭基金会可以帮助海洋保护",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/11/where-family-foundations-can-help-marine-conservation/",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。最近，Mongabay Wildlife报道了一条关于“家庭基金会可以帮助海洋保护”的新进展。具体是怎么回事呢？原来，COP17 在亚美尼亚结束，人们对缺乏到 2030 年减少生物多样性丧失的具体措施感到失望。慈善事业只是其中的一小部分，但基金会可以承担公共机构通常无法承担的风险。我认为对于海洋领域的小型基金会来说有一些特别好的机会。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-05ba0b8182.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-05ba0b8182.mp3"
     }
   }
 ];
