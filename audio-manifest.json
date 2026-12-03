@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-03T10:26:45.254041+00:00",
+  "builtAt": "2026-12-03T22:01:50.320335+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,21 +8,24 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261119-9ddcace2dd",
-    "daily-20261124-bec09af73a",
-    "daily-20261126-5ee00321b7",
-    "daily-20261124-91521d5372",
-    "daily-20261203-540f97cfb6",
-    "daily-20261117-5aff358b7a",
-    "daily-20261201-a16b819862",
-    "daily-20261203-d5c6d121f9",
-    "daily-20261203-447470f544",
-    "daily-20261203-56d3ee5814",
-    "daily-20261120-b509fcc00e",
-    "daily-20261130-8e8f08a153",
-    "daily-20261201-e96a2bd9c4",
-    "daily-20261130-8dae21c3cc",
-    "daily-20261124-e75a87b1c5"
+    "daily-20261121-c6fd4e1582",
+    "daily-20261203-a28dba38df",
+    "daily-20261202-92738b0332",
+    "daily-20261202-ab99fea8e4",
+    "daily-20261203-95db57623a",
+    "daily-20261203-fbe51ce5be",
+    "daily-20261117-52b415c3a5",
+    "daily-20261203-1f6af41175",
+    "daily-20261126-3ab0165421",
+    "daily-20261203-67b41f5db7",
+    "daily-20261202-10c4889f62",
+    "daily-20261120-d52fe17139",
+    "daily-20261127-a25c35016f",
+    "daily-20261123-82c4c0f6e8",
+    "daily-20261201-4893106bbd",
+    "daily-20261202-ec9194669b",
+    "daily-20261201-241faaaaaf",
+    "daily-20261124-10ae625b7c"
   ],
   "stories": [
     {
@@ -132,6 +135,60 @@
         "male": "./audio/clips/male/daily-20261203-67b41f5db7.mp3"
       },
       "updatedAt": "2026-12-03T10:26:05.934551+00:00"
+    },
+    {
+      "id": "daily-20261203-a28dba38df",
+      "topic": "生物",
+      "title": "水熊虫如何在无水条件下存活 30 年",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86071",
+      "date": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：水熊虫如何在无水条件下存活 30 年。故事要从研究人员观察到的具体线索说起：微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+      "durationSec": 120,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261203-a28dba38df.mp3",
+        "male": "./audio/clips/male/daily-20261203-a28dba38df.mp3"
+      },
+      "updatedAt": "2026-12-03T22:00:43.882174+00:00"
+    },
+    {
+      "id": "daily-20261203-fbe51ce5be",
+      "topic": "航天",
+      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86068",
+      "date": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据Solidot 奇客科学的最新分享，亚马逊与 Blue Origin 签订 120 次发射合同。Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 56,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261203-fbe51ce5be.mp3",
+        "male": "./audio/clips/male/daily-20261203-fbe51ce5be.mp3"
+      },
+      "updatedAt": "2026-12-03T22:01:02.240926+00:00"
+    },
+    {
+      "id": "daily-20261203-1f6af41175",
+      "topic": "AI",
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86066",
+      "date": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，Steam 11 月发行游戏逾半数使用生成式 AI。Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 46,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261203-1f6af41175.mp3",
+        "male": "./audio/clips/male/daily-20261203-1f6af41175.mp3"
+      },
+      "updatedAt": "2026-12-03T22:01:12.415407+00:00"
     },
     {
       "id": "daily-20261202-93a7ba7132",
@@ -1502,24 +1559,6 @@
       "updatedAt": "2026-11-24T19:36:46.463194+00:00"
     },
     {
-      "id": "daily-20261124-1029f2057a",
-      "topic": "AI",
-      "title": "Google 申请专利为用户量身定制 AI 视频专栏",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85973",
-      "date": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“Google 申请专利为用户量身定制 AI 视频专栏”的新进展。具体是怎么回事呢？原来，Google 提交了一项专利申请，利用它所掌握的关于你的信息，创造一个由 AI 生成的视频专栏。该专栏将充满为你量身定制的内容：由你本人担任主角，同时还会穿插个性化定制的广告。该专利是 AI 视频技术未来发展方向的最新信号：企业和广告商通过收集大量与你相关的数据，自动生成源源不断、高度精准且完全个性化的内容。该专利被称为 creating a channel of video experiences tailored to a user，通过输入提示词要求大模型为用户生成定制视频，其中用户将扮演主角。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-      "durationSec": 90,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261124-1029f2057a.mp3",
-        "male": "./audio/clips/male/daily-20261124-1029f2057a.mp3"
-      },
-      "updatedAt": "2026-11-24T19:36:49.249441+00:00"
-    },
-    {
       "id": "daily-20261123-82c4c0f6e8",
       "topic": "大自然",
       "title": "单根羽毛可能揭示东部黑轨是留在德克萨斯州还是向北迁移",
@@ -1554,24 +1593,6 @@
         "male": "./audio/clips/male/daily-20261123-6f1ac1be76.mp3"
       },
       "updatedAt": "2026-11-23T03:01:21.619648+00:00"
-    },
-    {
-      "id": "daily-20261123-ca50e27920",
-      "topic": "生物",
-      "title": "COP31未能达成重大气候协议，谈判暴露了深刻分歧",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-23",
-      "publishedDate": "2026-11-23",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据BBC Science & Environment的最新分享，COP31未能达成重大气候协议，谈判暴露了深刻分歧。在有关化石燃料的争论之后，达成应对气候变化协议的希望破灭了。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 37,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261123-ca50e27920.mp3",
-        "male": "./audio/clips/male/daily-20261123-ca50e27920.mp3"
-      },
-      "updatedAt": "2026-11-23T03:01:21.772819+00:00"
     },
     {
       "id": "daily-20261123-b61998a18f",
@@ -2508,24 +2529,6 @@
         "male": "./audio/clips/male/daily-20261116-e3d27973e9.mp3"
       },
       "updatedAt": "2026-11-16T02:21:44.094923+00:00"
-    },
-    {
-      "id": "daily-20261116-49eaf882bd",
-      "topic": "航天",
-      "title": "SpaceX 成功回收火箭上面级",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85893",
-      "date": "2026-11-16",
-      "publishedDate": "2026-11-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据Solidot 奇客科学的最新分享，SpaceX 成功回收火箭上面级。SpaceX 再次创造了历史，首次成功回收 Starship 火箭的上面级，此前它已经成功回收了 Starship 的推进器。此次代号为 Flight 15/Starlink Group 31-2 的任务原计划同时回收火箭上面级和推进器，但推进器 Booster 22 在发射后不久启动了终止程序，在海面上受控爆炸。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 52,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261116-49eaf882bd.mp3",
-        "male": "./audio/clips/male/daily-20261116-49eaf882bd.mp3"
-      },
-      "updatedAt": "2026-11-16T02:21:45.068828+00:00"
     },
     {
       "id": "daily-20261116-48082d7653",
