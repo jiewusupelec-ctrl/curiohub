@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261203-95db57623a",
+    "topic": "科学",
+    "title": "科学家发现能抑制食欲的新物质",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86065",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "lengthCategory": "short",
+    "durationSec": 49,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现能抑制食欲的新物质。肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-95db57623a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-95db57623a.mp3"
+    }
+  },
+  {
+    "id": "daily-20261203-540f97cfb6",
+    "topic": "科学",
+    "title": "《堡垒之夜》支持 Linux",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86064",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "lengthCategory": "medium",
+    "durationSec": 82,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“《堡垒之夜》支持 Linux”的新进展。具体是怎么回事呢？原来，受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装内核模块，而是依靠现有的 Linux 内核安全特性、eBPF 逻辑以及系统服务。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-540f97cfb6.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-540f97cfb6.mp3"
+    }
+  },
+  {
     "id": "daily-20261202-93a7ba7132",
     "topic": "科学",
     "title": "音频世界模型将声源锚定在 3D 场景中",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-bb497f4c39.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-bb497f4c39.mp3"
-    }
-  },
-  {
-    "id": "daily-20261129-546e67dd4b",
-    "topic": "科学",
-    "title": "图书作者指控英伟达做种盗版电子书",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86020",
-    "date": "2026-11-29",
-    "publishedDate": "2026-11-29",
-    "lengthCategory": "short",
-    "durationSec": 50,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，图书作者指控英伟达做种盗版电子书。图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261129-546e67dd4b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261129-546e67dd4b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261129-55eb4bee83",
-    "topic": "科学",
-    "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86019",
-    "date": "2026-11-29",
-    "publishedDate": "2026-11-29",
-    "lengthCategory": "medium",
-    "durationSec": 80,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“前沿 AI 实验室可能找到了 RSA 的弱点”的新进展。具体是怎么回事呢？原来，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261129-55eb4bee83.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261129-55eb4bee83.mp3"
     }
   },
   {
@@ -459,6 +459,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261203-d5c6d121f9",
+    "topic": "AI",
+    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86063",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构。OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-d5c6d121f9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-d5c6d121f9.mp3"
+    }
+  },
+  {
     "id": "daily-20261202-7392534e36",
     "topic": "AI",
     "title": "您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？",
@@ -571,19 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261126-918cfc704c",
-    "topic": "AI",
-    "title": "人类酋长否认希望人类向人工智能“投降”自由意志",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-anthropic-chief-denies-humans-surrender.html",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
+    "id": "daily-20261203-447470f544",
+    "topic": "科技",
+    "title": "NSA 建议立即转向后量子加密",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86060",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
     "lengthCategory": "medium",
-    "durationSec": 86,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：人类酋长否认希望人类向人工智能“投降”自由意志。故事要从研究人员观察到的具体线索说起：Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 周三否认希望人类放弃人工智能的自由意志，称在竞争对手科技领导者的反对下将这个想法归咎于他是“荒谬的”。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "durationSec": 100,
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：NSA 建议立即转向后量子加密。故事要从研究人员观察到的具体线索说起：NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-918cfc704c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-918cfc704c.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-447470f544.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-447470f544.mp3"
     }
   },
   {
@@ -699,19 +715,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261119-d2727c0a8b",
-    "topic": "科技",
-    "title": "量子计算机变得太强大而无法检查。科学家有办法",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
-    "date": "2026-11-19",
-    "publishedDate": "2026-11-19",
-    "lengthCategory": "medium",
-    "durationSec": 94,
-    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。今天我们要深入聊聊来自ScienceDaily AI & Math的一篇特别报道：量子计算机变得太强大而无法检查。科学家有办法。故事要从研究人员观察到的具体线索说起：科学家们开发了一种新方法来确定量子模拟是否可信，解决了随着量子计算机变得过于强大而传统机器无法检查的日益严重的问题。该技术在 51 量子位系统上进行了演示，可测量不确定性并提供可验证的误差范围，有助于释放量子计算的全部潜力。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "id": "daily-20261203-56d3ee5814",
+    "topic": "金融",
+    "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86062",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "lengthCategory": "long",
+    "durationSec": 139,
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：币安律师通过小额比特币支付向黑客递交法庭命令。故事要从研究人员观察到的具体线索说起：币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持有任何比特币；其余 1,322 个地址仍有余额。黑客盗取的比特币仍有 18,270 枚 BTC 未动用，价值约 11 亿美元。币安律师向每个地址转发了 294-546 satoshi（比特币最小单位），价值约为 18-33 美分。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261119-d2727c0a8b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261119-d2727c0a8b.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-56d3ee5814.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-56d3ee5814.mp3"
+    }
+  },
+  {
+    "id": "daily-20261203-67b41f5db7",
+    "topic": "金融",
+    "title": "玩家在 Steam 上减少原价购买游戏",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86058",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "lengthCategory": "short",
+    "durationSec": 52,
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，玩家在 Steam 上减少原价购买游戏。对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-67b41f5db7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-67b41f5db7.mp3"
     }
   },
   {
@@ -808,38 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-2852e52abb.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-2852e52abb.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-a47ec283e1",
-    "topic": "金融",
-    "title": "当上升流失败时，巴拿马的鱼油贸易在几个月内崩溃",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-11-upwelling-panama-fish-oil-collapsed.html",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 66,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。最近，Phys.org Earth报道了一条关于“当上升流失败时，巴拿马的鱼油贸易在几个月内崩溃”的新进展。具体是怎么回事呢？原来，巴拿马史密森热带研究所 (STRI) 的科学家报告了首次有记录的巴拿马湾季节性上升流失效一年后，一项后续研究现在利用渔业公司很少分享的记录，记录了这种失效如何通过系统从风到浮游生物到鱼类再到出口。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-a47ec283e1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-a47ec283e1.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-17d3f552bb",
-    "topic": "金融",
-    "title": "成功“绿色预算”的关键已揭晓",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-11-key-successful-green-uncovered.html",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Phys.org Earth的最新分享，成功“绿色预算”的关键已揭晓。一个研究小组已经确定了“绿色预算”（应对气候变化的核心财政政策）取得成功所需的基本条件。该团队由成均馆大学 (SKKU) 管理研究生院的 Rosa Minhyo Cho 教授（博士生 Minjung Kim 为第一作者）领导。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-17d3f552bb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-17d3f552bb.mp3"
     }
   },
   {

@@ -1,5 +1,113 @@
 [
   {
+    "id": "daily-20261203-95db57623a",
+    "topic": "科学",
+    "title": "科学家发现能抑制食欲的新物质",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86065",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现能抑制食欲的新物质。肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 49,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-95db57623a.mp3",
+      "male": "./audio/clips/male/daily-20261203-95db57623a.mp3"
+    },
+    "updatedAt": "2026-12-03T10:25:34.886739+00:00"
+  },
+  {
+    "id": "daily-20261203-540f97cfb6",
+    "topic": "科学",
+    "title": "《堡垒之夜》支持 Linux",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86064",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“《堡垒之夜》支持 Linux”的新进展。具体是怎么回事呢？原来，受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装内核模块，而是依靠现有的 Linux 内核安全特性、eBPF 逻辑以及系统服务。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "durationSec": 82,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-540f97cfb6.mp3",
+      "male": "./audio/clips/male/daily-20261203-540f97cfb6.mp3"
+    },
+    "updatedAt": "2026-12-03T10:25:43.995453+00:00"
+  },
+  {
+    "id": "daily-20261203-d5c6d121f9",
+    "topic": "AI",
+    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86063",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构。OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 54,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-d5c6d121f9.mp3",
+      "male": "./audio/clips/male/daily-20261203-d5c6d121f9.mp3"
+    },
+    "updatedAt": "2026-12-03T10:25:49.042105+00:00"
+  },
+  {
+    "id": "daily-20261203-56d3ee5814",
+    "topic": "金融",
+    "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86062",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "long",
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：币安律师通过小额比特币支付向黑客递交法庭命令。故事要从研究人员观察到的具体线索说起：币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持有任何比特币；其余 1,322 个地址仍有余额。黑客盗取的比特币仍有 18,270 枚 BTC 未动用，价值约 11 亿美元。币安律师向每个地址转发了 294-546 satoshi（比特币最小单位），价值约为 18-33 美分。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "durationSec": 139,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-56d3ee5814.mp3",
+      "male": "./audio/clips/male/daily-20261203-56d3ee5814.mp3"
+    },
+    "updatedAt": "2026-12-03T10:25:52.076747+00:00"
+  },
+  {
+    "id": "daily-20261203-447470f544",
+    "topic": "科技",
+    "title": "NSA 建议立即转向后量子加密",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86060",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：NSA 建议立即转向后量子加密。故事要从研究人员观察到的具体线索说起：NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
+    "durationSec": 100,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-447470f544.mp3",
+      "male": "./audio/clips/male/daily-20261203-447470f544.mp3"
+    },
+    "updatedAt": "2026-12-03T10:25:56.482309+00:00"
+  },
+  {
+    "id": "daily-20261203-67b41f5db7",
+    "topic": "金融",
+    "title": "玩家在 Steam 上减少原价购买游戏",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86058",
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-03",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，玩家在 Steam 上减少原价购买游戏。对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 52,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261203-67b41f5db7.mp3",
+      "male": "./audio/clips/male/daily-20261203-67b41f5db7.mp3"
+    },
+    "updatedAt": "2026-12-03T10:26:05.934551+00:00"
+  },
+  {
     "id": "daily-20261202-93a7ba7132",
     "topic": "科学",
     "title": "音频世界模型将声源锚定在 3D 场景中",
@@ -7,7 +115,7 @@
     "url": "https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据TechXplore AI的最新分享，音频世界模型将声源锚定在 3D 场景中。When it comes to realistic immersive technology, what someone hears is as important as what they see.这就是佐治亚理工学院和杜比实验室的研究人员引入新的音频世界模型的原因，该世界模型在 3D 环境中包含身临其境、空间一致的音频。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 46,
@@ -25,7 +133,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Mongabay Wildlife报道了一条关于“当局在秘鲁机场查获 677 只野生动物。两名中国公民被捕”的新进展。具体是怎么回事呢？原来，On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport.将动物用湿纸巾包裹并装在自封袋和塑料容器中。货物正在运往中国的途中，并且。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
     "durationSec": 72,
@@ -43,7 +151,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：英格兰的荒山正在增长。为什么他们如此难以阻止？。故事要从研究人员观察到的具体线索说起：为什么非法倾倒垃圾如此普遍——政府承诺解决这个问题会带来什么影响吗。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "durationSec": 77,
@@ -61,7 +169,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：新药即使在富含脂肪和糖的饮食中也能燃烧脂肪。故事要从研究人员观察到的具体线索说起：研究人员开发了一种实验药物，尽管小鼠终生饮食富含糖和脂肪，但仍能保持苗条和健康。该药物的作用是限制镁向线粒体的转运，有效释放新陈代谢的隐藏制动器，使细胞更有效地处理脂肪和糖。这一发现可能会带来针对肥胖、脂肪肝疾病和相关代谢疾病的新疗法。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
     "durationSec": 97,
@@ -79,7 +187,7 @@
     "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，NASA Image of the Day报道了一条关于“哈勃观测星海”的新进展。具体是怎么回事呢？原来，这张美国宇航局哈勃太空望远镜的图像充满了彩虹色的星星，将帮助研究人员解释同一地区未来南希·格雷斯·罗马太空望远镜的数据。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
     "durationSec": 53,
@@ -97,7 +205,7 @@
     "url": "https://en.wikipedia.org/wiki/James_Monroe",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1823年）：美国president James Monr…”的新进展。具体是怎么回事呢？原来，詹姆斯·门罗 (James Monroe) 是美国开国元勋和第五任总统，任期从 1817 年至 1825 年。他是最后一位担任总统的开国元勋。作为民主共和党成员，他的总统任期恰逢“好感时代”，美国政治的第一党制随着联邦党的垮台而结束。他还颁布了“门罗主义”，将任何形式的外国对西半球的干涉视为针对美国的敌对行为，并且他的主义在进入21世纪后仍然受到谴责、恢复和重新解释。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
     "durationSec": 82,
@@ -115,7 +223,7 @@
     "url": "https://techxplore.com/news/2026-12-email-ai-agent-human-machine.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？”的新进展。具体是怎么回事呢？原来，在过去的几个月里，我的工作收件箱焕发了活力。Emails are more polished, and typos are gone. Colleagues who once misspelled their own names in a rushed sign-off now send long, well-organized messages with bullet points, bold headings and flawless punctuation.。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "durationSec": 68,
@@ -133,7 +241,7 @@
     "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，精确放置的信号诱导干细胞形成人类腹部的开始。哈佛大学的科学家们发现了一种诱导干细胞形成人体上腹部的方法，为阐明疾病的原因和有朝一日培育替代器官开辟了一条潜在途径。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 41,
@@ -151,7 +259,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据BBC Science & Environment的最新分享，观看：风暴给南加州带来暴雨和山洪。美国国家气象局表示，一些地区可能在短短 24 小时内就会遭遇一个月的降雨量。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 36,
@@ -169,7 +277,7 @@
     "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，Phys.org Earth报道了一条关于“碳定价：船舶估值的新市场信号”的新进展。具体是怎么回事呢？原来，随着国际航运碳排放法规的收紧，节能船舶的经济价值重新引起人们的关注。减少碳排放的技术不仅可以帮助船东遵守环境法规：它们还可以提高船舶的市场价值。船舶需要大量资本投资并持续使用数十年，这使得船舶采购和新造船订单成为主要的长期承诺。生态船舶的购买成本通常比传统船舶更高，因此一个重要的问题是对清洁技术的投资是否不仅可以降低运营成本，而且可以提高转售价值。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
     "durationSec": 81,
@@ -187,7 +295,7 @@
     "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Biology报道了一条关于“野生猴子根据天气和食物供应的变化调整生物钟”的新进展。具体是怎么回事呢？原来，一项揭示生物钟如何在自然世界不可预测的条件下运作的新研究表明，野生猴子会根据不断变化的天气、日光和季节性食物供应来调整每日体温节律的时间。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "durationSec": 60,
@@ -205,7 +313,7 @@
     "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，为什么化石燃料的最终游戏不需要缔约方会议达成共识。今年在土耳其安塔利亚举行的联合国气候谈判未能达成协议。近 200 个国家花了两周时间争论最终协议是否可以提及逐步淘汰化石燃料。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 42,
@@ -223,7 +331,7 @@
     "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据BBC Science & Environment的最新分享，购物者和工作人员从被洪水淹没的零售公园中获救。严重洪水过后，基尔马诺克皇后大道零售公园的购物者不得不获救。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 37,
@@ -241,7 +349,7 @@
     "url": "https://www.solidot.org/story?sid=86041",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“牛津的 2026 年年度单词是 slopaganda”的新进展。具体是怎么回事呢？原来，2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "durationSec": 78,
@@ -259,7 +367,7 @@
     "url": "https://phys.org/news/2026-12-eu-environmental-footprint-hotel.html",
     "date": "2026-12-02",
     "publishedDate": "2026-12-02",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，Phys.org Earth报道了一条关于“新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录”的新进展。具体是怎么回事呢？原来，根据萨里大学和 Therme Group 的同行评审研究，欧盟委员会针对酒店住宿服务提出的产品环境足迹类别规则可适用于酒店已经保存的记录，并且在整个行业中都是可行的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
     "durationSec": 65,
@@ -864,24 +972,6 @@
     "updatedAt": "2026-11-27T04:28:52.440566+00:00"
   },
   {
-    "id": "daily-20261127-688c220e8b",
-    "topic": "科学",
-    "title": "艾滋病疫苗终于触手可及",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86000",
-    "date": "2026-11-27",
-    "publishedDate": "2026-11-27",
-    "isToday": false,
-    "lengthCategory": "medium",
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：艾滋病疫苗终于触手可及。故事要从研究人员观察到的具体线索说起：本世纪初，南非 KwaZulu-Natal 省的一名年轻女性感染了 HIV。她本可能成为统计数字的一部分，但通过参与 HIV 研究她却给数百万人带来了希望。她被发现能对 HIV 病毒产生极其强烈的免疫反应。她需要在药物的帮助下才能控制病毒，但她体内的抗体被认为至今发现的最强效 HIV 抗体之一。在科学文献里她被称为 CAP256。科学家现在认为，通过模拟她感染 HIV 过程中的部分关键元素，能训练其他人的免疫系统产生同样强效的抗体去阻断多种不同的 HIV 毒株，最终研发出一种能彻底阻断 HIV 感染疫苗。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "durationSec": 119,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261127-688c220e8b.mp3",
-      "male": "./audio/clips/male/daily-20261127-688c220e8b.mp3"
-    },
-    "updatedAt": "2026-11-27T04:28:56.836554+00:00"
-  },
-  {
     "id": "daily-20261127-84ae1b817b",
     "topic": "AI",
     "title": "图库平台充斥着生成式 AI 图像",
@@ -970,24 +1060,6 @@
       "male": "./audio/clips/male/daily-20261127-2852e52abb.mp3"
     },
     "updatedAt": "2026-11-27T18:20:05.029344+00:00"
-  },
-  {
-    "id": "daily-20261126-20d103939f",
-    "topic": "科学",
-    "title": "EA Sports FC 利用 AI 数字重现已故解说员 John Mot…",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85993",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，EA Sports FC 利用 AI 数字重现已故解说员 John Mot…。EA 透露其足球游戏《EA Sports FC 27》利用 AI 数字重现了已故解说员 John Motson 的声音。Motson 于 2023 年去世，他曾长期担任 BBC Sport 首席解说员，也曾为 EA 足球游戏解说。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 45,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261126-20d103939f.mp3",
-      "male": "./audio/clips/male/daily-20261126-20d103939f.mp3"
-    },
-    "updatedAt": "2026-11-26T04:26:41.933955+00:00"
   },
   {
     "id": "daily-20261126-918cfc704c",
@@ -1420,24 +1492,6 @@
       "male": "./audio/clips/male/daily-20261124-1029f2057a.mp3"
     },
     "updatedAt": "2026-11-24T19:36:49.249441+00:00"
-  },
-  {
-    "id": "daily-20261123-5db93cc56e",
-    "topic": "AI",
-    "title": "人工智能代理团队能否重现人类决策的连锁反应？",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-teams-ai-agents-recreate-chain.html",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "isToday": false,
-    "lengthCategory": "medium",
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：人工智能代理团队能否重现人类决策的连锁反应？。故事要从研究人员观察到的具体线索说起：2020 年 COVID-19 大流行之初，人们囤积卫生纸。根据 Woolworths 连锁超市 2020 年年度报告，仅澳大利亚人就在一周内从该连锁超市购买了 3970 万个面包卷。这并不是唯一一次对短缺的恐惧升级。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "durationSec": 91,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261123-5db93cc56e.mp3",
-      "male": "./audio/clips/male/daily-20261123-5db93cc56e.mp3"
-    },
-    "updatedAt": "2026-11-23T03:01:21.148316+00:00"
   },
   {
     "id": "daily-20261123-82c4c0f6e8",
@@ -1980,24 +2034,6 @@
     "updatedAt": "2026-11-21T16:16:39.420539+00:00"
   },
   {
-    "id": "daily-20261120-fddde9ec8f",
-    "topic": "金融",
-    "title": "为非洲提供更多气候资金？欧洲表示使用已经承诺的资金",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/c6074k5jjrzko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-20",
-    "publishedDate": "2026-11-20",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。最近，BBC Science & Environment报道了一条关于“为非洲提供更多气候资金？欧洲表示使用已经承诺的资金”的新进展。具体是怎么回事呢？原来，非洲国家在土耳其举行的联合国气候峰会上要求发达国家提供更多资金，帮助他们应对气候变化。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
-    "durationSec": 55,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261120-fddde9ec8f.mp3",
-      "male": "./audio/clips/male/daily-20261120-fddde9ec8f.mp3"
-    },
-    "updatedAt": "2026-11-20T03:41:43.141809+00:00"
-  },
-  {
     "id": "daily-20261120-0c57e789aa",
     "topic": "地理",
     "title": "厄尔尼诺现象降雨描绘了阿塔卡马",
@@ -2176,24 +2212,6 @@
       "male": "./audio/clips/male/daily-20261120-807000b746.mp3"
     },
     "updatedAt": "2026-11-20T17:07:38.736719+00:00"
-  },
-  {
-    "id": "daily-20261120-d24dce5338",
-    "topic": "金融",
-    "title": "Visa、Mastercard 和 JPMorgan 证实客户数据泄露",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85939",
-    "date": "2026-11-20",
-    "publishedDate": "2026-11-20",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，Visa、Mastercard 和 JPMorgan 证实客户数据泄露。Visa、Mastercard 和摩根大通（JPMorgan）披露客户数据泄露，但数据是通过第三方服务提供商泄漏的，它们自身的核心系统或支付网络都未受影响。泄漏的数据包括姓名、电邮地址，部分还包含电话号码和邮编。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 50,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261120-d24dce5338.mp3",
-      "male": "./audio/clips/male/daily-20261120-d24dce5338.mp3"
-    },
-    "updatedAt": "2026-11-20T17:07:38.739531+00:00"
   },
   {
     "id": "daily-20261119-2d55bf0a3e",
@@ -2428,24 +2446,6 @@
       "male": "./audio/clips/male/daily-20261117-52b415c3a5.mp3"
     },
     "updatedAt": "2026-11-17T04:44:14.227617+00:00"
-  },
-  {
-    "id": "daily-20261117-afd4e721f2",
-    "topic": "科技",
-    "title": "为什么太阳能研究人员正在努力设计白银减排手册",
-    "source": "TechXplore Engineering",
-    "url": "https://techxplore.com/news/2026-11-solar-silver-reduction-playbook.html",
-    "date": "2026-11-17",
-    "publishedDate": "2026-11-17",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。最近，TechXplore Engineering报道了一条关于“为什么太阳能研究人员正在努力设计白银减排手册”的新进展。具体是怎么回事呢？原来，太阳能可能已成为世界上最便宜的可再生电力来源之一，但日益昂贵的贵金属正在给该行业带来挑战。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
-    "durationSec": 52,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261117-afd4e721f2.mp3",
-      "male": "./audio/clips/male/daily-20261117-afd4e721f2.mp3"
-    },
-    "updatedAt": "2026-11-17T04:44:15.394068+00:00"
   },
   {
     "id": "daily-20261117-5aff358b7a",
