@@ -75,6 +75,22 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261205-68157c2a53",
+    "topic": "科学",
+    "title": "加州居民有权要求与大公司的真人客服对话",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86086",
+    "date": "2026-12-05",
+    "publishedDate": "2026-12-05",
+    "lengthCategory": "medium",
+    "durationSec": 89,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“加州居民有权要求与大公司的真人客服对话”的新进展。具体是怎么回事呢？原来，根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-68157c2a53.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-68157c2a53.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-5eb5fa27a8",
     "topic": "科学",
     "title": "耶鲁大学科学家开发脑机接口，让你用意念玩视频游戏",
@@ -184,22 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-49affaf22c.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-49affaf22c.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-bf105b925c",
-    "topic": "科学",
-    "title": "普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，ScienceDaily AI & Math报道了一条关于“普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能”的新进展。具体是怎么回事呢？原来，普林斯顿大学的科学家将数以万计的活脑细胞与微型电子设备融合在一起，创造出一种新型生物计算设备。创新的 3D 系统成功学会了区分不同的电信号模式，展示了活神经元的计算潜力。该技术可以帮助研究人员利用大脑卓越的能量效率来开发更可持续的人工智能系统。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-bf105b925c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-bf105b925c.mp3"
     }
   },
   {
@@ -331,6 +331,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261205-a2084434e4",
+    "topic": "太空",
+    "title": "天问二号完成首次小行星采样",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86087",
+    "date": "2026-12-05",
+    "publishedDate": "2026-12-05",
+    "lengthCategory": "short",
+    "durationSec": 59,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据Solidot 奇客科学的最新分享，天问二号完成首次小行星采样。国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-a2084434e4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-a2084434e4.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-104d939b4e",
     "topic": "太空",
     "title": "韦伯揭示了超新星遗迹的新细节",
@@ -440,22 +456,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261122-901fc926ae.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261122-901fc926ae.mp3"
-    }
-  },
-  {
-    "id": "daily-20261121-3e6c400ff3",
-    "topic": "太空",
-    "title": "地球 28 光年外发现一个三星系统",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85955",
-    "date": "2026-11-21",
-    "publishedDate": "2026-11-21",
-    "lengthCategory": "short",
-    "durationSec": 41,
-    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据Solidot 奇客科学的最新分享，地球 28 光年外发现一个三星系统。天文学家在距离地球 28 光年处发现了一个三星系统，挑战了对恒星演化的现有观念。该系统被命名为 Welopōʻa，包括两颗白矮星和一颗红矮星。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261121-3e6c400ff3.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261121-3e6c400ff3.mp3"
     }
   },
   {

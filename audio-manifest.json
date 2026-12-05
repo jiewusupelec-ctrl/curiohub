@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T03:48:25.541999+00:00",
+  "builtAt": "2026-12-05T17:22:33.336921+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,22 +8,24 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261201-abde05bdc8",
-    "daily-20261121-3056a00ebe",
-    "daily-20261203-95db57623a",
-    "daily-20261203-fbe51ce5be",
-    "daily-20261124-10ae625b7c",
-    "daily-20261205-0bbb1162fb",
-    "daily-20261118-7caf86df74",
-    "daily-20261130-8e976f85e0",
-    "daily-20261126-91374f1def",
-    "daily-20261116-48082d7653",
-    "daily-20261202-0ed82950a2",
-    "daily-20261123-82c4c0f6e8",
-    "daily-20261121-da0a6b4339",
-    "daily-20261204-0db703b010",
-    "daily-20261201-241faaaaaf",
-    "daily-20261126-dc6fbeafb8"
+    "daily-20261202-92738b0332",
+    "daily-20261127-96c1b34048",
+    "daily-20261205-68157c2a53",
+    "daily-20261120-63dbb453e5",
+    "daily-20261205-a2084434e4",
+    "daily-20261205-03c0210af6",
+    "daily-20261126-3ab0165421",
+    "daily-20261202-816a7bdcf1",
+    "daily-20261123-a8f50cc898",
+    "daily-20261120-807000b746",
+    "daily-20261204-1f66128491",
+    "daily-20261204-b6b7a4fce9",
+    "daily-20261201-4893106bbd",
+    "daily-20261201-49affaf22c",
+    "daily-20261125-cd3b3bc672",
+    "daily-20261120-90aae4b26a",
+    "daily-20261130-5be2c5a579",
+    "daily-20261119-d6d7c98100"
   ],
   "stories": [
     {
@@ -61,6 +63,42 @@
         "male": "./audio/clips/male/daily-20261205-03c0210af6.mp3"
       },
       "updatedAt": "2026-12-05T03:47:43.880759+00:00"
+    },
+    {
+      "id": "daily-20261205-a2084434e4",
+      "topic": "太空",
+      "title": "天问二号完成首次小行星采样",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86087",
+      "date": "2026-12-05",
+      "publishedDate": "2026-12-05",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据Solidot 奇客科学的最新分享，天问二号完成首次小行星采样。国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 59,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261205-a2084434e4.mp3",
+        "male": "./audio/clips/male/daily-20261205-a2084434e4.mp3"
+      },
+      "updatedAt": "2026-12-05T17:21:31.931351+00:00"
+    },
+    {
+      "id": "daily-20261205-68157c2a53",
+      "topic": "科学",
+      "title": "加州居民有权要求与大公司的真人客服对话",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86086",
+      "date": "2026-12-05",
+      "publishedDate": "2026-12-05",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“加州居民有权要求与大公司的真人客服对话”的新进展。具体是怎么回事呢？原来，根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+      "durationSec": 89,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261205-68157c2a53.mp3",
+        "male": "./audio/clips/male/daily-20261205-68157c2a53.mp3"
+      },
+      "updatedAt": "2026-12-05T17:21:40.844550+00:00"
     },
     {
       "id": "daily-20261204-c5b7ab478f",
@@ -1285,24 +1323,6 @@
         "male": "./audio/clips/male/daily-20261129-55eb4bee83.mp3"
       },
       "updatedAt": "2026-11-29T03:12:12.621181+00:00"
-    },
-    {
-      "id": "daily-20261128-01ec354ffe",
-      "topic": "科学",
-      "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86015",
-      "date": "2026-11-28",
-      "publishedDate": "2026-11-28",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，Kimi 向科学家提供最高 2 万美元 API 免费额度。Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 47,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261128-01ec354ffe.mp3",
-        "male": "./audio/clips/male/daily-20261128-01ec354ffe.mp3"
-      },
-      "updatedAt": "2026-11-28T04:09:38.787035+00:00"
     },
     {
       "id": "daily-20261128-0830969252",
@@ -2545,24 +2565,6 @@
         "male": "./audio/clips/male/daily-20261117-52b415c3a5.mp3"
       },
       "updatedAt": "2026-11-17T04:44:14.227617+00:00"
-    },
-    {
-      "id": "daily-20261116-e3d27973e9",
-      "topic": "太空",
-      "title": "如何在黎明前的天空中发现十一月的行星巡游",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/weather/articles/cke8rr37lrryo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-16",
-      "publishedDate": "2026-11-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据BBC Science & Environment的最新分享，如何在黎明前的天空中发现十一月的行星巡游。水星、金星、火星和木星的行星将在整个十一月黎明前的天空中对齐。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 36,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261116-e3d27973e9.mp3",
-        "male": "./audio/clips/male/daily-20261116-e3d27973e9.mp3"
-      },
-      "updatedAt": "2026-11-16T02:21:44.094923+00:00"
     },
     {
       "id": "daily-20261116-48082d7653",
