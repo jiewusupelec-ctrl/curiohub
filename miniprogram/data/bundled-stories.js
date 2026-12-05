@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261205-0bbb1162fb",
+    "topic": "AI",
+    "title": "全球暖化增加闪电的频率",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86081",
+    "date": "2026-12-05",
+    "publishedDate": "2026-12-05",
+    "lengthCategory": "long",
+    "durationSec": 124,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：全球暖化增加闪电的频率。故事要从研究人员观察到的具体线索说起：根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-0bbb1162fb.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-0bbb1162fb.mp3"
+    }
+  },
+  {
+    "id": "daily-20261205-03c0210af6",
+    "topic": "AI",
+    "title": "英国 AI 大臣建议英国人开设两个银行账号",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86080",
+    "date": "2026-12-05",
+    "publishedDate": "2026-12-05",
+    "lengthCategory": "medium",
+    "durationSec": 84,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“英国 AI 大臣建议英国人开设两个银行账号”的新进展。具体是怎么回事呢？原来，英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-03c0210af6.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-03c0210af6.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-c5b7ab478f",
     "topic": "AI",
     "title": "从单口喜剧到虚拟歌手，人工智能正在重塑中国的娱乐业",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-56b5965f35.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-56b5965f35.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-97c545b0d1",
-    "topic": "AI",
-    "title": "运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-nonprofit-sat-student-accounts-hacked.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "medium",
-    "durationSec": 88,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击。故事要从研究人员观察到的具体线索说起：负责 SAT 和其他标准化考试的非营利组织美国大学理事会 (College Board) 表示，其系统遭到了“复杂的人工智能工具”的黑客攻击——这一漏洞发生在充满焦虑的大学招生季的高峰期。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-97c545b0d1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-97c545b0d1.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-0c478b2766",
-    "topic": "AI",
-    "title": "你的写作方式会影响人工智能对你的评价吗？研究发现隐藏的偏见",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "medium",
-    "durationSec": 90,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自TechXplore AI的一篇特别报道：你的写作方式会影响人工智能对你的评价吗？研究发现隐藏的偏见。故事要从研究人员观察到的具体线索说起：随着大型语言模型 (LLM) 越来越多地参与日常决策——从公司筛选求职者、住房平台选择租户到健康诊所对患者进行分类——达尔豪斯研究人员正在深入研究这些工具是否继承了构建它们的人类的偏见。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-0c478b2766.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-0c478b2766.mp3"
     }
   },
   {
