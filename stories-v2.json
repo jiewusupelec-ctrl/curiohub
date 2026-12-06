@@ -216,6 +216,24 @@
     "updatedAt": "2026-12-06T03:25:41.661697+00:00"
   },
   {
+    "id": "daily-20261206-f5bc81d090",
+    "topic": "科技",
+    "title": "两条量子线索有望破解高温超导之谜",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“两条量子线索有望破解高温超导之谜”的新进展。具体是怎么回事呢？原来，中国科学家发现了两条关键线索，有助于解开数十年来的高温超导之谜。在研究镍基材料时，研究人员发现了独特的超导能隙和相互作用的证据，可以解释电子如何配对在一起。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "durationSec": 61,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261206-f5bc81d090.mp3",
+      "male": "./audio/clips/male/daily-20261206-f5bc81d090.mp3"
+    },
+    "updatedAt": "2026-12-06T17:18:41.161757+00:00"
+  },
+  {
     "id": "daily-20261205-0bbb1162fb",
     "topic": "AI",
     "title": "全球暖化增加闪电的频率",
@@ -2464,24 +2482,6 @@
       "male": "./audio/clips/male/daily-20261118-ce0abca3bd.mp3"
     },
     "updatedAt": "2026-11-18T17:23:51.053342+00:00"
-  },
-  {
-    "id": "daily-20261118-7caf86df74",
-    "topic": "科技",
-    "title": "折纸和太阳能电池阵列",
-    "source": "Spaceflight News · SpaceNews",
-    "url": "https://spacenews.com/origami-and-solar-arrays/",
-    "date": "2026-11-18",
-    "publishedDate": "2026-11-18",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。根据Spaceflight News · SpaceNews的最新分享，折纸和太阳能电池阵列。在这一集中的 SpaceMinds 中，SpaceNews 的 Mike Gruss 在欧洲航天科技博览会上与 Dcubed 首席执行官 Thomas Sinn 进行了交谈。他们讨论了公司新一轮 3000 万美元的融资，。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 40,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261118-7caf86df74.mp3",
-      "male": "./audio/clips/male/daily-20261118-7caf86df74.mp3"
-    },
-    "updatedAt": "2026-11-18T17:23:53.550152+00:00"
   },
   {
     "id": "daily-20261118-49c56cb191",
