@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261206-f73a0c4dca",
+    "topic": "科学",
+    "title": "光揭示了下一代半导体中看不见的缺陷",
+    "source": "ScienceDaily AI & Math",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 63,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，ScienceDaily AI & Math报道了一条关于“光揭示了下一代半导体中看不见的缺陷”的新进展。具体是怎么回事呢？原来，一种新的分析技术通过解码超薄半导体发出的光的微妙模式来揭示超薄半导体中隐藏的缺陷。这一发现可以帮助科学家为先进电子、光学设备和量子技术设计更可靠的材料。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f73a0c4dca.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f73a0c4dca.mp3"
+    }
+  },
+  {
+    "id": "daily-20261206-634bd12363",
+    "topic": "科学",
+    "title": "蝎子毛启发了一种检测呼吸问题的设备",
+    "source": "Science News Explores",
+    "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 36,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Science News Explores的最新分享，蝎子毛启发了一种检测呼吸问题的设备。通过复制帮助蝎子在黑暗中捕猎的超灵敏毛发，这种传感器可以从一次呼吸中发现肺部疾病的迹象。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-634bd12363.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-634bd12363.mp3"
+    }
+  },
+  {
     "id": "daily-20261205-68157c2a53",
     "topic": "科学",
     "title": "加州居民有权要求与大公司的真人客服对话",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261202-ec9194669b",
-    "topic": "科学",
-    "title": "新药即使在富含脂肪和糖的饮食中也能燃烧脂肪",
-    "source": "ScienceDaily All",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "medium",
-    "durationSec": 97,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：新药即使在富含脂肪和糖的饮食中也能燃烧脂肪。故事要从研究人员观察到的具体线索说起：研究人员开发了一种实验药物，尽管小鼠终生饮食富含糖和脂肪，但仍能保持苗条和健康。该药物的作用是限制镁向线粒体的转运，有效释放新陈代谢的隐藏制动器，使细胞更有效地处理脂肪和糖。这一发现可能会带来针对肥胖、脂肪肝疾病和相关代谢疾病的新疗法。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-ec9194669b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-ec9194669b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-49affaf22c",
-    "topic": "科学",
-    "title": "新百伦日本逾 370 万客户信息泄露",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86030",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
+    "id": "daily-20261206-0269810c04",
+    "topic": "航天",
+    "title": "阿耳忒弥斯三号船员检查猎户座",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
     "lengthCategory": "short",
-    "durationSec": 39,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，新百伦日本逾 370 万客户信息泄露。新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 56,
+    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“阿耳忒弥斯三号船员检查猎户座”的新进展。具体是怎么回事呢？原来，2026 年 11 月 17 日星期二，阿耳忒弥斯 III 号机组人员在参观位于佛罗里达州的 NASA 肯尼迪航天中心时，透过猎户座飞船的窗板微笑。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-49affaf22c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-49affaf22c.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-0269810c04.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-0269810c04.mp3"
     }
   },
   {
@@ -312,22 +328,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261125-cd3b3bc672.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261125-cd3b3bc672.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-fc3f35dac0",
-    "topic": "航天",
-    "title": "中国详细介绍了2030年之前载人登月的路线",
-    "source": "Spaceflight News · NASASpaceflight",
-    "url": "https://www.nasaspaceflight.com/2026/11/china-roundup-2026-11/",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 52,
-    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。最近，Spaceflight News · NASASpaceflight报道了一条关于“中国详细介绍了2030年之前载人登月的路线”的新进展。具体是怎么回事呢？原来，中国已经制定了迄今为止最详细的宇航员登月路线图……com。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-fc3f35dac0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-fc3f35dac0.mp3"
     }
   },
   {
@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261206-eef5851f4e",
+    "topic": "AI",
+    "title": "亚马逊押注于信任，让企业使用人工智能代理",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "medium",
+    "durationSec": 81,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：亚马逊押注于信任，让企业使用人工智能代理。故事要从研究人员观察到的具体线索说起：科技公司承诺人工智能代理现在几乎可以处理任何任务，但安全担忧使许多企业不再信任他们承担真正的责任。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-eef5851f4e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-eef5851f4e.mp3"
+    }
+  },
+  {
+    "id": "daily-20261206-f175788b5f",
+    "topic": "AI",
+    "title": "研究人员如何使自动驾驶车辆在恶劣天气下更安全",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-vehicles-safer-severe-weather.html",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 69,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“研究人员如何使自动驾驶车辆在恶劣天气下更安全”的新进展。具体是怎么回事呢？原来，乘坐没有司机的车辆曾经仅限于科幻小说。现在，随着自动驾驶汽车开始与人类驾驶员共享佛罗里达州的道路，南佛罗里达大学的弹性、自主、网络控制系统 (RANCS) 实验室正在使用虚拟模拟来帮助该技术应对其最大的挑战之一：恶劣的天气。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f175788b5f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f175788b5f.mp3"
+    }
+  },
+  {
     "id": "daily-20261205-0bbb1162fb",
     "topic": "AI",
     "title": "全球暖化增加闪电的频率",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-1f6af41175.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-1f6af41175.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-7392534e36",
-    "topic": "AI",
-    "title": "您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-email-ai-agent-human-machine.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？”的新进展。具体是怎么回事呢？原来，在过去的几个月里，我的工作收件箱焕发了活力。Emails are more polished, and typos are gone. Colleagues who once misspelled their own names in a rushed sign-off now send long, well-organized messages with bullet points, bold headings and flawless punctuation.。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-7392534e36.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-7392534e36.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-56b5965f35",
-    "topic": "AI",
-    "title": "牛津的 2026 年年度单词是 slopaganda",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86041",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "medium",
-    "durationSec": 78,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“牛津的 2026 年年度单词是 slopaganda”的新进展。具体是怎么回事呢？原来，2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-56b5965f35.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-56b5965f35.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261206-22aaa7385d",
+    "topic": "地理",
+    "title": "中国西南地区“失踪千年”可能是因为缺乏证据，而不是证据不存在",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，Phys.org Earth报道了一条关于“中国西南地区“失踪千年”可能是因为缺乏证据，而不是证据不存在”的新进展。具体是怎么回事呢？原来，虽然黄河和长江沿岸的文明在全新世中期蓬勃发展，但中国西南部地区似乎几乎被遗弃。没有人十分确定为什么中国西南部这一时期（被称为“失踪的千年”）的考古证据如此之少。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-22aaa7385d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-22aaa7385d.mp3"
+    }
+  },
+  {
+    "id": "daily-20261206-5f5d791399",
+    "topic": "地理",
+    "title": "美国国家航空航天局 (NASA) 捕捉到一座在云海上方升起的躁动的俄罗斯火山",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 51,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Earth & Climate的最新分享，美国国家航空航天局 (NASA) 捕捉到一座在云海上方升起的躁动的俄罗斯火山。NASA 的 Landsat 9 卫星透过云层，看到了俄罗斯高度活跃的什维尤奇火山及其巨大的山顶火山口的壮丽景色。火山不稳定的熔岩穹顶可能会释放出灼热的火山灰和岩石雪崩，而强大的喷发可能会扰乱数千英里外的航空旅行。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-5f5d791399.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-5f5d791399.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-9917929c8f",
     "topic": "地理",
     "title": "北极藻类可能依靠海冰释放的食物度过极夜",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-80d925ea49.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-80d925ea49.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-91374f1def",
-    "topic": "地理",
-    "title": "科学家在红海下方一英里多处发现神秘湖泊",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，ScienceDaily Plants & Animals报道了一条关于“科学家在红海下方一英里多处发现神秘湖泊”的新进展。具体是怎么回事呢？原来，在红海表面一英里多的地方，科学家们发现了罕见的水下湖泊，这些湖泊可以揭示有关地球古代海洋的秘密以及外星生命的可能性。这些极咸、无氧的环境被称为盐水池，令人惊讶地充满了微生物，挑战了我们对生物体可以生存的理解。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-91374f1def.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-91374f1def.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-cfea6ef40c",
-    "topic": "地理",
-    "title": "在决议岛寻求庇护",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "short",
-    "durationSec": 51,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，NASA Earth Observatory报道了一条关于“在决议岛寻求庇护”的新进展。具体是怎么回事呢？原来，新西兰人长期以来一直希望该岛成为本地鸟类的无捕食者区域，但游泳的白鼬也表现出了自己的决心。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-cfea6ef40c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-cfea6ef40c.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261206-4a6104f027",
+    "topic": "生物",
+    "title": "古代大脑区域揭示了多种神经干细胞的进化家园",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 40,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，古代大脑区域揭示了多种神经干细胞的进化家园。哺乳动物大脑的进化并不统一。虽然新皮质在某些谱系中有所扩展，但较旧的区域（例如海马结构）仍然相对保守。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-4a6104f027.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-4a6104f027.mp3"
+    }
+  },
+  {
+    "id": "daily-20261206-fd07df3c77",
+    "topic": "生物",
+    "title": "一个灭绝的人类物种在科学家认为不可能的地方幸存下来",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 70,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，ScienceDaily Plants & Animals报道了一条关于“一个灭绝的人类物种在科学家认为不可能的地方幸存下来”的新进展。具体是怎么回事呢？原来，古代牙齿化石表明，直立人数十万年前就在茂密的热带雨林中生存，这挑战了长期以来关于早期人类进化的假设。这一发现表明，我们已灭绝的近亲具有非常强的适应性、高度流动性，并且在中国南方的生存时间比之前认为的要长得多。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-fd07df3c77.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-fd07df3c77.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-a01a7d57ea",
     "topic": "生物",
     "title": "世界最大野生动物通道在加州启用",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261201-e96a2bd9c4",
-    "topic": "生物",
-    "title": "科学家在1000年前的瓜子中发现了意想不到的东西",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 66,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，ScienceDaily Plants & Animals报道了一条关于“科学家在1000年前的瓜子中发现了意想不到的东西”的新进展。具体是怎么回事呢？原来，从中世纪中国港口发现的古代瓜子表明，几个世纪前种植的瓜子可能远不如现代品种甜，而且起源于南亚。它们翠绿的果肉也暗示了农作物的进化与中国古代艺术传统之间的显着联系。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20261206-f6b1f242b5",
+    "topic": "大自然",
+    "title": "迷失：摄入塑料的海鸟雏鸟不太可能返回栖息地繁殖",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "medium",
+    "durationSec": 93,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：迷失：摄入塑料的海鸟雏鸟不太可能返回栖息地繁殖。故事要从研究人员观察到的具体线索说起：澳大利亚——大约 44,000 只紫貂海鸥在澳大利亚塔斯曼海的豪勋爵岛上繁殖，这是一个受保护的白沙热带天堂。雌性在岛上榕树和肯蒂亚棕榈林的地下洞穴中产下一枚卵。三个月来，父母双方都在地下喂养雏鸟，吐出觅食过程中收集到的食物。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-e96a2bd9c4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-e96a2bd9c4.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f6b1f242b5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f6b1f242b5.mp3"
     }
   },
   {
-    "id": "daily-20261130-e4263d14cf",
-    "topic": "生物",
-    "title": "罕见基因突变对身高影响最多高达 17 厘米",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86032",
-    "date": "2026-11-30",
-    "publishedDate": "2026-11-30",
+    "id": "daily-20261206-371f4e5d9b",
+    "topic": "大自然",
+    "title": "如何拯救刚果盆地的热带森林免遭亚马逊野火的命运",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
     "lengthCategory": "medium",
-    "durationSec": 77,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Solidot 奇客科学报道了一条关于“罕见基因突变对身高影响最多高达 17 厘米”的新进展。具体是怎么回事呢？原来，美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 84,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：如何拯救刚果盆地的热带森林免遭亚马逊野火的命运。故事要从研究人员观察到的具体线索说起：当你在喀麦隆雅温得走下飞机的那一刻，你就会闻到烟味。这里几乎所有事情都用火，从城市里做饭和焚烧垃圾，到旱季结束时清理村庄的农田。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-e4263d14cf.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-e4263d14cf.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-371f4e5d9b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-371f4e5d9b.mp3"
     }
   },
   {
@@ -1323,35 +1355,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261130-8dae21c3cc",
-    "topic": "大自然",
-    "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86026",
-    "date": "2026-11-30",
-    "publishedDate": "2026-11-30",
-    "lengthCategory": "medium",
-    "durationSec": 111,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：全世界 20 年内净减少 1.77 亿公顷天然林。故事要从研究人员观察到的具体线索说起：天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "id": "daily-20261206-941a42245c",
+    "topic": "简单政治",
+    "title": "科学史上的今天（1912年）：纳芙蒂蒂半身像被《时代》杂志列为“十大被掠夺…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+    "date": "2026-12-06",
+    "publishedDate": "2026-12-06",
+    "lengthCategory": "short",
+    "durationSec": 43,
+    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1912年）：纳芙蒂蒂半身像被《时代》杂志列为“十大被掠夺…。奈费尔蒂蒂半身像是埃及法老阿肯那顿的伟大王后奈费尔蒂蒂的彩绘石灰石半身像。它现陈列于柏林新博物馆。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-8dae21c3cc.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-8dae21c3cc.mp3"
-    }
-  },
-  {
-    "id": "daily-20261126-5ee00321b7",
-    "topic": "大自然",
-    "title": "龙舌兰酒的宿醉：这种饮料的成功如何导致了墨西哥的森林砍伐",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/11/tequilas-hangover-how-the-drinks-success-drove-deforestation-in-mexico/",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "medium",
-    "durationSec": 91,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：龙舌兰酒的宿醉：这种饮料的成功如何导致了墨西哥的森林砍伐。故事要从研究人员观察到的具体线索说起：几十年来，曼努埃尔·加西亚·卡斯特罗种植玉米、南瓜和豆类来养活家人和牲畜。2019年，他追随当地富裕农民的脚步，将自己位于墨西哥西部哈利斯科州高地的一部分土地用于种植蓝色龙舌兰，用于酿造龙舌兰酒。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-5ee00321b7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-5ee00321b7.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-941a42245c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-941a42245c.mp3"
     }
   },
   {
@@ -1464,22 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-96c1b34048.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-96c1b34048.mp3"
-    }
-  },
-  {
-    "id": "daily-20261124-91521d5372",
-    "topic": "简单政治",
-    "title": "英伟达重新任命黄仁勋为 CEO",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85969",
-    "date": "2026-11-24",
-    "publishedDate": "2026-11-24",
-    "lengthCategory": "short",
-    "durationSec": 50,
-    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。根据Solidot 奇客科学的最新分享，英伟达重新任命黄仁勋为 CEO。仅仅过了 10 天，英伟达宣布重新任命黄仁勋为总裁兼 CEO，重返董事会。董事会主席 Harvey C. Jones 在声明中称，董事会认为黄仁勋是领导英伟达的合适人选，他的复职符合股东、员工、合作伙伴和客户的最大利益。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261124-91521d5372.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261124-91521d5372.mp3"
     }
   }
 ];
