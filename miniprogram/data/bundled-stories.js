@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261207-f12529a918",
+    "topic": "科学",
+    "title": "LibreOffice 过去半年周平均下载量逾百万",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86100",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "short",
+    "durationSec": 66,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，LibreOffice 过去半年周平均下载量逾百万。负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450 万次，10 月和 11 月达到 550 万次，逼近 600 万次大关。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-f12529a918.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-f12529a918.mp3"
+    }
+  },
+  {
+    "id": "daily-20261207-ffa9cd9da3",
+    "topic": "科学",
+    "title": "腾讯用开放权重模型解决 65 道数学开放问题",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86095",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "short",
+    "durationSec": 43,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，腾讯用开放权重模型解决 65 道数学开放问题。腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-ffa9cd9da3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-ffa9cd9da3.mp3"
+    }
+  },
+  {
     "id": "daily-20261206-f73a0c4dca",
     "topic": "科学",
     "title": "光揭示了下一代半导体中看不见的缺陷",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-95db57623a.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-95db57623a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-540f97cfb6",
-    "topic": "科学",
-    "title": "《堡垒之夜》支持 Linux",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86064",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "medium",
-    "durationSec": 82,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“《堡垒之夜》支持 Linux”的新进展。具体是怎么回事呢？原来，受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装内核模块，而是依靠现有的 Linux 内核安全特性、eBPF 逻辑以及系统服务。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-540f97cfb6.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-540f97cfb6.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-93a7ba7132",
-    "topic": "科学",
-    "title": "音频世界模型将声源锚定在 3D 场景中",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据TechXplore AI的最新分享，音频世界模型将声源锚定在 3D 场景中。When it comes to realistic immersive technology, what someone hears is as important as what they see.这就是佐治亚理工学院和杜比实验室的研究人员引入新的音频世界模型的原因，该世界模型在 3D 环境中包含身临其境、空间一致的音频。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-93a7ba7132.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-93a7ba7132.mp3"
     }
   },
   {
@@ -587,6 +587,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261207-4313e3354e",
+    "topic": "科技",
+    "title": "LG 新能源因勒索软件攻击停产",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86098",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "short",
+    "durationSec": 43,
+    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据Solidot 奇客科学的最新分享，LG 新能源因勒索软件攻击停产。韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-4313e3354e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-4313e3354e.mp3"
+    }
+  },
+  {
     "id": "daily-20261206-f5bc81d090",
     "topic": "科技",
     "title": "两条量子线索有望破解高温超导之谜",
@@ -696,22 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-fb014a1e7e.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-fb014a1e7e.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-3f6729e1f5",
-    "topic": "科技",
-    "title": "激光聚焦世界之巅",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 52,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，NASA Earth Observatory报道了一条关于“激光聚焦世界之巅”的新进展。具体是怎么回事呢？原来，美国宇航局开发的下一代大地测量仪器是帮助测量卫星轨道和地球形状的网络的一部分，已在挪威斯瓦尔巴群岛首次亮相。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-3f6729e1f5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-3f6729e1f5.mp3"
     }
   },
   {
@@ -971,6 +971,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261207-b46b873c8c",
+    "topic": "发明",
+    "title": "Wireshark 5.0 发布",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86102",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "medium",
+    "durationSec": 109,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Wireshark 5.0 发布。故事要从研究人员观察到的具体线索说起：开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版本，它和 Wireshark 共享代码库。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-b46b873c8c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-b46b873c8c.mp3"
+    }
+  },
+  {
+    "id": "daily-20261207-d540a6be3b",
+    "topic": "发明",
+    "title": "FreeCAD 26.3 发布，将每年发布 3 个版本",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86096",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "medium",
+    "durationSec": 83,
+    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。最近，Solidot 奇客科学报道了一条关于“FreeCAD 26.3 发布，将每年发布 3 个版本”的新进展。具体是怎么回事呢？原来，FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动补全功能现在支持模糊匹配。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-d540a6be3b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-d540a6be3b.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-a901dec419",
     "topic": "发明",
     "title": "Mastodon 5.0 释出",
@@ -1067,35 +1099,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261120-d52fe17139",
-    "topic": "发明",
-    "title": "全球专利申请量创新高",
+    "id": "daily-20261207-e3da4d6754",
+    "topic": "生物",
+    "title": "巨细胞病毒感染后会终生留在大脑",
     "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85933",
-    "date": "2026-11-20",
-    "publishedDate": "2026-11-20",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，全球专利申请量创新高。世界知识产权组织公布的年度《世界知识产权指标》（WIPI）报告显示，2025 年全球专利申请量 394 万件，同比增长 6%，创近十年来最快增速。这可能与利用 AI 加快专利申请相关。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "url": "https://www.solidot.org/story?sid=86104",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "long",
+    "durationSec": 122,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：巨细胞病毒感染后会终生留在大脑。故事要从研究人员观察到的具体线索说起：一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261120-d52fe17139.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261120-d52fe17139.mp3"
-    }
-  },
-  {
-    "id": "daily-20261120-807000b746",
-    "topic": "发明",
-    "title": "Vint Cerf 谈 TCP/IP 为何从未申请专利",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85944",
-    "date": "2026-11-20",
-    "publishedDate": "2026-11-20",
-    "lengthCategory": "medium",
-    "durationSec": 117,
-    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Vint Cerf 谈 TCP/IP 为何从未申请专利。故事要从研究人员观察到的具体线索说起：现年 83 岁的 Vint Cerf 因在 1970 年代与 Bob Kahn 合作设计了 TCP/IP 协议而被誉为互联网之父，他在今年早些时候卸任 Google 首席互联网布道官一职，但并没停止工作，他正参与创办名为 Tolero 的公司，为星际 互联网构建软件。他接受采访时开玩笑的说，光速太慢了。Vint Cerf 谈论了当年设计 TCP/IP 协议时为什么没有为其申请专利。他说，1970 年代初在开发 TCP/IP 项目时，曾反复思考几个问题：是否应该为它申请专利。是否应该设置其它限制。是否应该将其作为一项需要获得许可才能使用的技术。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261120-807000b746.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261120-807000b746.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-e3da4d6754.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-e3da4d6754.mp3"
     }
   },
   {
@@ -1208,22 +1224,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-35f059a0b7.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-35f059a0b7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-4a20a0001a",
-    "topic": "生物",
-    "title": "只饲养健康的狗可能会适得其反——从长远来看，预防腊肠犬疾病的努力会带来怎样…",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-11-healthy-dogs-backfire-efforts-disease.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，只饲养健康的狗可能会适得其反——从长远来看，预防腊肠犬疾病的努力会带来怎样…。如果你在狗身上发现了遗传病，那么显而易见的解决方案难道不是只培育最健康的动物吗。理论上，这样做可以尽快消除致病基因，因为父母都不会将该基因遗传给后代。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-4a20a0001a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-4a20a0001a.mp3"
     }
   },
   {
