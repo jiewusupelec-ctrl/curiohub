@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261207-de2ce18180",
+    "topic": "AI",
+    "title": "Linux 5.x 系列内核终止支持",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86089",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "long",
+    "durationSec": 155,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Linux 5.x 系列内核终止支持。故事要从研究人员观察到的具体线索说起：稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-de2ce18180.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-de2ce18180.mp3"
+    }
+  },
+  {
+    "id": "daily-20261207-7cf9543cb4",
+    "topic": "AI",
+    "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86085",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“椭圆曲线加密标准 ECC P-256 确认存在弱点”的新进展。具体是怎么回事呢？原来，知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-7cf9543cb4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-7cf9543cb4.mp3"
+    }
+  },
+  {
     "id": "daily-20261206-eef5851f4e",
     "topic": "AI",
     "title": "亚马逊押注于信任，让企业使用人工智能代理",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-b8979c5ae2.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-b8979c5ae2.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-d5c6d121f9",
-    "topic": "AI",
-    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86063",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构。OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-d5c6d121f9.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-d5c6d121f9.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-1f6af41175",
-    "topic": "AI",
-    "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86066",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，Steam 11 月发行游戏逾半数使用生成式 AI。Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-1f6af41175.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-1f6af41175.mp3"
     }
   },
   {
