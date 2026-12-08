@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261208-358d487e18",
+    "topic": "科学",
+    "title": "AI 平台填充缺失切片并锐化 3D 电子显微镜图像",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 43,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，AI 平台填充缺失切片并锐化 3D 电子显微镜图像。根据 11 月 25 日发表在《Structure》杂志上的一项新研究，名为 IsoVEM 的深度学习平台可提高体积电子显微镜 (vEM) 中的轴向分辨率并重建缺失的部分。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-358d487e18.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-358d487e18.mp3"
+    }
+  },
+  {
+    "id": "daily-20261208-7ac549db07",
+    "topic": "科学",
+    "title": "流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关",
+    "source": "ScienceDaily All",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 70,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily All报道了一条关于“流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关”的新进展。具体是怎么回事呢？原来，研究人员发现，葡萄糖胺（一种流行的关节保健补充剂）与轻度认知障碍发展为痴呆症的可能性增加 25% 之间存在令人不安的联系。研究结果指出，一种隐藏的代谢功能障碍可能会导致阿尔茨海默病的进展，并可能提供新的治疗目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-7ac549db07.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-7ac549db07.mp3"
+    }
+  },
+  {
     "id": "daily-20261207-f12529a918",
     "topic": "科学",
     "title": "LibreOffice 过去半年周平均下载量逾百万",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261204-0db703b010",
-    "topic": "科学",
-    "title": "科学家在模拟月球土壤中种植土豆，效果显着",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "lengthCategory": "medium",
-    "durationSec": 98,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。今天我们要深入聊聊来自ScienceDaily Plants & Animals的一篇特别报道：科学家在模拟月球土壤中种植土豆，效果显着。故事要从研究人员观察到的具体线索说起：未来的宇航员可以在月球上种植自己的土豆，只需要使用月球土壤和回收的有机废物即可。美国宇航局资助的研究人员发现，在模拟月球土壤中添加 30% 的蚯蚓堆肥，可以使土豆与在地球土壤中种植的土豆一样成功生长。马铃薯保持了其营养品质，并且自然产生的毒素没有显着增加。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-0db703b010.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-0db703b010.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-95db57623a",
-    "topic": "科学",
-    "title": "科学家发现能抑制食欲的新物质",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86065",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
+    "id": "daily-20261208-a33b8eb2f0",
+    "topic": "航天",
+    "title": "接近非洲之上",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
     "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现能抑制食欲的新物质。肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 31,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据NASA Image of the Day的最新分享，接近非洲之上。11 月 26 日，进步 97 号货运飞船接近国际空间站。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-95db57623a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-95db57623a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a33b8eb2f0.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a33b8eb2f0.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261125-cd3b3bc672",
-    "topic": "航天",
-    "title": "NASA 计划 2028 年发射验证核电推进技术的探测器",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85991",
-    "date": "2026-11-25",
-    "publishedDate": "2026-11-25",
-    "lengthCategory": "medium",
-    "durationSec": 80,
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Solidot 奇客科学报道了一条关于“NASA 计划 2028 年发射验证核电推进技术的探测器”的新进展。具体是怎么回事呢？原来，NASA 计划 2028 年发射验证深空核电推进技术的探测器 Space Reactor‑1 Freedom（SR-1）。SR-1 将利用核能和太阳能将 SkyFall 舱送往火星，SkyFall 内有三架新一代直升机，这些直升机将研究火星的地质和气候历史，探索新地形，搜寻地下冰层的迹象。SR-1 将配备一台布雷顿闭式循环裂变反应堆，使用高纯度但低浓缩的铀作为燃料，能产生 20 千瓦以上的电力。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "id": "daily-20261208-a8c65a72fb",
+    "topic": "太空",
+    "title": "美国宇航局罗马太空望远镜首张图像揭晓",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 62,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。最近，NASA Image of the Day报道了一条关于“美国宇航局罗马太空望远镜首张图像揭晓”的新进展。具体是怎么回事呢？原来，美国宇航局 (NASA) 在加利福尼亚州旧金山莫斯康中心举行的美国地球物理联盟 (AGU) 2026 年年会上公布了南希·格雷斯·罗马太空望远镜的第一批图像，该年会是重要的地球和空间科学会议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261125-cd3b3bc672.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261125-cd3b3bc672.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a8c65a72fb.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a8c65a72fb.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261122-901fc926ae",
-    "topic": "太空",
-    "title": "地球捕获了一颗迷你月球",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=85957",
-    "date": "2026-11-22",
-    "publishedDate": "2026-11-22",
-    "lengthCategory": "long",
-    "durationSec": 130,
-    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：地球捕获了一颗迷你月球。故事要从研究人员观察到的具体线索说起：地球引力在今年四月捕获了一颗迷你小行星。这颗直径约 2 米的迷你月球将在地球轨道上一直停留到 12 月初，之后它将摆脱地球引力继续沿着绕太阳的轨道运行。由于其极其微小且暗淡，天文学家花了数周时间才确认它并非报废的人造卫星或卫星碎片。负责跟踪太阳系内小行星、彗星等天体的国际天文学联合会小行星中心在 10 月下旬将其命名为 2026 QQ8。地球其实并不缺乏迷你月球，天文学家曾多次用该名称描述被地球引力捕获的小行星：在地球轨道上停留约一年的 2006 RH120，绕地球运行约三年 2020 CD3。小行星中心主任 Matthew Payne 表示， 平均而言，在任何给定时刻，地球附近很可能存在类似的天体，它们通常会停留几周或几个月。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
+    "id": "daily-20261208-7c7528a8fd",
+    "topic": "AI",
+    "title": "为什么太空数据中心无法推动人工智能的繁荣",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 63,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“为什么太空数据中心无法推动人工智能的繁荣”的新进展。具体是怎么回事呢？原来，包括谷歌、SpaceX 和 NVIDIA 支持的 Starcloud 在内的主要科技公司现在正在竞相将人工智能数据中心发射到轨道上，声称它们将允许人工智能继续发展，而不会给地球上的电网带来压力或侵占社区。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261122-901fc926ae.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261122-901fc926ae.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-7c7528a8fd.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-7c7528a8fd.mp3"
+    }
+  },
+  {
+    "id": "daily-20261208-1fdc0f24b1",
+    "topic": "AI",
+    "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86106",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "medium",
+    "durationSec": 98,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“算得快不如不要算 - SonicBoom-0.1.0 发布”的新进展。具体是怎么回事呢？原来，Nala Ginrut 写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可复现性使得它能够有更高效率的抽卡，并且容易做安全审计。0.1.0 带来的性能变化是，在 RTX3050 8G 下，gemma4 Q5 和 Qwen 7B的模型在最常见的code edit场景下跑出 600 tok/s 和 512 tok/s 的效果。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-1fdc0f24b1.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-1fdc0f24b1.mp3"
     }
   },
   {
@@ -555,35 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261204-c5b7ab478f",
-    "topic": "AI",
-    "title": "从单口喜剧到虚拟歌手，人工智能正在重塑中国的娱乐业",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-virtual-singers-ai-reshaping-china.html",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "lengthCategory": "medium",
-    "durationSec": 85,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：从单口喜剧到虚拟歌手，人工智能正在重塑中国的娱乐业。故事要从研究人员观察到的具体线索说起：在抖音（中国版 TikTok）上发布的一段视频中，一位年轻女子在聚光灯下拿着麦克风，讲述了她母亲在得知她辞去工作去做单口喜剧后的反应。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-c5b7ab478f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-c5b7ab478f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261204-b8979c5ae2",
-    "topic": "AI",
-    "title": "人工智能的短期帮助可能会带来长期成本",
-    "source": "Science News Explores",
-    "url": "https://www.snexplores.org/article/ai-help-long-term-costs",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
+    "id": "daily-20261208-20dd245dec",
+    "topic": "科技",
+    "title": "一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
     "lengthCategory": "short",
-    "durationSec": 55,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Science News Explores报道了一条关于“人工智能的短期帮助可能会带来长期成本”的新进展。具体是怎么回事呢？原来，使用人工智能作为简单的捷径会让以后在没有帮助的情况下完成任务变得更加困难——而且更有可能我们会放弃。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "durationSec": 68,
+    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜”的新进展。具体是怎么回事呢？原来，哥伦比亚大学的科学家首次将电子波捕获在金属内，证实了近一个世纪前的量子预测。尽管有无数可能的逃逸路线，但电子仍然受到限制，因为它们的波相互干扰并相互抵消。此前曾用光证明过，这种非凡的现象可以开启操纵电子的强大新方法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-b8979c5ae2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-b8979c5ae2.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-20dd245dec.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-20dd245dec.mp3"
     }
   },
   {
@@ -696,22 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-3ab0165421.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-3ab0165421.mp3"
-    }
-  },
-  {
-    "id": "daily-20261123-fb014a1e7e",
-    "topic": "科技",
-    "title": "星际太阳帆在75%光速时遇到奇怪问题",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
-    "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“星际太阳帆在75%光速时遇到奇怪问题”的新进展。具体是怎么回事呢？原来，科学家们发现了星际旅行的一个令人惊讶的障碍：在极端速度下，推动未来太阳帆的光实际上可能开始减慢它们的速度。一旦航天器达到光速的 75%，一些散射光就会开始产生阻力，这可能会使人类到达遥远恒星的计划变得复杂。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-fb014a1e7e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-fb014a1e7e.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261208-6321bf4050",
+    "topic": "地理",
+    "title": "科学家发现 1800 年代的鱼仍在美国河流中游动",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 48,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Plants & Animals的最新分享，科学家发现 1800 年代的鱼仍在美国河流中游动。科学家发现，在蒙大拿州密苏里河中游泳的蓝吸盘可以活 130 多年，是北美最长寿的脊椎动物之一。值得注意的是，其中一些鱼自汽车出现以来就一直活着，但它们非凡的寿命可能掩盖了繁殖能力下降的危险。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-6321bf4050.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-6321bf4050.mp3"
+    }
+  },
+  {
+    "id": "daily-20261208-7f74c6f586",
+    "topic": "地理",
+    "title": "地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 70,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，ScienceDaily Earth & Climate报道了一条关于“地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它”的新进展。具体是怎么回事呢？原来，地球土壤是一个巨大的、相互关联的行星系统，价值估计达 325 万亿美元，但它缺乏对海洋和大气的国际保护。由于广泛的退化威胁着生态系统、粮食安全和全球经济，科学家们正在推动制定一项具有里程碑意义的全球条约，以保护这一被忽视的资源。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-7f74c6f586.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-7f74c6f586.mp3"
+    }
+  },
+  {
     "id": "daily-20261206-22aaa7385d",
     "topic": "地理",
     "title": "中国西南地区“失踪千年”可能是因为缺乏证据，而不是证据不存在",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-c3265a7b18.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-c3265a7b18.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-d90eb4ed5d",
-    "topic": "地理",
-    "title": "地球的构造引擎可能在 25 亿年前就已启动",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "medium",
-    "durationSec": 88,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。今天我们要深入聊聊来自ScienceDaily Earth & Climate的一篇特别报道：地球的构造引擎可能在 25 亿年前就已启动。故事要从研究人员观察到的具体线索说起：隐藏在古代岩石中的神秘化学指纹揭示了大约 25 亿年前地球地质历史的根本转变。科学家发现，地球最早地壳的痕迹突然从地质记录中消失，这标志着地球表面演化的巨大变化。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-d90eb4ed5d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-d90eb4ed5d.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-80d925ea49",
-    "topic": "地理",
-    "title": "科学家表示，最近发生的许多地震更多的是巧合，而不是令人担忧",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "medium",
-    "durationSec": 89,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：科学家表示，最近发生的许多地震更多的是巧合，而不是令人担忧。故事要从研究人员观察到的具体线索说起：过去 11 天内发生了 15 次强烈地震，其中两次相对较大的地震在周日至周一之间仅相隔 10.5 小时。地震学家表示，虽然这似乎不常见，但这并不意外，也不是即将发生更大地震的迹象。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-80d925ea49.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-80d925ea49.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261208-ddc9ccdd65",
+    "topic": "生物",
+    "title": "揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 41,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构。众所周知，鸟类鲜艳的色彩是羽毛本身的纳米结构造成的。但基因变化如何影响这些纳米结构的形成并产生如此绚丽的色彩呢。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-ddc9ccdd65.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-ddc9ccdd65.mp3"
+    }
+  },
+  {
+    "id": "daily-20261208-18aca3ae54",
+    "topic": "生物",
+    "title": "栖息地恢复后首尔迎来越来越多的水獭",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 64,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Mongabay Wildlife报道了一条关于“栖息地恢复后首尔迎来越来越多的水獭”的新进展。具体是怎么回事呢？原来，首尔——2025 年 2 月的一个冬夜，凯特和丈夫沿着韩国首都白雪覆盖的城内溪散步，城内溪是流入汉江的一条支流。但他们的漫步被突然溅起的水花打断了。经过进一步调查，夫妻俩得知，其中存在无害的情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-18aca3ae54.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-18aca3ae54.mp3"
+    }
+  },
+  {
     "id": "daily-20261207-e3da4d6754",
     "topic": "生物",
     "title": "巨细胞病毒感染后会终生留在大脑",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261202-0ed82950a2",
-    "topic": "生物",
-    "title": "当局在秘鲁机场查获 677 只野生动物。两名中国公民被捕",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
+    "id": "daily-20261208-14ba324c66",
+    "topic": "大自然",
+    "title": "如何发挥活屋顶的优势",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-benefits-roofs.html",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
     "lengthCategory": "medium",
-    "durationSec": 72,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Mongabay Wildlife报道了一条关于“当局在秘鲁机场查获 677 只野生动物。两名中国公民被捕”的新进展。具体是怎么回事呢？原来，On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport.将动物用湿纸巾包裹并装在自封袋和塑料容器中。货物正在运往中国的途中，并且。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 81,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：如何发挥活屋顶的优势。故事要从研究人员观察到的具体线索说起：古代世界七大奇迹之一是活屋顶，可能建于 2,500 多年前。历史学家仍在争论巴比伦空中花园是否真实存在，但描述描述了头顶上的植物和下面阴凉芬芳的走道。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-0ed82950a2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-0ed82950a2.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-14ba324c66.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-14ba324c66.mp3"
     }
   },
   {
-    "id": "daily-20261202-35f059a0b7",
-    "topic": "生物",
-    "title": "精确放置的信号诱导干细胞形成人类腹部的开始",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
+    "id": "daily-20261208-c9e6b78da7",
+    "topic": "大自然",
+    "title": "寒流席卷东南欧，塞尔维亚学校因冰雪关闭",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
     "lengthCategory": "short",
-    "durationSec": 41,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，精确放置的信号诱导干细胞形成人类腹部的开始。哈佛大学的科学家们发现了一种诱导干细胞形成人体上腹部的方法，为阐明疾病的原因和有朝一日培育替代器官开辟了一条潜在途径。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 66,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“寒流席卷东南欧，塞尔维亚学校因冰雪关闭”的新进展。具体是怎么回事呢？原来，塞尔维亚贝尔格莱德（美联社）——周末寒冷的天气造成数百起交通事故，并导致整个巴尔干国家的急诊室挤满了人，因此塞尔维亚的许多学校和大学院系周一取消了课程。寒流还使波斯尼亚的一个湖泊结冰，并给雅典周围的山丘带来了降雪，其中包括帕尼萨山。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-35f059a0b7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-35f059a0b7.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-c9e6b78da7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-c9e6b78da7.mp3"
     }
   },
   {
@@ -1323,35 +1355,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261201-b39753607e",
-    "topic": "大自然",
-    "title": "降雨仍在继续，零售公园被淹近 200 人获救",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 53,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，BBC Science & Environment报道了一条关于“降雨仍在继续，零售公园被淹近 200 人获救”的新进展。具体是怎么回事呢？原来，经过一天的暴雨和洪水之后，苏格兰部分地区的道路和铁路仍然中断。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-b39753607e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-b39753607e.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-abde05bdc8",
-    "topic": "大自然",
-    "title": "法官命令巴西加强扑灭森林火灾",
+    "id": "daily-20261208-be1f717dba",
+    "topic": "简单政治",
+    "title": "研究认为冲浪保护法需要五项指导原则",
     "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-brazil-forest.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 38,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Phys.org Earth的最新分享，法官命令巴西加强扑灭森林火灾。巴西最高法院法官周一命令政府加大对亚马逊地区森林火灾的扑灭力度，那里的烟雾笼罩着整个城市。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "url": "https://phys.org/news/2026-12-surf-law-principles.html",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "medium",
+    "durationSec": 83,
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：研究认为冲浪保护法需要五项指导原则。故事要从研究人员观察到的具体线索说起：《海岸管理》杂志最近发表的一篇论文将杰西·赖布利希 (Jesse Reiblich) 在冲浪保护和法律方面的专业知识集中在冲浪线上。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-abde05bdc8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-abde05bdc8.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-be1f717dba.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-be1f717dba.mp3"
     }
   },
   {
@@ -1464,22 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261128-0830969252.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261128-0830969252.mp3"
-    }
-  },
-  {
-    "id": "daily-20261127-96c1b34048",
-    "topic": "简单政治",
-    "title": "文明的历史是小麦的历史",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86013",
-    "date": "2026-11-27",
-    "publishedDate": "2026-11-27",
-    "lengthCategory": "medium",
-    "durationSec": 77,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，Solidot 奇客科学报道了一条关于“文明的历史是小麦的历史”的新进展。具体是怎么回事呢？原来，根据苏美尔神话，世界之初即无耕种也无畜牧和纺织，原神们生活窘迫，为此他们创造了谷之女神 Ashnan 和羊之神 Lahar，将他们派去帮助人类。Ashnan 和 Lahar 合作为神祇们提供了面包、酒、奶和兽皮。但众神们又争执起了谁的贡献更大。智慧之神 Enki 裁定谷之女神 Ashnan 贡献更大，理由是无谷物就没有面包和酒。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261127-96c1b34048.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261127-96c1b34048.mp3"
     }
   }
 ];

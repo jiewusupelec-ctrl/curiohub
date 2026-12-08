@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T22:01:52.334327+00:00",
+  "builtAt": "2026-12-08T07:51:35.586576+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,23 +8,281 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261207-f12529a918",
-    "daily-20261121-0f63a437fa",
-    "daily-20261120-90aae4b26a",
-    "daily-20261207-7cf9543cb4",
-    "daily-20261207-4313e3354e",
-    "daily-20261201-b64f0e0f4a",
-    "daily-20261202-10c4889f62",
-    "daily-20261207-d540a6be3b",
-    "daily-20261207-e3da4d6754",
-    "daily-20261124-d28c3eb78d",
-    "daily-20261124-e75a87b1c5",
-    "daily-20261202-ec9194669b",
-    "daily-20261206-0269810c04",
-    "daily-20261204-104d939b4e",
-    "daily-20261205-03c0210af6"
+    "daily-20261208-a33b8eb2f0",
+    "daily-20261208-a8c65a72fb",
+    "daily-20261208-7c7528a8fd",
+    "daily-20261208-20dd245dec",
+    "daily-20261123-a47ec283e1",
+    "daily-20261208-7f74c6f586",
+    "daily-20261130-8e8f08a153",
+    "daily-20261208-18aca3ae54",
+    "daily-20261208-14ba324c66",
+    "daily-20261208-be1f717dba",
+    "daily-20261208-358d487e18",
+    "daily-20261203-fbe51ce5be",
+    "daily-20261201-a16b819862",
+    "daily-20261204-b8979c5ae2",
+    "daily-20261123-fb014a1e7e",
+    "daily-20261201-ab6a375bb9",
+    "daily-20261208-6321bf4050",
+    "daily-20261204-a901dec419",
+    "daily-20261206-fd07df3c77",
+    "daily-20261202-12af99f025",
+    "daily-20261204-c87da565e9"
   ],
   "stories": [
+    {
+      "id": "daily-20261208-358d487e18",
+      "topic": "科学",
+      "title": "AI 平台填充缺失切片并锐化 3D 电子显微镜图像",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，AI 平台填充缺失切片并锐化 3D 电子显微镜图像。根据 11 月 25 日发表在《Structure》杂志上的一项新研究，名为 IsoVEM 的深度学习平台可提高体积电子显微镜 (vEM) 中的轴向分辨率并重建缺失的部分。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 43,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-358d487e18.mp3",
+        "male": "./audio/clips/male/daily-20261208-358d487e18.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:52.783632+00:00"
+    },
+    {
+      "id": "daily-20261208-7ac549db07",
+      "topic": "科学",
+      "title": "流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关",
+      "source": "ScienceDaily All",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily All报道了一条关于“流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关”的新进展。具体是怎么回事呢？原来，研究人员发现，葡萄糖胺（一种流行的关节保健补充剂）与轻度认知障碍发展为痴呆症的可能性增加 25% 之间存在令人不安的联系。研究结果指出，一种隐藏的代谢功能障碍可能会导致阿尔茨海默病的进展，并可能提供新的治疗目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+      "durationSec": 70,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-7ac549db07.mp3",
+        "male": "./audio/clips/male/daily-20261208-7ac549db07.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:56.230703+00:00"
+    },
+    {
+      "id": "daily-20261208-a8c65a72fb",
+      "topic": "太空",
+      "title": "美国宇航局罗马太空望远镜首张图像揭晓",
+      "source": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。最近，NASA Image of the Day报道了一条关于“美国宇航局罗马太空望远镜首张图像揭晓”的新进展。具体是怎么回事呢？原来，美国宇航局 (NASA) 在加利福尼亚州旧金山莫斯康中心举行的美国地球物理联盟 (AGU) 2026 年年会上公布了南希·格雷斯·罗马太空望远镜的第一批图像，该年会是重要的地球和空间科学会议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
+      "durationSec": 62,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-a8c65a72fb.mp3",
+        "male": "./audio/clips/male/daily-20261208-a8c65a72fb.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:56.383973+00:00"
+    },
+    {
+      "id": "daily-20261208-7c7528a8fd",
+      "topic": "AI",
+      "title": "为什么太空数据中心无法推动人工智能的繁荣",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“为什么太空数据中心无法推动人工智能的繁荣”的新进展。具体是怎么回事呢？原来，包括谷歌、SpaceX 和 NVIDIA 支持的 Starcloud 在内的主要科技公司现在正在竞相将人工智能数据中心发射到轨道上，声称它们将允许人工智能继续发展，而不会给地球上的电网带来压力或侵占社区。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 63,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-7c7528a8fd.mp3",
+        "male": "./audio/clips/male/daily-20261208-7c7528a8fd.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:57.420734+00:00"
+    },
+    {
+      "id": "daily-20261208-6321bf4050",
+      "topic": "地理",
+      "title": "科学家发现 1800 年代的鱼仍在美国河流中游动",
+      "source": "ScienceDaily Plants & Animals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Plants & Animals的最新分享，科学家发现 1800 年代的鱼仍在美国河流中游动。科学家发现，在蒙大拿州密苏里河中游泳的蓝吸盘可以活 130 多年，是北美最长寿的脊椎动物之一。值得注意的是，其中一些鱼自汽车出现以来就一直活着，但它们非凡的寿命可能掩盖了繁殖能力下降的危险。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-6321bf4050.mp3",
+        "male": "./audio/clips/male/daily-20261208-6321bf4050.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:57.581965+00:00"
+    },
+    {
+      "id": "daily-20261208-7f74c6f586",
+      "topic": "地理",
+      "title": "地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它",
+      "source": "ScienceDaily Earth & Climate",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，ScienceDaily Earth & Climate报道了一条关于“地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它”的新进展。具体是怎么回事呢？原来，地球土壤是一个巨大的、相互关联的行星系统，价值估计达 325 万亿美元，但它缺乏对海洋和大气的国际保护。由于广泛的退化威胁着生态系统、粮食安全和全球经济，科学家们正在推动制定一项具有里程碑意义的全球条约，以保护这一被忽视的资源。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+      "durationSec": 70,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-7f74c6f586.mp3",
+        "male": "./audio/clips/male/daily-20261208-7f74c6f586.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:58.999876+00:00"
+    },
+    {
+      "id": "daily-20261208-1fdc0f24b1",
+      "topic": "AI",
+      "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86106",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“算得快不如不要算 - SonicBoom-0.1.0 发布”的新进展。具体是怎么回事呢？原来，Nala Ginrut 写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可复现性使得它能够有更高效率的抽卡，并且容易做安全审计。0.1.0 带来的性能变化是，在 RTX3050 8G 下，gemma4 Q5 和 Qwen 7B的模型在最常见的code edit场景下跑出 600 tok/s 和 512 tok/s 的效果。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 98,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-1fdc0f24b1.mp3",
+        "male": "./audio/clips/male/daily-20261208-1fdc0f24b1.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:59.000996+00:00"
+    },
+    {
+      "id": "daily-20261208-ddc9ccdd65",
+      "topic": "生物",
+      "title": "揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构。众所周知，鸟类鲜艳的色彩是羽毛本身的纳米结构造成的。但基因变化如何影响这些纳米结构的形成并产生如此绚丽的色彩呢。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 41,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-ddc9ccdd65.mp3",
+        "male": "./audio/clips/male/daily-20261208-ddc9ccdd65.mp3"
+      },
+      "updatedAt": "2026-12-08T07:50:59.611523+00:00"
+    },
+    {
+      "id": "daily-20261208-18aca3ae54",
+      "topic": "生物",
+      "title": "栖息地恢复后首尔迎来越来越多的水獭",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Mongabay Wildlife报道了一条关于“栖息地恢复后首尔迎来越来越多的水獭”的新进展。具体是怎么回事呢？原来，首尔——2025 年 2 月的一个冬夜，凯特和丈夫沿着韩国首都白雪覆盖的城内溪散步，城内溪是流入汉江的一条支流。但他们的漫步被突然溅起的水花打断了。经过进一步调查，夫妻俩得知，其中存在无害的情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+      "durationSec": 64,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-18aca3ae54.mp3",
+        "male": "./audio/clips/male/daily-20261208-18aca3ae54.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:00.336635+00:00"
+    },
+    {
+      "id": "daily-20261208-14ba324c66",
+      "topic": "大自然",
+      "title": "如何发挥活屋顶的优势",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-benefits-roofs.html",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：如何发挥活屋顶的优势。故事要从研究人员观察到的具体线索说起：古代世界七大奇迹之一是活屋顶，可能建于 2,500 多年前。历史学家仍在争论巴比伦空中花园是否真实存在，但描述描述了头顶上的植物和下面阴凉芬芳的走道。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+      "durationSec": 81,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-14ba324c66.mp3",
+        "male": "./audio/clips/male/daily-20261208-14ba324c66.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:00.496893+00:00"
+    },
+    {
+      "id": "daily-20261208-20dd245dec",
+      "topic": "科技",
+      "title": "一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜”的新进展。具体是怎么回事呢？原来，哥伦比亚大学的科学家首次将电子波捕获在金属内，证实了近一个世纪前的量子预测。尽管有无数可能的逃逸路线，但电子仍然受到限制，因为它们的波相互干扰并相互抵消。此前曾用光证明过，这种非凡的现象可以开启操纵电子的强大新方法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+      "durationSec": 68,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-20dd245dec.mp3",
+        "male": "./audio/clips/male/daily-20261208-20dd245dec.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:00.660013+00:00"
+    },
+    {
+      "id": "daily-20261208-a33b8eb2f0",
+      "topic": "航天",
+      "title": "接近非洲之上",
+      "source": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据NASA Image of the Day的最新分享，接近非洲之上。11 月 26 日，进步 97 号货运飞船接近国际空间站。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 31,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-a33b8eb2f0.mp3",
+        "male": "./audio/clips/male/daily-20261208-a33b8eb2f0.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:01.436755+00:00"
+    },
+    {
+      "id": "daily-20261208-c9e6b78da7",
+      "topic": "大自然",
+      "title": "寒流席卷东南欧，塞尔维亚学校因冰雪关闭",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“寒流席卷东南欧，塞尔维亚学校因冰雪关闭”的新进展。具体是怎么回事呢？原来，塞尔维亚贝尔格莱德（美联社）——周末寒冷的天气造成数百起交通事故，并导致整个巴尔干国家的急诊室挤满了人，因此塞尔维亚的许多学校和大学院系周一取消了课程。寒流还使波斯尼亚的一个湖泊结冰，并给雅典周围的山丘带来了降雪，其中包括帕尼萨山。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+      "durationSec": 66,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-c9e6b78da7.mp3",
+        "male": "./audio/clips/male/daily-20261208-c9e6b78da7.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:01.866847+00:00"
+    },
+    {
+      "id": "daily-20261208-be1f717dba",
+      "topic": "简单政治",
+      "title": "研究认为冲浪保护法需要五项指导原则",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-surf-law-principles.html",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：研究认为冲浪保护法需要五项指导原则。故事要从研究人员观察到的具体线索说起：《海岸管理》杂志最近发表的一篇论文将杰西·赖布利希 (Jesse Reiblich) 在冲浪保护和法律方面的专业知识集中在冲浪线上。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
+      "durationSec": 83,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-be1f717dba.mp3",
+        "male": "./audio/clips/male/daily-20261208-be1f717dba.mp3"
+      },
+      "updatedAt": "2026-12-08T07:51:02.023691+00:00"
+    },
     {
       "id": "daily-20261207-de2ce18180",
       "topic": "AI",
@@ -33,7 +291,7 @@
       "url": "https://www.solidot.org/story?sid=86089",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "long",
       "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Linux 5.x 系列内核终止支持。故事要从研究人员观察到的具体线索说起：稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
       "durationSec": 155,
@@ -51,7 +309,7 @@
       "url": "https://www.solidot.org/story?sid=86085",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“椭圆曲线加密标准 ECC P-256 确认存在弱点”的新进展。具体是怎么回事呢？原来，知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
       "durationSec": 76,
@@ -69,7 +327,7 @@
       "url": "https://www.solidot.org/story?sid=86104",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "long",
       "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：巨细胞病毒感染后会终生留在大脑。故事要从研究人员观察到的具体线索说起：一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
       "durationSec": 122,
@@ -87,7 +345,7 @@
       "url": "https://www.solidot.org/story?sid=86102",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Wireshark 5.0 发布。故事要从研究人员观察到的具体线索说起：开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版本，它和 Wireshark 共享代码库。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
       "durationSec": 109,
@@ -105,7 +363,7 @@
       "url": "https://www.solidot.org/story?sid=86100",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，LibreOffice 过去半年周平均下载量逾百万。负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450 万次，10 月和 11 月达到 550 万次，逼近 600 万次大关。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 66,
@@ -123,7 +381,7 @@
       "url": "https://www.solidot.org/story?sid=86098",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据Solidot 奇客科学的最新分享，LG 新能源因勒索软件攻击停产。韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 43,
@@ -141,7 +399,7 @@
       "url": "https://www.solidot.org/story?sid=86096",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。最近，Solidot 奇客科学报道了一条关于“FreeCAD 26.3 发布，将每年发布 3 个版本”的新进展。具体是怎么回事呢？原来，FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动补全功能现在支持模糊匹配。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
       "durationSec": 83,
@@ -159,7 +417,7 @@
       "url": "https://www.solidot.org/story?sid=86095",
       "date": "2026-12-07",
       "publishedDate": "2026-12-07",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，腾讯用开放权重模型解决 65 道数学开放问题。腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 43,
@@ -1178,24 +1436,6 @@
       "updatedAt": "2026-12-02T06:05:43.909325+00:00"
     },
     {
-      "id": "daily-20261202-56b5965f35",
-      "topic": "AI",
-      "title": "牛津的 2026 年年度单词是 slopaganda",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86041",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“牛津的 2026 年年度单词是 slopaganda”的新进展。具体是怎么回事呢？原来，2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 78,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-56b5965f35.mp3",
-        "male": "./audio/clips/male/daily-20261202-56b5965f35.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:43.910523+00:00"
-    },
-    {
       "id": "daily-20261202-ab99fea8e4",
       "topic": "简单政治",
       "title": "新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录",
@@ -1212,60 +1452,6 @@
         "male": "./audio/clips/male/daily-20261202-ab99fea8e4.mp3"
       },
       "updatedAt": "2026-12-02T06:05:44.037747+00:00"
-    },
-    {
-      "id": "daily-20261201-49affaf22c",
-      "topic": "科学",
-      "title": "新百伦日本逾 370 万客户信息泄露",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86030",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，新百伦日本逾 370 万客户信息泄露。新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 39,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-49affaf22c.mp3",
-        "male": "./audio/clips/male/daily-20261201-49affaf22c.mp3"
-      },
-      "updatedAt": "2026-12-01T03:18:35.442362+00:00"
-    },
-    {
-      "id": "daily-20261201-97c545b0d1",
-      "topic": "AI",
-      "title": "运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-12-nonprofit-sat-student-accounts-hacked.html",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：运营 SAT 考试的非营利组织表示，其部分学生账户遭到黑客攻击。故事要从研究人员观察到的具体线索说起：负责 SAT 和其他标准化考试的非营利组织美国大学理事会 (College Board) 表示，其系统遭到了“复杂的人工智能工具”的黑客攻击——这一漏洞发生在充满焦虑的大学招生季的高峰期。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 88,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-97c545b0d1.mp3",
-        "male": "./audio/clips/male/daily-20261201-97c545b0d1.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:31.656237+00:00"
-    },
-    {
-      "id": "daily-20261201-bf105b925c",
-      "topic": "科学",
-      "title": "普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，ScienceDaily AI & Math报道了一条关于“普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能”的新进展。具体是怎么回事呢？原来，普林斯顿大学的科学家将数以万计的活脑细胞与微型电子设备融合在一起，创造出一种新型生物计算设备。创新的 3D 系统成功学会了区分不同的电信号模式，展示了活神经元的计算潜力。该技术可以帮助研究人员利用大脑卓越的能量效率来开发更可持续的人工智能系统。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-      "durationSec": 75,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-bf105b925c.mp3",
-        "male": "./audio/clips/male/daily-20261201-bf105b925c.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:31.753944+00:00"
     },
     {
       "id": "daily-20261201-4a20a0001a",
@@ -1610,42 +1796,6 @@
       "updatedAt": "2026-11-28T17:02:31.939206+00:00"
     },
     {
-      "id": "daily-20261127-c08efae596",
-      "topic": "生物",
-      "title": "基因编辑猪肾在人体内正常工作一年",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86003",
-      "date": "2026-11-27",
-      "publishedDate": "2026-11-27",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：基因编辑猪肾在人体内正常工作一年。故事要从研究人员观察到的具体线索说起：基因编辑猪肾在人体内正常工作一年。58 岁的美国新罕布什尔州居民 Molly Falco 迎来了接受猪肾移植一周年的重要时刻。去年 11 月 22 日，她在麻省总医院接受了基因编辑猪肾移植手术。过去一年里，猪肾持续承担清除体内毒素、产生尿液及调节体液平衡等功能，让长期饱受肾病困扰的她逐渐恢复正常生活。如今她重新开起了汽车，能够为家人做饭，甚至计划恢复滑雪。美国约 9 万人正在等待肾脏移植，而 2025 年实际完成的肾移植手术不足 2.6 万例。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-      "durationSec": 115,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261127-c08efae596.mp3",
-        "male": "./audio/clips/male/daily-20261127-c08efae596.mp3"
-      },
-      "updatedAt": "2026-11-27T04:28:38.525486+00:00"
-    },
-    {
-      "id": "daily-20261127-a25c35016f",
-      "topic": "生物",
-      "title": "中国发现新古人类支系",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86002",
-      "date": "2026-11-27",
-      "publishedDate": "2026-11-27",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Solidot 奇客科学报道了一条关于“中国发现新古人类支系”的新进展。具体是怎么回事呢？原来，中科院研究人员针对在南宁隆安穿山洞和柳州鹿寨龙船洞两处地点获得的 4 颗人类牙齿化石（分别距今至少 10.1 万年和 10.5 万年—4.3 万年）开展了古蛋白质组学和形态学综合分析。研究人员将穿山洞和龙船洞发现的牙齿，与其他人属标本进行比较。结果显示，两个组合呈现出截然不同的表型特征。研究人员对龙船洞以及穿山洞样本进行了古蛋白质提取，发现龙船洞样本可能代表华南地区一支具有丹尼索瓦亲缘关系的谱系，而穿山洞牙齿可能属于华南地区一支不同于丹尼索瓦人的独立谱系。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-      "durationSec": 90,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261127-a25c35016f.mp3",
-        "male": "./audio/clips/male/daily-20261127-a25c35016f.mp3"
-      },
-      "updatedAt": "2026-11-27T04:28:46.084334+00:00"
-    },
-    {
       "id": "daily-20261127-14c68956e4",
       "topic": "航天",
       "title": "FCC 批准 SpaceX 发射 100 万颗轨道数据中心卫星",
@@ -1934,42 +2084,6 @@
       "updatedAt": "2026-11-24T06:19:35.009749+00:00"
     },
     {
-      "id": "daily-20261124-fa08ffb315",
-      "topic": "大自然",
-      "title": "Firefox 161 释出",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85979",
-      "date": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Solidot 奇客科学的最新分享，Firefox 161 释出。Mozilla 释出了 Firefox 161。主要新特性包括：对常用功能如复制当前标签页网址等设置快捷键，方法是在地址栏输入 about:keyboard；主题区域新增经典主题，可选择早期版本的 Proton 主题或 Firefox OLED 主题；支持 JPEG XL 图像格式，允许下载前预览完整图像；Windows 版本支持播放 HDR 视频；内置 VPN 功能支持对特定网站设置开启或关闭，允许用户在全局启用 VPN 时将特定网站排除在外；开发者功能包括支持 random() CSS 函数，支持嵌套任意替换函数，支持 CSS Typed Object Model 等等。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 77,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261124-fa08ffb315.mp3",
-        "male": "./audio/clips/male/daily-20261124-fa08ffb315.mp3"
-      },
-      "updatedAt": "2026-11-24T19:36:43.690289+00:00"
-    },
-    {
-      "id": "daily-20261124-d28c3eb78d",
-      "topic": "大自然",
-      "title": "Windows Server 移除对 32 位应用的支持",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85978",
-      "date": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Solidot 奇客科学报道了一条关于“Windows Server 移除对 32 位应用的支持”的新进展。具体是怎么回事呢？原来，微软宣布下个版本的 Windows Server—— Windows Server 2028——将移除允许 32 位 Windows 应用运行在 64 位操作系统上的兼容层。这意味着新操作系统不再默认包含 WoW64 兼容层——WoW64 让 32 位应用能在 64 位 Windows 环境中运行。Windows Server 最后一个 32 位版本发布于 2008 年，此后的所有版本均为纯 64 位系统。WoW64 子系统此前一直存在于 64 位 Windows 中，旨在确保 32 位应用能在 64 位系统上继续运行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-      "durationSec": 83,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261124-d28c3eb78d.mp3",
-        "male": "./audio/clips/male/daily-20261124-d28c3eb78d.mp3"
-      },
-      "updatedAt": "2026-11-24T19:36:46.463194+00:00"
-    },
-    {
       "id": "daily-20261123-d1e96f4988",
       "topic": "太空",
       "title": "一个神秘的间隙暗示从未爆炸的恒星诞生了黑洞",
@@ -1986,24 +2100,6 @@
         "male": "./audio/clips/male/daily-20261123-d1e96f4988.mp3"
       },
       "updatedAt": "2026-11-23T03:01:23.769931+00:00"
-    },
-    {
-      "id": "daily-20261123-d3a6954b34",
-      "topic": "地理",
-      "title": "科学史上的今天（2007年）：探索者号成为第一艘在南大洋沉没的游轮",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/MV_Explorer_(1969)",
-      "date": "2026-11-23",
-      "publishedDate": "2026-11-23",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（2007年）：探索者号成为第一艘在南大洋沉没的游轮。故事要从研究人员观察到的具体线索说起：MS Explorer 或 MV Explorer 是一艘在利比里亚注册的游轮，用于南极洲巡航。2007 年 11 月 23 日，她与南极浮冰撞击后，成为第一艘在那里沉没的游轮。所有乘客和船员均获救。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-      "durationSec": 92,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261123-d3a6954b34.mp3",
-        "male": "./audio/clips/male/daily-20261123-d3a6954b34.mp3"
-      },
-      "updatedAt": "2026-11-23T03:01:25.479595+00:00"
     },
     {
       "id": "daily-20261123-fc3f35dac0",
@@ -2058,24 +2154,6 @@
         "male": "./audio/clips/male/daily-20261123-fb014a1e7e.mp3"
       },
       "updatedAt": "2026-11-23T03:01:30.400330+00:00"
-    },
-    {
-      "id": "daily-20261123-a8f50cc898",
-      "topic": "地理",
-      "title": "原住民抗议者登上巴西亚马逊河上的大豆和石油驳船",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/short-article/2026/11/indigenous-protesters-board-soy-and-oil-barges-on-brazilian-amazon-river/",
-      "date": "2026-11-23",
-      "publishedDate": "2026-11-23",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Mongabay Wildlife报道了一条关于“原住民抗议者登上巴西亚马逊河上的大豆和石油驳船”的新进展。具体是怎么回事呢？原来，数百名原住民抗议者乘坐几艘小船和独木舟在亚马逊东部的巴西塔帕若斯河上拦截并登上载有大豆和燃料的驳船。11 月 14 日至 15 日的示威活动要求在工业扩张和法律承认该地区原住民领土的同时保护河流。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-      "durationSec": 65,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261123-a8f50cc898.mp3",
-        "male": "./audio/clips/male/daily-20261123-a8f50cc898.mp3"
-      },
-      "updatedAt": "2026-11-23T03:01:31.525568+00:00"
     },
     {
       "id": "daily-20261123-05ba0b8182",
@@ -2276,24 +2354,6 @@
       "updatedAt": "2026-11-21T16:16:33.900931+00:00"
     },
     {
-      "id": "daily-20261121-3056a00ebe",
-      "topic": "简单政治",
-      "title": "科学史上的今天（1964年）：连接纽约市斯塔滕岛和布鲁克林的维拉扎诺海峡大…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/Verrazzano%E2%80%93Narrows_Bridge",
-      "date": "2026-11-21",
-      "publishedDate": "2026-11-21",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1964年）：连接纽约市斯塔滕岛和布鲁克林的维拉扎诺海峡大…”的新进展。具体是怎么回事呢？原来，维拉扎诺海峡大桥是一座连接美国纽约州史坦顿岛和布鲁克林区的悬索桥，横跨狭窄的水域，连接相对封闭的纽约港与纽约下湾和大西洋。这是海峡唯一的固定渡口。这座双层桥承载 278 号州际公路 13 条车道：上层 7 条车道，下层 6 条车道。该跨度以乔瓦尼·达·维拉扎诺 (Giovanni da Verrazzano) 命名，他于 1524 年成为第一位进入纽约港和哈德逊河的欧洲探险家。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-      "durationSec": 87,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261121-3056a00ebe.mp3",
-        "male": "./audio/clips/male/daily-20261121-3056a00ebe.mp3"
-      },
-      "updatedAt": "2026-11-21T16:16:36.665052+00:00"
-    },
-    {
       "id": "daily-20261121-0f63a437fa",
       "topic": "航天",
       "title": "丹麦 GomSpace 获得 800 万欧元的蓝色起源月球任务合同",
@@ -2438,24 +2498,6 @@
       "updatedAt": "2026-11-20T17:07:38.736719+00:00"
     },
     {
-      "id": "daily-20261119-2d55bf0a3e",
-      "topic": "航天",
-      "title": "航海者一号达到新的里程碑：距地球一光日",
-      "source": "Spaceflight News · SpacePolicyOnline.com",
-      "url": "https://spacepolicyonline.com/news/voyager-1-reaches-new-milestone-one-light-day-from-earth/",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Spaceflight News · SpacePolicyOnline.com报道了一条关于“航海者一号达到新的里程碑：距地球一光日”的新进展。具体是怎么回事呢？原来，今天早上，美国国家航空航天局 (NASA) 航海者一号 (Voyager 1) 航天器实现了另一个里程碑。它于 1977 年发射升空，于 2012 年 8 月成为第一个进入星际空间的人类物体，迄今为止。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
-      "durationSec": 64,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-2d55bf0a3e.mp3",
-        "male": "./audio/clips/male/daily-20261119-2d55bf0a3e.mp3"
-      },
-      "updatedAt": "2026-11-19T03:48:26.337809+00:00"
-    },
-    {
       "id": "daily-20261119-d2727c0a8b",
       "topic": "科技",
       "title": "量子计算机变得太强大而无法检查。科学家有办法",
@@ -2472,24 +2514,6 @@
         "male": "./audio/clips/male/daily-20261119-d2727c0a8b.mp3"
       },
       "updatedAt": "2026-11-19T03:48:26.902284+00:00"
-    },
-    {
-      "id": "daily-20261119-d6d7c98100",
-      "topic": "科技",
-      "title": "新发现揭示了可能阻碍室温超导体发展的因素",
-      "source": "ScienceDaily Matter & Energy",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261116023358.htm",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据ScienceDaily Matter & Energy的最新分享，新发现揭示了可能阻碍室温超导体发展的因素。超导研究的一项重大突破表明，电流无阻力流动的基本成分之一可以在室温下存在。科学家发现，电子可以在比之前理解的温度高得多的温度下形成稳定的电子对，这表明可能有另一个障碍阻碍了室温超导性。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 48,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-d6d7c98100.mp3",
-        "male": "./audio/clips/male/daily-20261119-d6d7c98100.mp3"
-      },
-      "updatedAt": "2026-11-19T03:48:29.516922+00:00"
     },
     {
       "id": "daily-20261119-adb130866a",
@@ -2580,24 +2604,6 @@
         "male": "./audio/clips/male/daily-20261118-344d190c61.mp3"
       },
       "updatedAt": "2026-11-18T17:23:59.670500+00:00"
-    },
-    {
-      "id": "daily-20261117-52b415c3a5",
-      "topic": "太空",
-      "title": "一幅拼贴画，展示了 NASA 好奇号火星车打出的 49 个钻孔",
-      "source": "NASA Earth Observatory",
-      "url": "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/",
-      "date": "2026-11-17",
-      "publishedDate": "2026-11-17",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据NASA Earth Observatory的最新分享，一幅拼贴画，展示了 NASA 好奇号火星车打出的 49 个钻孔。描述 这幅拼贴画展示了美国宇航局好奇号火星探测器截至 2026 年 11 月捕获的 49 个钻孔。每个孔代表从火星表面岩石收集的样本；好奇号的钻头位于其机械臂的末端，将粉碎的岩石样本放入其腹部的仪器中，分析其成分。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 51,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261117-52b415c3a5.mp3",
-        "male": "./audio/clips/male/daily-20261117-52b415c3a5.mp3"
-      },
-      "updatedAt": "2026-11-17T04:44:14.227617+00:00"
     }
   ],
   "verifiedClipCount": 286
