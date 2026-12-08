@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261208-a499c1323f",
+    "topic": "金融",
+    "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86110",
+    "date": "2026-12-08",
+    "publishedDate": "2026-12-08",
+    "lengthCategory": "short",
+    "durationSec": 43,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，韩国支付服务 PAYCO 570 万用户信息泄露。韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a499c1323f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a499c1323f.mp3"
+    }
+  },
+  {
     "id": "daily-20261204-099f2eeb11",
     "topic": "金融",
     "title": "拯救猎豹需要转变保护思维和继任计划（分析）",
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-b64f0e0f4a.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-b64f0e0f4a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261130-8e976f85e0",
-    "topic": "金融",
-    "title": "加纳金融系统在遭网络攻击后限制取款",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86031",
-    "date": "2026-11-30",
-    "publishedDate": "2026-11-30",
-    "lengthCategory": "short",
-    "durationSec": 42,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，加纳金融系统在遭网络攻击后限制取款。在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-8e976f85e0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-8e976f85e0.mp3"
     }
   },
   {

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T07:51:35.586576+00:00",
+  "builtAt": "2026-12-08T20:39:47.372260+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,27 +8,24 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261208-a33b8eb2f0",
-    "daily-20261208-a8c65a72fb",
-    "daily-20261208-7c7528a8fd",
-    "daily-20261208-20dd245dec",
-    "daily-20261123-a47ec283e1",
-    "daily-20261208-7f74c6f586",
-    "daily-20261130-8e8f08a153",
-    "daily-20261208-18aca3ae54",
-    "daily-20261208-14ba324c66",
-    "daily-20261208-be1f717dba",
-    "daily-20261208-358d487e18",
-    "daily-20261203-fbe51ce5be",
-    "daily-20261201-a16b819862",
-    "daily-20261204-b8979c5ae2",
-    "daily-20261123-fb014a1e7e",
-    "daily-20261201-ab6a375bb9",
-    "daily-20261208-6321bf4050",
-    "daily-20261204-a901dec419",
-    "daily-20261206-fd07df3c77",
-    "daily-20261202-12af99f025",
-    "daily-20261204-c87da565e9"
+    "daily-20261123-fc3f35dac0",
+    "daily-20261121-3e6c400ff3",
+    "daily-20261208-1fdc0f24b1",
+    "daily-20261206-f5bc81d090",
+    "daily-20261208-a499c1323f",
+    "daily-20261201-80d925ea49",
+    "daily-20261121-c6fd4e1582",
+    "daily-20261208-ddc9ccdd65",
+    "daily-20261208-c9e6b78da7",
+    "daily-20261201-4893106bbd",
+    "daily-20261208-7ac549db07",
+    "daily-20261122-fa6a07c6e9",
+    "daily-20261118-49c56cb191",
+    "daily-20261207-de2ce18180",
+    "daily-20261120-f750f2f329",
+    "daily-20261122-7ed9eb58c1",
+    "daily-20261206-22aaa7385d",
+    "daily-20261126-a9c09dec82"
   ],
   "stories": [
     {
@@ -282,6 +279,24 @@
         "male": "./audio/clips/male/daily-20261208-be1f717dba.mp3"
       },
       "updatedAt": "2026-12-08T07:51:02.023691+00:00"
+    },
+    {
+      "id": "daily-20261208-a499c1323f",
+      "topic": "金融",
+      "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86110",
+      "date": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，韩国支付服务 PAYCO 570 万用户信息泄露。韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 43,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261208-a499c1323f.mp3",
+        "male": "./audio/clips/male/daily-20261208-a499c1323f.mp3"
+      },
+      "updatedAt": "2026-12-08T20:39:33.861651+00:00"
     },
     {
       "id": "daily-20261207-de2ce18180",
@@ -2298,24 +2313,6 @@
         "male": "./audio/clips/male/daily-20261122-901fc926ae.mp3"
       },
       "updatedAt": "2026-11-22T16:29:51.165866+00:00"
-    },
-    {
-      "id": "daily-20261122-b05e0b3ce5",
-      "topic": "金融",
-      "title": "丰田尼桑本田同意标准化零部件以降低成本",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85956",
-      "date": "2026-11-22",
-      "publishedDate": "2026-11-22",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，丰田尼桑本田同意标准化零部件以降低成本。日本三大汽车制造商丰田、尼桑和本田同意推进零部件标准化以降低制造成本。短期内标准化工作将从三个方面入手：统一钢材的质量标准、规范塑料和树脂的相关技术要求，统一线束的颜色编码方案。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 49,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261122-b05e0b3ce5.mp3",
-        "male": "./audio/clips/male/daily-20261122-b05e0b3ce5.mp3"
-      },
-      "updatedAt": "2026-11-22T16:29:56.139526+00:00"
     },
     {
       "id": "daily-20261121-c6fd4e1582",
