@@ -587,6 +587,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261209-9bf090e5ca",
+    "topic": "科技",
+    "title": "亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86120",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "medium",
+    "durationSec": 104,
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，Solidot 奇客科学报道了一条关于“亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼”的新进展。具体是怎么回事呢？原来，根据 IPinfo 的最新报告《State of the Internet 2026》：截至 2026 年 2 月亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼（T-Mobile 当月向亚马逊出售了 918 万个地址），到 2026 年 11 月 1 日这三大云计算巨头拥有 3.056 亿个 IPv4 地址，而五角大楼拥有 2.99 亿个地址；全球 65% 的 IPv4 路由地址空间已被网络路由验证机制覆盖，其中中国的比例从 3.7% 提升至 83.0%，而韩国仍然低于 4%；62% 的 SSH 服务器支持后量子密钥交换，而一年前这一比例是 44%；尼日尔 60.1% 的网络请求来自 Starlink；伊朗断网时长 1,940 小时；多数断网的原因是因为断电；等等。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-9bf090e5ca.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-9bf090e5ca.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-20dd245dec",
     "topic": "科技",
     "title": "一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜",
@@ -699,19 +715,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261126-3ab0165421",
-    "topic": "科技",
-    "title": "IBM量子计算机在短短15分钟内解决了传统计算机无法解决的问题",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-    "date": "2026-11-26",
-    "publishedDate": "2026-11-26",
-    "lengthCategory": "short",
-    "durationSec": 69,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，ScienceDaily AI & Math报道了一条关于“IBM量子计算机在短短15分钟内解决了传统计算机无法解决的问题”的新进展。具体是怎么回事呢？原来，IBM 和芝加哥大学的研究人员证明，量子计算机可以在短短 15 分钟内完成极其复杂的计算，超出了领先的经典计算方法的实际能力。一种新颖的错误检测技术还使科学家能够对结果的准确性建立信心，克服量子计算的主要障碍。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "id": "daily-20261209-0bb4777192",
+    "topic": "金融",
+    "title": "因 AI 导致的芯片供应短缺新车价格将上涨",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86122",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "medium",
+    "durationSec": 90,
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“因 AI 导致的芯片供应短缺新车价格将上涨”的新进展。具体是怎么回事呢？原来，在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261126-3ab0165421.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261126-3ab0165421.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-0bb4777192.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-0bb4777192.mp3"
     }
   },
   {
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-ab6a375bb9.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-ab6a375bb9.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-b64f0e0f4a",
-    "topic": "金融",
-    "title": "它正在为您列出清单并检查价格：人工智能假日购物",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-11-price-holiday-ai.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 58,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，TechXplore AI报道了一条关于“它正在为您列出清单并检查价格：人工智能假日购物”的新进展。具体是怎么回事呢？原来，从销售似乎每年都提早开始，到购物者清晨在大型商店外扎营抢购最优惠商品的愿望逐渐减弱，黑色星期五多年来发生了变化。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-b64f0e0f4a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-b64f0e0f4a.mp3"
     }
   },
   {
@@ -1227,6 +1227,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261209-c888d6718d",
+    "topic": "大自然",
+    "title": "香港首次在 12 月录得雷暴",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86124",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Solidot 奇客科学报道了一条关于“香港首次在 12 月录得雷暴”的新进展。具体是怎么回事呢？原来，香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c888d6718d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c888d6718d.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-14ba324c66",
     "topic": "大自然",
     "title": "如何发挥活屋顶的优势",
@@ -1336,22 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-12af99f025.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-12af99f025.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-92738b0332",
-    "topic": "大自然",
-    "title": "野生猴子根据天气和食物供应的变化调整生物钟",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 60,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Biology报道了一条关于“野生猴子根据天气和食物供应的变化调整生物钟”的新进展。具体是怎么回事呢？原来，一项揭示生物钟如何在自然世界不可预测的条件下运作的新研究表明，野生猴子会根据不断变化的天气、日光和季节性食物供应来调整每日体温节律的时间。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-92738b0332.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-92738b0332.mp3"
     }
   },
   {
