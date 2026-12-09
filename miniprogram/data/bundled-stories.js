@@ -75,6 +75,22 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261209-324814bada",
+    "topic": "科学",
+    "title": "科学家发现一种隐藏生物钟与月球相关",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86116",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "short",
+    "durationSec": 38,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现一种隐藏生物钟与月球相关。人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-324814bada.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-324814bada.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-358d487e18",
     "topic": "科学",
     "title": "AI 平台填充缺失切片并锐化 3D 电子显微镜图像",
@@ -184,22 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-68157c2a53.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-68157c2a53.mp3"
-    }
-  },
-  {
-    "id": "daily-20261204-5eb5fa27a8",
-    "topic": "科学",
-    "title": "耶鲁大学科学家开发脑机接口，让你用意念玩视频游戏",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "lengthCategory": "medium",
-    "durationSec": 72,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，ScienceDaily AI & Math报道了一条关于“耶鲁大学科学家开发脑机接口，让你用意念玩视频游戏”的新进展。具体是怎么回事呢？原来，耶鲁大学的研究人员开发了一种技术，可以让人们在不到一个小时的训练中用意念控制视频游戏。这一突破性的成果是利用了大脑的自然活动模式，与那些不利于大脑自然活动的方法相比，它大大加快了学习速度。科学家还发现，当用户掌握技术时，大脑会自我重组。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-5eb5fa27a8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-5eb5fa27a8.mp3"
     }
   },
   {
@@ -331,6 +331,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261209-1d160a6bac",
+    "topic": "太空",
+    "title": "Roman 望远镜发布首批图像",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86113",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "medium",
+    "durationSec": 75,
+    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Solidot 奇客科学报道了一条关于“Roman 望远镜发布首批图像”的新进展。具体是怎么回事呢？原来，NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的 L2 拉格朗日点。L2 点位于地球背向太阳一侧约 150 万公里处，是一个引力稳定的位置。望远镜预计将于 1 月初正式开始科学观测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-1d160a6bac.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-1d160a6bac.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-a8c65a72fb",
     "topic": "太空",
     "title": "美国宇航局罗马太空望远镜首张图像揭晓",
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261123-d1e96f4988",
-    "topic": "太空",
-    "title": "一个神秘的间隙暗示从未爆炸的恒星诞生了黑洞",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261121221126.htm",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
+    "id": "daily-20261209-c2f83c2b89",
+    "topic": "AI",
+    "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI…",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86114",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
     "lengthCategory": "medium",
     "durationSec": 87,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。今天我们要深入聊聊来自ScienceDaily Matter & Energy的一篇特别报道：一个神秘的间隙暗示从未爆炸的恒星诞生了黑洞。故事要从研究人员观察到的具体线索说起：大质量恒星可能会悄悄塌缩成黑洞，而不会产生科学家通常预期的壮观的超新星爆炸。257 次黑洞合并的令人惊讶的模式表明，这些神秘的恒星消失可以解释整个宇宙中大量黑洞的起源。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“Paradox 承认《Crusader Kings 3》DLC 包含 AI…”的新进展。具体是怎么回事呢？原来，Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程，最后由他定稿。但在《Silk and Silver》DLC 中，Oltner 在 AI 帮助下亲自撰写了文本，直接予以批准，没有经过二次审批环节。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-d1e96f4988.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-d1e96f4988.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c2f83c2b89.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c2f83c2b89.mp3"
+    }
+  },
+  {
+    "id": "daily-20261209-c90a2336ca",
+    "topic": "AI",
+    "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86112",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "medium",
+    "durationSec": 83,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“调查显示八成科技从业者认为 AI 增加了工作量和工作压力”的新进展。具体是怎么回事呢？原来，非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c90a2336ca.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c90a2336ca.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f175788b5f.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f175788b5f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261205-0bbb1162fb",
-    "topic": "AI",
-    "title": "全球暖化增加闪电的频率",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86081",
-    "date": "2026-12-05",
-    "publishedDate": "2026-12-05",
-    "lengthCategory": "long",
-    "durationSec": 124,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：全球暖化增加闪电的频率。故事要从研究人员观察到的具体线索说起：根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-0bbb1162fb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-0bbb1162fb.mp3"
-    }
-  },
-  {
-    "id": "daily-20261205-03c0210af6",
-    "topic": "AI",
-    "title": "英国 AI 大臣建议英国人开设两个银行账号",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86080",
-    "date": "2026-12-05",
-    "publishedDate": "2026-12-05",
-    "lengthCategory": "medium",
-    "durationSec": 84,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“英国 AI 大臣建议英国人开设两个银行账号”的新进展。具体是怎么回事呢？原来，英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-03c0210af6.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-03c0210af6.mp3"
     }
   },
   {
@@ -1099,6 +1099,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261209-7ecf9af8a4",
+    "topic": "生物",
+    "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86108",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-09",
+    "lengthCategory": "short",
+    "durationSec": 56,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Solidot 奇客科学的最新分享，美国可再生能源新增发电量十倍于化石燃料和核能。据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-7ecf9af8a4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-7ecf9af8a4.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-ddc9ccdd65",
     "topic": "生物",
     "title": "揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构",
@@ -1208,22 +1224,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-1f66128491.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-1f66128491.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-a28dba38df",
-    "topic": "生物",
-    "title": "水熊虫如何在无水条件下存活 30 年",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86071",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "medium",
-    "durationSec": 120,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：水熊虫如何在无水条件下存活 30 年。故事要从研究人员观察到的具体线索说起：微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-a28dba38df.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-a28dba38df.mp3"
     }
   },
   {

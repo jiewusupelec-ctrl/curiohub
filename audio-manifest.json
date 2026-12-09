@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T20:39:47.372260+00:00",
+  "builtAt": "2026-12-09T07:03:40.751109+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,26 +8,116 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261123-fc3f35dac0",
-    "daily-20261121-3e6c400ff3",
-    "daily-20261208-1fdc0f24b1",
-    "daily-20261206-f5bc81d090",
-    "daily-20261208-a499c1323f",
-    "daily-20261201-80d925ea49",
-    "daily-20261121-c6fd4e1582",
-    "daily-20261208-ddc9ccdd65",
-    "daily-20261208-c9e6b78da7",
-    "daily-20261201-4893106bbd",
-    "daily-20261208-7ac549db07",
-    "daily-20261122-fa6a07c6e9",
-    "daily-20261118-49c56cb191",
-    "daily-20261207-de2ce18180",
-    "daily-20261120-f750f2f329",
-    "daily-20261122-7ed9eb58c1",
-    "daily-20261206-22aaa7385d",
-    "daily-20261126-a9c09dec82"
+    "daily-20261209-1d160a6bac",
+    "daily-20261209-c2f83c2b89",
+    "daily-20261201-74660c33b3",
+    "daily-20261203-56d3ee5814",
+    "daily-20261201-d90eb4ed5d",
+    "daily-20261121-13c3774efe",
+    "daily-20261209-7ecf9af8a4",
+    "daily-20261201-abde05bdc8",
+    "daily-20261204-b7820f687b",
+    "daily-20261209-324814bada",
+    "daily-20261206-0269810c04",
+    "daily-20261204-104d939b4e",
+    "daily-20261209-c90a2336ca",
+    "daily-20261126-3ab0165421",
+    "daily-20261130-8e976f85e0",
+    "daily-20261126-cfea6ef40c",
+    "daily-20261118-344d190c61",
+    "daily-20261202-0ed82950a2"
   ],
   "stories": [
+    {
+      "id": "daily-20261209-324814bada",
+      "topic": "科学",
+      "title": "科学家发现一种隐藏生物钟与月球相关",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86116",
+      "date": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现一种隐藏生物钟与月球相关。人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 38,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261209-324814bada.mp3",
+        "male": "./audio/clips/male/daily-20261209-324814bada.mp3"
+      },
+      "updatedAt": "2026-12-09T07:02:29.359853+00:00"
+    },
+    {
+      "id": "daily-20261209-c2f83c2b89",
+      "topic": "AI",
+      "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI…",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86114",
+      "date": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“Paradox 承认《Crusader Kings 3》DLC 包含 AI…”的新进展。具体是怎么回事呢？原来，Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程，最后由他定稿。但在《Silk and Silver》DLC 中，Oltner 在 AI 帮助下亲自撰写了文本，直接予以批准，没有经过二次审批环节。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 87,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261209-c2f83c2b89.mp3",
+        "male": "./audio/clips/male/daily-20261209-c2f83c2b89.mp3"
+      },
+      "updatedAt": "2026-12-09T07:02:36.900764+00:00"
+    },
+    {
+      "id": "daily-20261209-1d160a6bac",
+      "topic": "太空",
+      "title": "Roman 望远镜发布首批图像",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86113",
+      "date": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Solidot 奇客科学报道了一条关于“Roman 望远镜发布首批图像”的新进展。具体是怎么回事呢？原来，NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的 L2 拉格朗日点。L2 点位于地球背向太阳一侧约 150 万公里处，是一个引力稳定的位置。望远镜预计将于 1 月初正式开始科学观测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+      "durationSec": 75,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261209-1d160a6bac.mp3",
+        "male": "./audio/clips/male/daily-20261209-1d160a6bac.mp3"
+      },
+      "updatedAt": "2026-12-09T07:02:45.642447+00:00"
+    },
+    {
+      "id": "daily-20261209-c90a2336ca",
+      "topic": "AI",
+      "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86112",
+      "date": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“调查显示八成科技从业者认为 AI 增加了工作量和工作压力”的新进展。具体是怎么回事呢？原来，非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 83,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261209-c90a2336ca.mp3",
+        "male": "./audio/clips/male/daily-20261209-c90a2336ca.mp3"
+      },
+      "updatedAt": "2026-12-09T07:02:53.485894+00:00"
+    },
+    {
+      "id": "daily-20261209-7ecf9af8a4",
+      "topic": "生物",
+      "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86108",
+      "date": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Solidot 奇客科学的最新分享，美国可再生能源新增发电量十倍于化石燃料和核能。据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 56,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261209-7ecf9af8a4.mp3",
+        "male": "./audio/clips/male/daily-20261209-7ecf9af8a4.mp3"
+      },
+      "updatedAt": "2026-12-09T07:03:18.742365+00:00"
+    },
     {
       "id": "daily-20261208-358d487e18",
       "topic": "科学",
@@ -36,7 +126,7 @@
       "url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，AI 平台填充缺失切片并锐化 3D 电子显微镜图像。根据 11 月 25 日发表在《Structure》杂志上的一项新研究，名为 IsoVEM 的深度学习平台可提高体积电子显微镜 (vEM) 中的轴向分辨率并重建缺失的部分。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 43,
@@ -54,7 +144,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily All报道了一条关于“流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关”的新进展。具体是怎么回事呢？原来，研究人员发现，葡萄糖胺（一种流行的关节保健补充剂）与轻度认知障碍发展为痴呆症的可能性增加 25% 之间存在令人不安的联系。研究结果指出，一种隐藏的代谢功能障碍可能会导致阿尔茨海默病的进展，并可能提供新的治疗目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
       "durationSec": 70,
@@ -72,7 +162,7 @@
       "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。最近，NASA Image of the Day报道了一条关于“美国宇航局罗马太空望远镜首张图像揭晓”的新进展。具体是怎么回事呢？原来，美国宇航局 (NASA) 在加利福尼亚州旧金山莫斯康中心举行的美国地球物理联盟 (AGU) 2026 年年会上公布了南希·格雷斯·罗马太空望远镜的第一批图像，该年会是重要的地球和空间科学会议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
       "durationSec": 62,
@@ -90,7 +180,7 @@
       "url": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“为什么太空数据中心无法推动人工智能的繁荣”的新进展。具体是怎么回事呢？原来，包括谷歌、SpaceX 和 NVIDIA 支持的 Starcloud 在内的主要科技公司现在正在竞相将人工智能数据中心发射到轨道上，声称它们将允许人工智能继续发展，而不会给地球上的电网带来压力或侵占社区。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
       "durationSec": 63,
@@ -108,7 +198,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Plants & Animals的最新分享，科学家发现 1800 年代的鱼仍在美国河流中游动。科学家发现，在蒙大拿州密苏里河中游泳的蓝吸盘可以活 130 多年，是北美最长寿的脊椎动物之一。值得注意的是，其中一些鱼自汽车出现以来就一直活着，但它们非凡的寿命可能掩盖了繁殖能力下降的危险。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 48,
@@ -126,7 +216,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，ScienceDaily Earth & Climate报道了一条关于“地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它”的新进展。具体是怎么回事呢？原来，地球土壤是一个巨大的、相互关联的行星系统，价值估计达 325 万亿美元，但它缺乏对海洋和大气的国际保护。由于广泛的退化威胁着生态系统、粮食安全和全球经济，科学家们正在推动制定一项具有里程碑意义的全球条约，以保护这一被忽视的资源。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
       "durationSec": 70,
@@ -144,7 +234,7 @@
       "url": "https://www.solidot.org/story?sid=86106",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“算得快不如不要算 - SonicBoom-0.1.0 发布”的新进展。具体是怎么回事呢？原来，Nala Ginrut 写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可复现性使得它能够有更高效率的抽卡，并且容易做安全审计。0.1.0 带来的性能变化是，在 RTX3050 8G 下，gemma4 Q5 和 Qwen 7B的模型在最常见的code edit场景下跑出 600 tok/s 和 512 tok/s 的效果。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
       "durationSec": 98,
@@ -162,7 +252,7 @@
       "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构。众所周知，鸟类鲜艳的色彩是羽毛本身的纳米结构造成的。但基因变化如何影响这些纳米结构的形成并产生如此绚丽的色彩呢。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 41,
@@ -180,7 +270,7 @@
       "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Mongabay Wildlife报道了一条关于“栖息地恢复后首尔迎来越来越多的水獭”的新进展。具体是怎么回事呢？原来，首尔——2025 年 2 月的一个冬夜，凯特和丈夫沿着韩国首都白雪覆盖的城内溪散步，城内溪是流入汉江的一条支流。但他们的漫步被突然溅起的水花打断了。经过进一步调查，夫妻俩得知，其中存在无害的情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
       "durationSec": 64,
@@ -198,7 +288,7 @@
       "url": "https://phys.org/news/2026-12-benefits-roofs.html",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：如何发挥活屋顶的优势。故事要从研究人员观察到的具体线索说起：古代世界七大奇迹之一是活屋顶，可能建于 2,500 多年前。历史学家仍在争论巴比伦空中花园是否真实存在，但描述描述了头顶上的植物和下面阴凉芬芳的走道。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
       "durationSec": 81,
@@ -216,7 +306,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜”的新进展。具体是怎么回事呢？原来，哥伦比亚大学的科学家首次将电子波捕获在金属内，证实了近一个世纪前的量子预测。尽管有无数可能的逃逸路线，但电子仍然受到限制，因为它们的波相互干扰并相互抵消。此前曾用光证明过，这种非凡的现象可以开启操纵电子的强大新方法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
       "durationSec": 68,
@@ -234,7 +324,7 @@
       "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据NASA Image of the Day的最新分享，接近非洲之上。11 月 26 日，进步 97 号货运飞船接近国际空间站。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 31,
@@ -252,7 +342,7 @@
       "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“寒流席卷东南欧，塞尔维亚学校因冰雪关闭”的新进展。具体是怎么回事呢？原来，塞尔维亚贝尔格莱德（美联社）——周末寒冷的天气造成数百起交通事故，并导致整个巴尔干国家的急诊室挤满了人，因此塞尔维亚的许多学校和大学院系周一取消了课程。寒流还使波斯尼亚的一个湖泊结冰，并给雅典周围的山丘带来了降雪，其中包括帕尼萨山。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
       "durationSec": 66,
@@ -270,7 +360,7 @@
       "url": "https://phys.org/news/2026-12-surf-law-principles.html",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：研究认为冲浪保护法需要五项指导原则。故事要从研究人员观察到的具体线索说起：《海岸管理》杂志最近发表的一篇论文将杰西·赖布利希 (Jesse Reiblich) 在冲浪保护和法律方面的专业知识集中在冲浪线上。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
       "durationSec": 83,
@@ -288,7 +378,7 @@
       "url": "https://www.solidot.org/story?sid=86110",
       "date": "2026-12-08",
       "publishedDate": "2026-12-08",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，韩国支付服务 PAYCO 570 万用户信息泄露。韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 43,
@@ -1199,24 +1289,6 @@
       "updatedAt": "2026-12-03T22:01:02.240926+00:00"
     },
     {
-      "id": "daily-20261203-1f6af41175",
-      "topic": "AI",
-      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86066",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，Steam 11 月发行游戏逾半数使用生成式 AI。Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 46,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261203-1f6af41175.mp3",
-        "male": "./audio/clips/male/daily-20261203-1f6af41175.mp3"
-      },
-      "updatedAt": "2026-12-03T22:01:12.415407+00:00"
-    },
-    {
       "id": "daily-20261202-93a7ba7132",
       "topic": "科学",
       "title": "音频世界模型将声源锚定在 3D 场景中",
@@ -1271,24 +1343,6 @@
       "updatedAt": "2026-12-02T06:05:37.415980+00:00"
     },
     {
-      "id": "daily-20261202-ec9194669b",
-      "topic": "科学",
-      "title": "新药即使在富含脂肪和糖的饮食中也能燃烧脂肪",
-      "source": "ScienceDaily All",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：新药即使在富含脂肪和糖的饮食中也能燃烧脂肪。故事要从研究人员观察到的具体线索说起：研究人员开发了一种实验药物，尽管小鼠终生饮食富含糖和脂肪，但仍能保持苗条和健康。该药物的作用是限制镁向线粒体的转运，有效释放新陈代谢的隐藏制动器，使细胞更有效地处理脂肪和糖。这一发现可能会带来针对肥胖、脂肪肝疾病和相关代谢疾病的新疗法。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-      "durationSec": 97,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-ec9194669b.mp3",
-        "male": "./audio/clips/male/daily-20261202-ec9194669b.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:39.019680+00:00"
-    },
-    {
       "id": "daily-20261202-395bd2f74d",
       "topic": "太空",
       "title": "哈勃观测星海",
@@ -1323,24 +1377,6 @@
         "male": "./audio/clips/male/daily-20261202-fe543ece2f.mp3"
       },
       "updatedAt": "2026-12-02T06:05:40.756086+00:00"
-    },
-    {
-      "id": "daily-20261202-7392534e36",
-      "topic": "AI",
-      "title": "您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-12-email-ai-agent-human-machine.html",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“您的电子邮件可能会由人工智能代理而不是人类来阅读。你应该为机器写作吗？”的新进展。具体是怎么回事呢？原来，在过去的几个月里，我的工作收件箱焕发了活力。Emails are more polished, and typos are gone. Colleagues who once misspelled their own names in a rushed sign-off now send long, well-organized messages with bullet points, bold headings and flawless punctuation.。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 68,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-7392534e36.mp3",
-        "male": "./audio/clips/male/daily-20261202-7392534e36.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:41.259505+00:00"
     },
     {
       "id": "daily-20261202-35f059a0b7",
@@ -1719,24 +1755,6 @@
         "male": "./audio/clips/male/daily-20261201-b64f0e0f4a.mp3"
       },
       "updatedAt": "2026-12-01T11:08:36.018173+00:00"
-    },
-    {
-      "id": "daily-20261130-e4263d14cf",
-      "topic": "生物",
-      "title": "罕见基因突变对身高影响最多高达 17 厘米",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86032",
-      "date": "2026-11-30",
-      "publishedDate": "2026-11-30",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Solidot 奇客科学报道了一条关于“罕见基因突变对身高影响最多高达 17 厘米”的新进展。具体是怎么回事呢？原来，美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-      "durationSec": 77,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261130-e4263d14cf.mp3",
-        "male": "./audio/clips/male/daily-20261130-e4263d14cf.mp3"
-      },
-      "updatedAt": "2026-11-30T21:33:38.134034+00:00"
     },
     {
       "id": "daily-20261130-8e976f85e0",
@@ -2565,24 +2583,6 @@
         "male": "./audio/clips/male/daily-20261119-c0d3f41ebd.mp3"
       },
       "updatedAt": "2026-11-19T17:28:34.230378+00:00"
-    },
-    {
-      "id": "daily-20261118-49c56cb191",
-      "topic": "太空",
-      "title": "美国宇航局数据完成了首次恒星合并",
-      "source": "Spaceflight News · NASA",
-      "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
-      "date": "2026-11-18",
-      "publishedDate": "2026-11-18",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，Spaceflight News · NASA报道了一条关于“美国宇航局数据完成了首次恒星合并”的新进展。具体是怎么回事呢？原来，研究人员最近发现了同类中的第一个：一颗质量比太阳稍小的恒星螺旋进入并与我们邻近的仙女座星系外围的一颗蓬松的超巨星合并。他们给这位新单曲、有潜力“返老还童”的明星起了个绰号“包”。他们由美国宇航局资助的发现随后得到了美国宇航局詹姆斯·韦伯快速观察的支持。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
-      "durationSec": 71,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261118-49c56cb191.mp3",
-        "male": "./audio/clips/male/daily-20261118-49c56cb191.mp3"
-      },
-      "updatedAt": "2026-11-18T17:23:57.132765+00:00"
     },
     {
       "id": "daily-20261118-344d190c61",
