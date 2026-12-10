@@ -75,6 +75,22 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261210-a3b9376472",
+    "topic": "科学",
+    "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86130",
+    "date": "2026-12-10",
+    "publishedDate": "2026-12-10",
+    "lengthCategory": "short",
+    "durationSec": 58,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，上海公司称其超导托卡马克装置等离子体稳态运行三小时。总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-a3b9376472.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-a3b9376472.mp3"
+    }
+  },
+  {
     "id": "daily-20261209-324814bada",
     "topic": "科学",
     "title": "科学家发现一种隐藏生物钟与月球相关",
@@ -184,22 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-634bd12363.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-634bd12363.mp3"
-    }
-  },
-  {
-    "id": "daily-20261205-68157c2a53",
-    "topic": "科学",
-    "title": "加州居民有权要求与大公司的真人客服对话",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86086",
-    "date": "2026-12-05",
-    "publishedDate": "2026-12-05",
-    "lengthCategory": "medium",
-    "durationSec": 89,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“加州居民有权要求与大公司的真人客服对话”的新进展。具体是怎么回事呢？原来，根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-68157c2a53.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-68157c2a53.mp3"
     }
   },
   {
@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261210-088f4e037a",
+    "topic": "AI",
+    "title": "Valve 更新 Steam 客户端支持后量子加密",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86128",
+    "date": "2026-12-10",
+    "publishedDate": "2026-12-10",
+    "lengthCategory": "medium",
+    "durationSec": 77,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“Valve 更新 Steam 客户端支持后量子加密”的新进展。具体是怎么回事呢？原来，Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-088f4e037a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-088f4e037a.mp3"
+    }
+  },
+  {
+    "id": "daily-20261210-2854f165fa",
+    "topic": "AI",
+    "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86126",
+    "date": "2026-12-10",
+    "publishedDate": "2026-12-10",
+    "lengthCategory": "short",
+    "durationSec": 59,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻。《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-2854f165fa.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-2854f165fa.mp3"
+    }
+  },
+  {
     "id": "daily-20261209-c2f83c2b89",
     "topic": "AI",
     "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI…",
@@ -555,35 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261206-eef5851f4e",
-    "topic": "AI",
-    "title": "亚马逊押注于信任，让企业使用人工智能代理",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
-    "date": "2026-12-06",
-    "publishedDate": "2026-12-06",
+    "id": "daily-20261210-0f9040efd3",
+    "topic": "科技",
+    "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86133",
+    "date": "2026-12-10",
+    "publishedDate": "2026-12-10",
     "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：亚马逊押注于信任，让企业使用人工智能代理。故事要从研究人员观察到的具体线索说起：科技公司承诺人工智能代理现在几乎可以处理任何任务，但安全担忧使许多企业不再信任他们承担真正的责任。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "durationSec": 97,
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，Solidot 奇客科学报道了一条关于“Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥”的新进展。具体是怎么回事呢？原来，Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。比特币平均每 10 分钟产生一个区块，研究人员的数学模型显示，在交易确认前恢复私钥的概率将从 61.4% 跃升至 96.6%。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-eef5851f4e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-eef5851f4e.mp3"
-    }
-  },
-  {
-    "id": "daily-20261206-f175788b5f",
-    "topic": "AI",
-    "title": "研究人员如何使自动驾驶车辆在恶劣天气下更安全",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-vehicles-safer-severe-weather.html",
-    "date": "2026-12-06",
-    "publishedDate": "2026-12-06",
-    "lengthCategory": "short",
-    "durationSec": 69,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“研究人员如何使自动驾驶车辆在恶劣天气下更安全”的新进展。具体是怎么回事呢？原来，乘坐没有司机的车辆曾经仅限于科幻小说。现在，随着自动驾驶汽车开始与人类驾驶员共享佛罗里达州的道路，南佛罗里达大学的弹性、自主、网络控制系统 (RANCS) 实验室正在使用虚拟模拟来帮助该技术应对其最大的挑战之一：恶劣的天气。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f175788b5f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f175788b5f.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-0f9040efd3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-0f9040efd3.mp3"
     }
   },
   {
@@ -696,22 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-74660c33b3.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-74660c33b3.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-8da7f467bc",
-    "topic": "科技",
-    "title": "哈佛大学的微型紫外线芯片可以帮助缩小量子计算机的尺寸",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。根据ScienceDaily AI & Math的最新分享，哈佛大学的微型紫外线芯片可以帮助缩小量子计算机的尺寸。哈佛大学领导的研究人员开发了一种微型装置，通过有效地将红光转换为紫外线，产生的紫外线比以前的同类方法多 120 倍。这一突破可以解锁更小的量子计算机、超精密原子钟和紧凑的环境传感器。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-8da7f467bc.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-8da7f467bc.mp3"
     }
   },
   {
@@ -843,6 +843,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261210-577ed82d15",
+    "topic": "地理",
+    "title": "Toba 超级火山部分区域有再次喷发潜力",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86131",
+    "date": "2026-12-10",
+    "publishedDate": "2026-12-10",
+    "lengthCategory": "short",
+    "durationSec": 59,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Solidot 奇客科学的最新分享，Toba 超级火山部分区域有再次喷发潜力。大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-577ed82d15.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-577ed82d15.mp3"
+    }
+  },
+  {
     "id": "daily-20261208-6321bf4050",
     "topic": "地理",
     "title": "科学家发现 1800 年代的鱼仍在美国河流中游动",
@@ -952,22 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-10c4889f62.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-10c4889f62.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-c3265a7b18",
-    "topic": "地理",
-    "title": "为什么化石燃料的最终游戏不需要缔约方会议达成共识",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 42,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，为什么化石燃料的最终游戏不需要缔约方会议达成共识。今年在土耳其安塔利亚举行的联合国气候谈判未能达成协议。近 200 个国家花了两周时间争论最终协议是否可以提及逐步淘汰化石燃料。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-c3265a7b18.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-c3265a7b18.mp3"
     }
   },
   {
