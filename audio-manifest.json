@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-11T01:45:11.354535+00:00",
+  "builtAt": "2026-12-11T11:44:39.005886+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,22 +8,23 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261211-704283a02e",
-    "daily-20261211-ef44f893a6",
-    "daily-20261211-38002573f8",
-    "daily-20261211-f24cb3b164",
-    "daily-20261211-e54e8f4e28",
-    "daily-20261211-123be7eb6a",
-    "daily-20261127-96c1b34048",
-    "daily-20261211-e039efa3e3",
-    "daily-20261211-137c2cfeb5",
-    "daily-20261211-a828fe881e",
-    "daily-20261211-40eb74e37f",
-    "daily-20261203-447470f544",
-    "daily-20261204-099f2eeb11",
-    "daily-20261206-22aaa7385d",
-    "daily-20261126-a9c09dec82",
-    "daily-20261206-fd07df3c77"
+    "daily-20261211-f7428314b5",
+    "daily-20261209-0bb4777192",
+    "daily-20261211-cdd52ea9b0",
+    "daily-20261211-92bf39e678",
+    "daily-20261211-134cb1e5e0",
+    "daily-20261211-04d622ccd9",
+    "daily-20261208-be1f717dba",
+    "daily-20261211-457ce07236",
+    "daily-20261206-0269810c04",
+    "daily-20261209-1d160a6bac",
+    "daily-20261211-4fa868e9d0",
+    "daily-20261209-9bf090e5ca",
+    "daily-20261203-67b41f5db7",
+    "daily-20261204-71f02bfc36",
+    "daily-20261121-13c3774efe",
+    "daily-20261204-1f66128491",
+    "daily-20261208-14ba324c66"
   ],
   "stories": [
     {
@@ -313,6 +314,24 @@
         "male": "./audio/clips/male/daily-20261211-704283a02e.mp3"
       },
       "updatedAt": "2026-12-11T01:44:38.721551+00:00"
+    },
+    {
+      "id": "daily-20261211-92bf39e678",
+      "topic": "发明",
+      "title": "《影之刃零》赢得 TGA 最佳动作游戏",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86140",
+      "date": "2026-12-11",
+      "publishedDate": "2026-12-11",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。根据Solidot 奇客科学的最新分享，《影之刃零》赢得 TGA 最佳动作游戏。《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 54,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261211-92bf39e678.mp3",
+        "male": "./audio/clips/male/daily-20261211-92bf39e678.mp3"
+      },
+      "updatedAt": "2026-12-11T11:44:25.415737+00:00"
     },
     {
       "id": "daily-20261210-0f9040efd3",
@@ -2581,24 +2600,6 @@
         "male": "./audio/clips/male/daily-20261119-9ddcace2dd.mp3"
       },
       "updatedAt": "2026-11-19T03:48:31.270170+00:00"
-    },
-    {
-      "id": "daily-20261119-c0d3f41ebd",
-      "topic": "发明",
-      "title": "欧盟委员会如何向逾 4 万工作人员部署 Matrix",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85936",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，欧盟委员会如何向逾 4 万工作人员部署 Matrix。Matrix 点对点通信协议正被越来越多的政府机构使用，其中之一是欧盟委员会。欧盟委员会在 2025 年 12 月完成了概念验证，证明 Matrix 协议及其客户端 Element 能完全满足其需求。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 47,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-c0d3f41ebd.mp3",
-        "male": "./audio/clips/male/daily-20261119-c0d3f41ebd.mp3"
-      },
-      "updatedAt": "2026-11-19T17:28:34.230378+00:00"
     }
   ],
   "verifiedClipCount": 286
