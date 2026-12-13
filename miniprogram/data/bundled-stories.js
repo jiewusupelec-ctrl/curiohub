@@ -587,6 +587,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261213-aed6a4f2b2",
+    "topic": "科技",
+    "title": "双子座流星雨将在一夜之间达到顶峰，成为今年最活跃的流星雨之一",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，BBC Science & Environment报道了一条关于“双子座流星雨将在一夜之间达到顶峰，成为今年最活跃的流星雨之一”的新进展。具体是怎么回事呢？原来，双子座流星雨即将达到顶峰，那么您有什么机会一睹双子座流星雨的风采呢。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-aed6a4f2b2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-aed6a4f2b2.mp3"
+    }
+  },
+  {
+    "id": "daily-20261213-d9435b160c",
+    "topic": "科技",
+    "title": "时间本身可能存在任何时钟都无法逃脱的微小缺陷",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据ScienceDaily Matter & Energy的最新分享，时间本身可能存在任何时钟都无法逃脱的微小缺陷。物理学家发现了一个令人惊讶的可能性：时间本身可能本质上是不确定的。两种非常规量子理论表明，即使是可以想象到的最完美的时钟，时空的微小波动也可能对精度造成根本性的限制。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-d9435b160c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-d9435b160c.mp3"
+    }
+  },
+  {
     "id": "daily-20261212-4d60be4de7",
     "topic": "科技",
     "title": "这种金属通常需要 1,800°F 才能重组。研究人员在室温下完成了这项工作",
@@ -683,35 +715,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-20dd245dec",
-    "topic": "科技",
-    "title": "一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
+    "id": "daily-20261213-41b5248342",
+    "topic": "金融",
+    "title": "科学家破解了拯救生命的抗癌药物的大自然秘密配方",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
     "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，ScienceDaily Matter & Energy报道了一条关于“一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜”的新进展。具体是怎么回事呢？原来，哥伦比亚大学的科学家首次将电子波捕获在金属内，证实了近一个世纪前的量子预测。尽管有无数可能的逃逸路线，但电子仍然受到限制，因为它们的波相互干扰并相互抵消。此前曾用光证明过，这种非凡的现象可以开启操纵电子的强大新方法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "durationSec": 49,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据ScienceDaily Plants & Animals的最新分享，科学家破解了拯救生命的抗癌药物的大自然秘密配方。科学家们已经解开了生产强效抗癌药物的完整生物配方，并成功改造了烟草植物来生产这种药物。这一突破可能会改变紫杉醇的生产方式，从而有可能降低成本并扩大获得挽救生命的癌症治疗的机会。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-20dd245dec.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-20dd245dec.mp3"
-    }
-  },
-  {
-    "id": "daily-20261207-4313e3354e",
-    "topic": "科技",
-    "title": "LG 新能源因勒索软件攻击停产",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86098",
-    "date": "2026-12-07",
-    "publishedDate": "2026-12-07",
-    "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据Solidot 奇客科学的最新分享，LG 新能源因勒索软件攻击停产。韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-4313e3354e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-4313e3354e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-41b5248342.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-41b5248342.mp3"
     }
   },
   {
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-67b41f5db7.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-67b41f5db7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-99e40e55a7",
-    "topic": "金融",
-    "title": "碳定价：船舶估值的新市场信号",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，Phys.org Earth报道了一条关于“碳定价：船舶估值的新市场信号”的新进展。具体是怎么回事呢？原来，随着国际航运碳排放法规的收紧，节能船舶的经济价值重新引起人们的关注。减少碳排放的技术不仅可以帮助船东遵守环境法规：它们还可以提高船舶的市场价值。船舶需要大量资本投资并持续使用数十年，这使得船舶采购和新造船订单成为主要的长期承诺。生态船舶的购买成本通常比传统船舶更高，因此一个重要的问题是对清洁技术的投资是否不仅可以降低运营成本，而且可以提高转售价值。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-99e40e55a7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-99e40e55a7.mp3"
     }
   },
   {
