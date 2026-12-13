@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261213-615ebd96df",
+    "topic": "科学",
+    "title": "五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 69,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Matter & Energy报道了一条关于“五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密”的新进展。具体是怎么回事呢？原来，物理学家发现了迄今为止最有力的证据，证明极其罕见的希格斯玻色子衰变可能有助于解开基本粒子如何获得质量的秘密。这些发现强化了粒子物理学的标准模型，并使科学家们更接近证实长期寻求的预测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-615ebd96df.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-615ebd96df.mp3"
+    }
+  },
+  {
+    "id": "daily-20261213-dcf3fbe2b9",
+    "topic": "科学",
+    "title": "新型塑料利用原子混沌来阻挡热量而不牺牲强度",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据ScienceDaily Matter & Energy的最新分享，新型塑料利用原子混沌来阻挡热量而不牺牲强度。研究人员发现了一种通过破坏原子水平的振动来减缓塑料中热量运动的方法，从而在不牺牲所需机械性能的情况下创造出阻燃材料。这一突破可能会导致从宇航服到节能住宅等各种产品的先进隔热技术。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-dcf3fbe2b9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-dcf3fbe2b9.mp3"
+    }
+  },
+  {
     "id": "daily-20261212-e20766668e",
     "topic": "科学",
     "title": "发现科学未知但渔民熟悉的鲨鱼",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-358d487e18",
-    "topic": "科学",
-    "title": "AI 平台填充缺失切片并锐化 3D 电子显微镜图像",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，AI 平台填充缺失切片并锐化 3D 电子显微镜图像。根据 11 月 25 日发表在《Structure》杂志上的一项新研究，名为 IsoVEM 的深度学习平台可提高体积电子显微镜 (vEM) 中的轴向分辨率并重建缺失的部分。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261213-0bc5b8133e",
+    "topic": "航天",
+    "title": "ESA 确认 2026 年不会进行首次 Themis 飞行测试",
+    "source": "Spaceflight News · European Spaceflight",
+    "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "medium",
+    "durationSec": 97,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。今天我们要深入聊聊来自Spaceflight News · European Spaceflight的一篇特别报道：ESA 确认 2026 年不会进行首次 Themis 飞行测试。故事要从研究人员观察到的具体线索说起：欧洲航天局已确认其 Themis 可重复使用火箭演示器的首次飞行不会在 2026 年进行。10 月 22 日，欧空局航天运输总监杰拉尔丁·纳贾 (Géraldine Naja) 解释说，阿丽亚娜集团和 SSC Space 将在 11 月底、即欧洲航天局冬季停运之前做出是否继续的决定。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-358d487e18.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-358d487e18.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-7ac549db07",
-    "topic": "科学",
-    "title": "流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关",
-    "source": "ScienceDaily All",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 70,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily All报道了一条关于“流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关”的新进展。具体是怎么回事呢？原来，研究人员发现，葡萄糖胺（一种流行的关节保健补充剂）与轻度认知障碍发展为痴呆症的可能性增加 25% 之间存在令人不安的联系。研究结果指出，一种隐藏的代谢功能障碍可能会导致阿尔茨海默病的进展，并可能提供新的治疗目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-7ac549db07.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-7ac549db07.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-0bc5b8133e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-0bc5b8133e.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261201-241faaaaaf",
-    "topic": "航天",
-    "title": "碳足迹超越食品标签——减排需要涉及整个供应链",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-11-carbon-footprints-food-emissions-involve.html",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
+    "id": "daily-20261213-6ea087800f",
+    "topic": "太空",
+    "title": "钱德拉确认了闭合黑洞对",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
     "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据Phys.org Earth的最新分享，碳足迹超越食品标签——减排需要涉及整个供应链。当您在超市购买食品时，您可能会看到有关可回收包装、负责任来源的成分或减少碳足迹的环保声明。但很难看到生产食品对环境的影响：种植农作物、制造化肥、生产动物饲料、加工原料和运输货物所产生的排放。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 39,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，钱德拉确认了闭合黑洞对。根据周三发表的新研究，天文学家利用美国宇航局钱德拉 X 射线天文台发现了年轻宇宙中最紧密轨道超大质量黑洞对的直接证据。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-241faaaaaf.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-241faaaaaf.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-6ea087800f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-6ea087800f.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261201-a16b819862",
-    "topic": "太空",
-    "title": "哈勃研究与银河系相似的星系",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，NASA Image of the Day报道了一条关于“哈勃研究与银河系相似的星系”的新进展。具体是怎么回事呢？原来，在今天的欧空局/哈勃本月图片中，一个带有银河棒的明亮星系占据了中心舞台。这个星系被称为 NGC 4394，位于后发座（Berenice's Hair）。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "id": "daily-20261213-63da6e093c",
+    "topic": "AI",
+    "title": "在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-openai-ai.html",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "medium",
+    "durationSec": 88,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型。故事要从研究人员观察到的具体线索说起：ChatGPT 制造商 OpenAI 周五发布了一种新模型，该公司表示，在许多类型的任务上效率更高，同时也优先考虑安全性，因为该行业放慢开发速度的压力越来越大。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-a16b819862.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-a16b819862.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-63da6e093c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-63da6e093c.mp3"
+    }
+  },
+  {
+    "id": "daily-20261213-3639eb20f4",
+    "topic": "AI",
+    "title": "德州拟建数据中心项目大部分未找到客户",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86153",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 49,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，德州拟建数据中心项目大部分未找到客户。德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-3639eb20f4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-3639eb20f4.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-2854f165fa.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-2854f165fa.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-c2f83c2b89",
-    "topic": "AI",
-    "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI…",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86114",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
-    "lengthCategory": "medium",
-    "durationSec": 87,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“Paradox 承认《Crusader Kings 3》DLC 包含 AI…”的新进展。具体是怎么回事呢？原来，Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程，最后由他定稿。但在《Silk and Silver》DLC 中，Oltner 在 AI 帮助下亲自撰写了文本，直接予以批准，没有经过二次审批环节。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c2f83c2b89.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c2f83c2b89.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-c90a2336ca",
-    "topic": "AI",
-    "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86112",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“调查显示八成科技从业者认为 AI 增加了工作量和工作压力”的新进展。具体是怎么回事呢？原来，非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c90a2336ca.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c90a2336ca.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261213-763a340d50",
+    "topic": "地理",
+    "title": "鼠兔本世纪可能会从落基山国家公园消失",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 52,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Phys.org Biology的最新分享，鼠兔本世纪可能会从落基山国家公园消失。在科罗拉多落基山脉的高处，一群美国鼠兔的衰老速度似乎比美国人口的衰老速度还要快。在科罗拉多州博尔德县尼沃特岭的一项长期研究中，从 1981 年到 2020 年的短短 40 年里，幼年鼠兔与成年鼠兔的比例从近 3 比 1 下降到不到 1 比 2。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-763a340d50.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-763a340d50.mp3"
+    }
+  },
+  {
+    "id": "daily-20261213-709ee0db87",
+    "topic": "地理",
+    "title": "科学家在校园建筑中建造一条河流来研究水道如何演变",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 62,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“科学家在校园建筑中建造一条河流来研究水道如何演变”的新进展。具体是怎么回事呢？原来，在杜兰大学布莱西大厅的一个实验室里，水在搅拌并溢出室内河岸。计算机控制系统模拟洪水，精密测绘仪器测量河流蜿蜒穿过沙池时水流的流动情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-709ee0db87.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-709ee0db87.mp3"
+    }
+  },
+  {
     "id": "daily-20261212-6448501698",
     "topic": "地理",
     "title": "双旋风，相反旋转",
@@ -939,35 +971,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-7f74c6f586",
-    "topic": "地理",
-    "title": "地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 70,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，ScienceDaily Earth & Climate报道了一条关于“地球土壤价值 325 万亿美元，但我们却像对待泥土一样对待它”的新进展。具体是怎么回事呢？原来，地球土壤是一个巨大的、相互关联的行星系统，价值估计达 325 万亿美元，但它缺乏对海洋和大气的国际保护。由于广泛的退化威胁着生态系统、粮食安全和全球经济，科学家们正在推动制定一项具有里程碑意义的全球条约，以保护这一被忽视的资源。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "id": "daily-20261213-be79873367",
+    "topic": "发明",
+    "title": "科学史上的今天（2013年）：碧昂丝在没有任何事先公告或宣传的情况下发行了…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "medium",
+    "durationSec": 95,
+    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（2013年）：碧昂丝在没有任何事先公告或宣传的情况下发行了…。故事要从研究人员观察到的具体线索说起：碧昂斯·吉赛尔·诺尔斯-卡特是一位美国歌手、词曲作者、演员和女商人。她以其歌唱能力、艺术革新和现场表演而闻名，被广泛认为是 21 世纪最具文化意义的人物之一。碧昂丝因塑造流行音乐而被认为是有史以来最伟大的艺人之一。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-7f74c6f586.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-7f74c6f586.mp3"
-    }
-  },
-  {
-    "id": "daily-20261206-22aaa7385d",
-    "topic": "地理",
-    "title": "中国西南地区“失踪千年”可能是因为缺乏证据，而不是证据不存在",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
-    "date": "2026-12-06",
-    "publishedDate": "2026-12-06",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，Phys.org Earth报道了一条关于“中国西南地区“失踪千年”可能是因为缺乏证据，而不是证据不存在”的新进展。具体是怎么回事呢？原来，虽然黄河和长江沿岸的文明在全新世中期蓬勃发展，但中国西南部地区似乎几乎被遗弃。没有人十分确定为什么中国西南部这一时期（被称为“失踪的千年”）的考古证据如此之少。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-22aaa7385d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-22aaa7385d.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-be79873367.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-be79873367.mp3"
     }
   },
   {
@@ -1083,19 +1099,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261123-0ac3b8d6d8",
-    "topic": "发明",
-    "title": "巴西慈善领袖表示：“我们必须彻底改造这个系统”",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/11/we-had-to-reinvent-the-system-completely-brazilian-philanthropy-leader-says/",
-    "date": "2026-11-23",
-    "publishedDate": "2026-11-23",
+    "id": "daily-20261213-0eb515f8a4",
+    "topic": "生物",
+    "title": "鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
     "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Mongabay Wildlife的最新分享，巴西慈善领袖表示：“我们必须彻底改造这个系统”。2025 年 11 月，原住民和非洲人后裔、前线捍卫者和民间社会运动在巴西贝伦以前所未有的人数动员起来，在第 30 届联合国气候变化大会 (COP30) 上倡导他们的要求。关键需求之一是直接获得气候融资。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 47,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活。鲨鱼安装的摄像机显示，鲸鲨是令人惊讶的多才多艺的捕食者，它们在以前被研究人员忽视的深处随意吃零食。它们多样化的进食策略或许可以解释世界上最大的鱼类如何在食物匮乏的海洋中繁衍生息。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261123-0ac3b8d6d8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261123-0ac3b8d6d8.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-0eb515f8a4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-0eb515f8a4.mp3"
+    }
+  },
+  {
+    "id": "daily-20261213-93305107af",
+    "topic": "生物",
+    "title": "研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "short",
+    "durationSec": 62,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的”的新进展。具体是怎么回事呢？原来，尽管河流和湖泊只占地球水生生态系统的一小部分，但它们却拥有种类繁多的鱼类。追溯淡水鱼的进化可能有助于揭示当今河流和湖泊中物种丰富的因素。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-93305107af.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-93305107af.mp3"
     }
   },
   {
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-18aca3ae54",
-    "topic": "生物",
-    "title": "栖息地恢复后首尔迎来越来越多的水獭",
+    "id": "daily-20261213-be4df488f8",
+    "topic": "大自然",
+    "title": "印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态",
     "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
+    "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
     "lengthCategory": "short",
-    "durationSec": 64,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Mongabay Wildlife报道了一条关于“栖息地恢复后首尔迎来越来越多的水獭”的新进展。具体是怎么回事呢？原来，首尔——2025 年 2 月的一个冬夜，凯特和丈夫沿着韩国首都白雪覆盖的城内溪散步，城内溪是流入汉江的一条支流。但他们的漫步被突然溅起的水花打断了。经过进一步调查，夫妻俩得知，其中存在无害的情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 54,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态。印度尼西亚邦加岛的一个野生动物救援中心正在为一种罕见的有毒灵长类动物开设专门的康复设施，研究表明该物种尽管被列为可能灭绝的物种，但仍然可以在野外生存。阿洛比野生动物救援中心已经救出了数十只据称可能是邦加懒猴的动物 (Nycticebus。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-18aca3ae54.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-18aca3ae54.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-be4df488f8.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-be4df488f8.mp3"
     }
   },
   {
-    "id": "daily-20261207-e3da4d6754",
-    "topic": "生物",
-    "title": "巨细胞病毒感染后会终生留在大脑",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86104",
-    "date": "2026-12-07",
-    "publishedDate": "2026-12-07",
-    "lengthCategory": "long",
-    "durationSec": 122,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：巨细胞病毒感染后会终生留在大脑。故事要从研究人员观察到的具体线索说起：一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20261213-8a24867470",
+    "topic": "大自然",
+    "title": "意大利 25 年的数据揭示了当地地形如何影响极端气候",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+    "date": "2026-12-13",
+    "publishedDate": "2026-12-13",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Earth报道了一条关于“意大利 25 年的数据揭示了当地地形如何影响极端气候”的新进展。具体是怎么回事呢？原来，当人们谈论气候变化时，话题通常围绕全球平均水平展开——这里升高零点几度，那里海平面上升。当然，这些宏观数字很重要。然而，当你观察气候如何实际影响日常生活时，你会发现全球平均水平很少能说明全部情况。天气和风险发生在局部，由我们脚下的地面、附近山谷的形状以及我们在土壤上浇筑的混凝土决定。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-e3da4d6754.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-e3da4d6754.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-8a24867470.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-8a24867470.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-14ba324c66.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-14ba324c66.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-c9e6b78da7",
-    "topic": "大自然",
-    "title": "寒流席卷东南欧，塞尔维亚学校因冰雪关闭",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 66,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“寒流席卷东南欧，塞尔维亚学校因冰雪关闭”的新进展。具体是怎么回事呢？原来，塞尔维亚贝尔格莱德（美联社）——周末寒冷的天气造成数百起交通事故，并导致整个巴尔干国家的急诊室挤满了人，因此塞尔维亚的许多学校和大学院系周一取消了课程。寒流还使波斯尼亚的一个湖泊结冰，并给雅典周围的山丘带来了降雪，其中包括帕尼萨山。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-c9e6b78da7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-c9e6b78da7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261206-f6b1f242b5",
-    "topic": "大自然",
-    "title": "迷失：摄入塑料的海鸟雏鸟不太可能返回栖息地繁殖",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
-    "date": "2026-12-06",
-    "publishedDate": "2026-12-06",
-    "lengthCategory": "medium",
-    "durationSec": 93,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：迷失：摄入塑料的海鸟雏鸟不太可能返回栖息地繁殖。故事要从研究人员观察到的具体线索说起：澳大利亚——大约 44,000 只紫貂海鸥在澳大利亚塔斯曼海的豪勋爵岛上繁殖，这是一个受保护的白沙热带天堂。雌性在岛上榕树和肯蒂亚棕榈林的地下洞穴中产下一枚卵。三个月来，父母双方都在地下喂养雏鸟，吐出觅食过程中收集到的食物。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-f6b1f242b5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-f6b1f242b5.mp3"
     }
   },
   {

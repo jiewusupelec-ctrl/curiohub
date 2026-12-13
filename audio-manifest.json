@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T11:57:35.022592+00:00",
+  "builtAt": "2026-12-13T00:20:39.553574+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,24 +8,258 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261203-56d3ee5814",
-    "daily-20261212-6448501698",
-    "daily-20261207-d540a6be3b",
-    "daily-20261212-2b0bfd993b",
-    "daily-20261212-19cea76a0a",
-    "daily-20261127-96c1b34048",
-    "daily-20261212-83fb9c88b5",
-    "daily-20261202-fe543ece2f",
-    "daily-20261201-a16b819862",
-    "daily-20261212-fee14b441f",
-    "daily-20261212-691fd36461",
-    "daily-20261130-8e976f85e0",
-    "daily-20261211-38002573f8",
-    "daily-20261204-a901dec419",
-    "daily-20261208-ddc9ccdd65",
-    "daily-20261206-f6b1f242b5"
+    "daily-20261213-709ee0db87",
+    "daily-20261213-be79873367",
+    "daily-20261213-93305107af",
+    "daily-20261213-be4df488f8",
+    "daily-20261124-e75a87b1c5",
+    "daily-20261213-615ebd96df",
+    "daily-20261213-0bc5b8133e",
+    "daily-20261213-6ea087800f",
+    "daily-20261213-3639eb20f4",
+    "daily-20261209-9bf090e5ca",
+    "daily-20261202-816a7bdcf1",
+    "daily-20261204-9917929c8f",
+    "daily-20261120-807000b746",
+    "daily-20261213-0eb515f8a4",
+    "daily-20261211-123be7eb6a",
+    "daily-20261202-ab99fea8e4"
   ],
   "stories": [
+    {
+      "id": "daily-20261213-63da6e093c",
+      "topic": "AI",
+      "title": "在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-openai-ai.html",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型。故事要从研究人员观察到的具体线索说起：ChatGPT 制造商 OpenAI 周五发布了一种新模型，该公司表示，在许多类型的任务上效率更高，同时也优先考虑安全性，因为该行业放慢开发速度的压力越来越大。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 88,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-63da6e093c.mp3",
+        "male": "./audio/clips/male/daily-20261213-63da6e093c.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:01.544357+00:00"
+    },
+    {
+      "id": "daily-20261213-763a340d50",
+      "topic": "地理",
+      "title": "鼠兔本世纪可能会从落基山国家公园消失",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Phys.org Biology的最新分享，鼠兔本世纪可能会从落基山国家公园消失。在科罗拉多落基山脉的高处，一群美国鼠兔的衰老速度似乎比美国人口的衰老速度还要快。在科罗拉多州博尔德县尼沃特岭的一项长期研究中，从 1981 年到 2020 年的短短 40 年里，幼年鼠兔与成年鼠兔的比例从近 3 比 1 下降到不到 1 比 2。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 52,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-763a340d50.mp3",
+        "male": "./audio/clips/male/daily-20261213-763a340d50.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:02.238453+00:00"
+    },
+    {
+      "id": "daily-20261213-0eb515f8a4",
+      "topic": "生物",
+      "title": "鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活",
+      "source": "ScienceDaily Plants & Animals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活。鲨鱼安装的摄像机显示，鲸鲨是令人惊讶的多才多艺的捕食者，它们在以前被研究人员忽视的深处随意吃零食。它们多样化的进食策略或许可以解释世界上最大的鱼类如何在食物匮乏的海洋中繁衍生息。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 47,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-0eb515f8a4.mp3",
+        "male": "./audio/clips/male/daily-20261213-0eb515f8a4.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:02.390852+00:00"
+    },
+    {
+      "id": "daily-20261213-709ee0db87",
+      "topic": "地理",
+      "title": "科学家在校园建筑中建造一条河流来研究水道如何演变",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“科学家在校园建筑中建造一条河流来研究水道如何演变”的新进展。具体是怎么回事呢？原来，在杜兰大学布莱西大厅的一个实验室里，水在搅拌并溢出室内河岸。计算机控制系统模拟洪水，精密测绘仪器测量河流蜿蜒穿过沙池时水流的流动情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+      "durationSec": 62,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-709ee0db87.mp3",
+        "male": "./audio/clips/male/daily-20261213-709ee0db87.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:02.743576+00:00"
+    },
+    {
+      "id": "daily-20261213-3639eb20f4",
+      "topic": "AI",
+      "title": "德州拟建数据中心项目大部分未找到客户",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86153",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，德州拟建数据中心项目大部分未找到客户。德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 49,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-3639eb20f4.mp3",
+        "male": "./audio/clips/male/daily-20261213-3639eb20f4.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:02.743946+00:00"
+    },
+    {
+      "id": "daily-20261213-6ea087800f",
+      "topic": "太空",
+      "title": "钱德拉确认了闭合黑洞对",
+      "source": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，钱德拉确认了闭合黑洞对。根据周三发表的新研究，天文学家利用美国宇航局钱德拉 X 射线天文台发现了年轻宇宙中最紧密轨道超大质量黑洞对的直接证据。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 39,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-6ea087800f.mp3",
+        "male": "./audio/clips/male/daily-20261213-6ea087800f.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:03.202120+00:00"
+    },
+    {
+      "id": "daily-20261213-be79873367",
+      "topic": "发明",
+      "title": "科学史上的今天（2013年）：碧昂丝在没有任何事先公告或宣传的情况下发行了…",
+      "source": "维基百科 · 科学史上的今天",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（2013年）：碧昂丝在没有任何事先公告或宣传的情况下发行了…。故事要从研究人员观察到的具体线索说起：碧昂斯·吉赛尔·诺尔斯-卡特是一位美国歌手、词曲作者、演员和女商人。她以其歌唱能力、艺术革新和现场表演而闻名，被广泛认为是 21 世纪最具文化意义的人物之一。碧昂丝因塑造流行音乐而被认为是有史以来最伟大的艺人之一。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
+      "durationSec": 95,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-be79873367.mp3",
+        "male": "./audio/clips/male/daily-20261213-be79873367.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:03.816215+00:00"
+    },
+    {
+      "id": "daily-20261213-0bc5b8133e",
+      "topic": "航天",
+      "title": "ESA 确认 2026 年不会进行首次 Themis 飞行测试",
+      "source": "Spaceflight News · European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。今天我们要深入聊聊来自Spaceflight News · European Spaceflight的一篇特别报道：ESA 确认 2026 年不会进行首次 Themis 飞行测试。故事要从研究人员观察到的具体线索说起：欧洲航天局已确认其 Themis 可重复使用火箭演示器的首次飞行不会在 2026 年进行。10 月 22 日，欧空局航天运输总监杰拉尔丁·纳贾 (Géraldine Naja) 解释说，阿丽亚娜集团和 SSC Space 将在 11 月底、即欧洲航天局冬季停运之前做出是否继续的决定。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
+      "durationSec": 97,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-0bc5b8133e.mp3",
+        "male": "./audio/clips/male/daily-20261213-0bc5b8133e.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:04.592188+00:00"
+    },
+    {
+      "id": "daily-20261213-93305107af",
+      "topic": "生物",
+      "title": "研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的”的新进展。具体是怎么回事呢？原来，尽管河流和湖泊只占地球水生生态系统的一小部分，但它们却拥有种类繁多的鱼类。追溯淡水鱼的进化可能有助于揭示当今河流和湖泊中物种丰富的因素。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+      "durationSec": 62,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-93305107af.mp3",
+        "male": "./audio/clips/male/daily-20261213-93305107af.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:05.122111+00:00"
+    },
+    {
+      "id": "daily-20261213-615ebd96df",
+      "topic": "科学",
+      "title": "五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Matter & Energy报道了一条关于“五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密”的新进展。具体是怎么回事呢？原来，物理学家发现了迄今为止最有力的证据，证明极其罕见的希格斯玻色子衰变可能有助于解开基本粒子如何获得质量的秘密。这些发现强化了粒子物理学的标准模型，并使科学家们更接近证实长期寻求的预测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+      "durationSec": 69,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-615ebd96df.mp3",
+        "male": "./audio/clips/male/daily-20261213-615ebd96df.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:05.587138+00:00"
+    },
+    {
+      "id": "daily-20261213-dcf3fbe2b9",
+      "topic": "科学",
+      "title": "新型塑料利用原子混沌来阻挡热量而不牺牲强度",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据ScienceDaily Matter & Energy的最新分享，新型塑料利用原子混沌来阻挡热量而不牺牲强度。研究人员发现了一种通过破坏原子水平的振动来减缓塑料中热量运动的方法，从而在不牺牲所需机械性能的情况下创造出阻燃材料。这一突破可能会导致从宇航服到节能住宅等各种产品的先进隔热技术。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 47,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-dcf3fbe2b9.mp3",
+        "male": "./audio/clips/male/daily-20261213-dcf3fbe2b9.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:06.413527+00:00"
+    },
+    {
+      "id": "daily-20261213-be4df488f8",
+      "topic": "大自然",
+      "title": "印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态。印度尼西亚邦加岛的一个野生动物救援中心正在为一种罕见的有毒灵长类动物开设专门的康复设施，研究表明该物种尽管被列为可能灭绝的物种，但仍然可以在野外生存。阿洛比野生动物救援中心已经救出了数十只据称可能是邦加懒猴的动物 (Nycticebus。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 54,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-be4df488f8.mp3",
+        "male": "./audio/clips/male/daily-20261213-be4df488f8.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:07.854393+00:00"
+    },
+    {
+      "id": "daily-20261213-8a24867470",
+      "topic": "大自然",
+      "title": "意大利 25 年的数据揭示了当地地形如何影响极端气候",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+      "date": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Earth报道了一条关于“意大利 25 年的数据揭示了当地地形如何影响极端气候”的新进展。具体是怎么回事呢？原来，当人们谈论气候变化时，话题通常围绕全球平均水平展开——这里升高零点几度，那里海平面上升。当然，这些宏观数字很重要。然而，当你观察气候如何实际影响日常生活时，你会发现全球平均水平很少能说明全部情况。天气和风险发生在局部，由我们脚下的地面、附近山谷的形状以及我们在土壤上浇筑的混凝土决定。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+      "durationSec": 76,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261213-8a24867470.mp3",
+        "male": "./audio/clips/male/daily-20261213-8a24867470.mp3"
+      },
+      "updatedAt": "2026-12-13T00:20:08.830450+00:00"
+    },
     {
       "id": "daily-20261212-fee14b441f",
       "topic": "AI",
@@ -34,7 +268,7 @@
       "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：从数据中心到棒球场，人工智能从轨道上发现施工情况并预测其何时完工。故事要从研究人员观察到的具体线索说起：大约有 17,000 颗卫星绕地球运行，足以生成整个地球的持续图像流。那些原本可能被忽视的变化，例如在发展中国家建立大型数据中心或雨林因非法采伐而逐渐消失，可以通过环绕全球的摄像机检测到。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
       "durationSec": 93,
@@ -52,7 +286,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能在创意写作方面击败了人类，但有一个令人惊讶的弱点”的新进展。具体是怎么回事呢？原来，科学家发现，人类和人工智能为创造性任务带来了令人惊讶的互补优势，人工智能增强了想象力，而人类则保留了多样性。他们共同努力，实现了创造力和原创性的平衡，这是任何一方单独都无法比拟的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
       "durationSec": 65,
@@ -70,7 +304,7 @@
       "url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，个体发挥作用：动物行为如何塑造自然。森肯伯格研究人员和瑞士鸟类研究所领导的一篇新文章展示了同一物种动物之间的个体行为差异如何影响生态过程。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 39,
@@ -88,7 +322,7 @@
       "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：发现科学未知但渔民熟悉的鲨鱼。故事要从研究人员观察到的具体线索说起：创始人简介：Mongabay 创始人 Rhett Ayers Butler 分享分析、观点和故事摘要的临时系列。斯里兰卡的一位渔民曾经向大卫·艾伯特保证，如果他第二天早上回来，就会有一条特别的鲨鱼在等着他。来自美国加利福尼亚州的海洋生物学家埃伯特向渔民展示了。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
       "durationSec": 94,
@@ -106,7 +340,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据BBC Science & Environment的最新分享，耗资 26 万英镑对稀有蝙蝠进行房屋翻修以保护物种。一座石头建筑和一座旧小屋正在翻修，以便为稀有蝙蝠提供更好的家园。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 38,
@@ -124,7 +358,7 @@
       "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，NASA Earth Observatory报道了一条关于“双旋风，相反旋转”的新进展。具体是怎么回事呢？原来，热带气旋卡尼和伯特兰被赤道隔开，在印度洋上空旋转，形成近乎镜像的图像。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
       "durationSec": 50,
@@ -142,7 +376,7 @@
       "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，瑞士湖泥帮助揭示 27 亿年前微生物生命的迹象。数十亿年前，海洋中的氧气含量非常少。那么，生活在其中的微生物是如何呼吸的呢。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 37,
@@ -160,7 +394,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，ScienceDaily Matter & Energy报道了一条关于“地球的存在可能归功于垂死恒星上的巨大磁暴”的新进展。具体是怎么回事呢？原来，强大的磁暴和红巨星米拉的巨大喷发揭示了一种先前被忽视的机制，该机制将恒星、行星和生命的组成部分传播到整个银河系。这一发现挑战了数十年的天文学思维，并可能改写我们宇宙起源的部分故事。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
       "durationSec": 66,
@@ -178,7 +412,7 @@
       "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据Science News Explores的最新分享，古老昆虫的合唱团让侏罗纪雨林充满歌声。保存下来的翅膀上的发声结构揭示了古代昆虫的交配叫声。这使得科学家能够重新创建侏罗纪音景的一部分。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 39,
@@ -196,7 +430,7 @@
       "url": "https://www.solidot.org/story?sid=86147",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，Solidot 奇客科学报道了一条关于“寒冷的天气有助于缓解忧郁症”的新进展。具体是怎么回事呢？原来，最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
       "durationSec": 85,
@@ -214,7 +448,7 @@
       "url": "https://techxplore.com/news/2026-12-cryptography-pace-ai.html",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据TechXplore AI的最新分享，密码学能跟上人工智能的步伐吗？。每次我们在线支付、发送消息或登录银行帐户时，我们都会依靠加密技术来保护我们的信息并验证我们正在与谁通信。其中许多方法都是基于极难解决的数学问题。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 43,
@@ -232,7 +466,7 @@
       "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据Mongabay Wildlife的最新分享，70万年前的粪便揭示了北极失落的世界。科学家在地松鼠 70 万年前的粪便中发现了猛犸象、古代掠食者以及 200 多种植物和其他生物的 DNA。这些化石粪便保存在加拿大的永久冻土中，揭示了数十万年前消失的北极生态系统。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 47,
@@ -250,7 +484,7 @@
       "url": "https://www.solidot.org/story?sid=86146",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "long",
       "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：NASA 火星轨道器燃料耗尽，结束 25 年的任务。故事要从研究人员观察到的具体线索说起：NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyssey 的名字致敬了库布里克（Stanley Kubrick）的电影《2001: A Space Odyssey》，于 2001 年 4 月 7 日搭乘波音的 Delta II 火箭从佛罗里达州卡纳维拉尔角发射升空，当年 10 月 24 日抵达火星，最终进入了一条距离火星表面 450 公里的极地轨道。在逾 25 年服役期间，它发现了火星极地附近大量的冰沉积物，为火星地表的漫游车提供了与地球通信的中继通信链路。Mars Odyssey 配有 4 个反作用轮，其中一个在 2013 年就失效，今年 11 月第二个反作用轮发生故障停止工作，它的姿态控制需要三个反作用轮，否则就需要动用消耗燃料的姿态控制推进器。这次故障加速了燃料的消耗。任务团队最终决定结束其任务。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
       "durationSec": 137,
@@ -268,7 +502,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。根据ScienceDaily Matter & Energy的最新分享，这种金属通常需要 1,800°F 才能重组。研究人员在室温下完成了这项工作。研究人员意外地发现，微小的金刚石尖端可以在室温下重组极耐热的金属，从而完成通常需要高温的任务。这一突破可能会开启修复材料的新方法，并有助于推动下一代微芯片的开发。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 49,
@@ -286,7 +520,7 @@
       "url": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
       "date": "2026-12-12",
       "publishedDate": "2026-12-12",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：调查发现剑桥溪流中的氨、磷酸盐和硝酸盐含量很高。故事要从研究人员观察到的具体线索说起：今年秋天，剑桥珍贵的白垩溪流中检测到氨、磷酸盐和硝酸盐含量达到惊人水平。安格利亚鲁斯金大学 (ARU) 的分析发现，剑桥一处地点的氨水平达到白垩溪建议阈值的 40 倍以上，而当地其他地点的硝酸盐和磷酸盐浓度则超过建议水平 10 倍以上。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
       "durationSec": 95,
@@ -1125,24 +1359,6 @@
       "updatedAt": "2026-12-07T03:46:18.894142+00:00"
     },
     {
-      "id": "daily-20261207-7cf9543cb4",
-      "topic": "AI",
-      "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86085",
-      "date": "2026-12-07",
-      "publishedDate": "2026-12-07",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“椭圆曲线加密标准 ECC P-256 确认存在弱点”的新进展。具体是怎么回事呢？原来，知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-      "durationSec": 76,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261207-7cf9543cb4.mp3",
-        "male": "./audio/clips/male/daily-20261207-7cf9543cb4.mp3"
-      },
-      "updatedAt": "2026-12-07T03:46:38.598530+00:00"
-    },
-    {
       "id": "daily-20261207-e3da4d6754",
       "topic": "生物",
       "title": "巨细胞病毒感染后会终生留在大脑",
@@ -1249,24 +1465,6 @@
         "male": "./audio/clips/male/daily-20261207-ffa9cd9da3.mp3"
       },
       "updatedAt": "2026-12-07T22:01:31.448058+00:00"
-    },
-    {
-      "id": "daily-20261206-eef5851f4e",
-      "topic": "AI",
-      "title": "亚马逊押注于信任，让企业使用人工智能代理",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
-      "date": "2026-12-06",
-      "publishedDate": "2026-12-06",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：亚马逊押注于信任，让企业使用人工智能代理。故事要从研究人员观察到的具体线索说起：科技公司承诺人工智能代理现在几乎可以处理任何任务，但安全担忧使许多企业不再信任他们承担真正的责任。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 81,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261206-eef5851f4e.mp3",
-        "male": "./audio/clips/male/daily-20261206-eef5851f4e.mp3"
-      },
-      "updatedAt": "2026-12-06T03:25:37.152341+00:00"
     },
     {
       "id": "daily-20261206-f73a0c4dca",
@@ -1377,24 +1575,6 @@
       "updatedAt": "2026-12-06T03:25:39.142684+00:00"
     },
     {
-      "id": "daily-20261206-634bd12363",
-      "topic": "科学",
-      "title": "蝎子毛启发了一种检测呼吸问题的设备",
-      "source": "Science News Explores",
-      "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
-      "date": "2026-12-06",
-      "publishedDate": "2026-12-06",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Science News Explores的最新分享，蝎子毛启发了一种检测呼吸问题的设备。通过复制帮助蝎子在黑暗中捕猎的超灵敏毛发，这种传感器可以从一次呼吸中发现肺部疾病的迹象。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 36,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261206-634bd12363.mp3",
-        "male": "./audio/clips/male/daily-20261206-634bd12363.mp3"
-      },
-      "updatedAt": "2026-12-06T03:25:39.607425+00:00"
-    },
-    {
       "id": "daily-20261206-0269810c04",
       "topic": "航天",
       "title": "阿耳忒弥斯三号船员检查猎户座",
@@ -1483,24 +1663,6 @@
         "male": "./audio/clips/male/daily-20261205-a2084434e4.mp3"
       },
       "updatedAt": "2026-12-05T17:21:31.931351+00:00"
-    },
-    {
-      "id": "daily-20261205-68157c2a53",
-      "topic": "科学",
-      "title": "加州居民有权要求与大公司的真人客服对话",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86086",
-      "date": "2026-12-05",
-      "publishedDate": "2026-12-05",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“加州居民有权要求与大公司的真人客服对话”的新进展。具体是怎么回事呢？原来，根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-      "durationSec": 89,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261205-68157c2a53.mp3",
-        "male": "./audio/clips/male/daily-20261205-68157c2a53.mp3"
-      },
-      "updatedAt": "2026-12-05T17:21:40.844550+00:00"
     },
     {
       "id": "daily-20261204-9917929c8f",
@@ -1609,24 +1771,6 @@
         "male": "./audio/clips/male/daily-20261204-11cb51e6d9.mp3"
       },
       "updatedAt": "2026-12-04T11:12:50.205576+00:00"
-    },
-    {
-      "id": "daily-20261204-1f66128491",
-      "topic": "生物",
-      "title": "人工智能向研究人员指出博物馆冷冻蝙蝠中的新型冠状病毒",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-ai-coronaviruses-museum-frozen.html",
-      "date": "2026-12-04",
-      "publishedDate": "2026-12-04",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Phys.org Biology的最新分享，人工智能向研究人员指出博物馆冷冻蝙蝠中的新型冠状病毒。剑桥大学领导的一项研究在从安哥拉和刚果民主共和国采集的蝙蝠标本中发现了 16 种冠状病毒变种。此前并不知道其中几种蝙蝠携带冠状病毒。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 45,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261204-1f66128491.mp3",
-        "male": "./audio/clips/male/daily-20261204-1f66128491.mp3"
-      },
-      "updatedAt": "2026-12-04T11:12:51.320538+00:00"
     },
     {
       "id": "daily-20261204-099f2eeb11",
@@ -1791,24 +1935,6 @@
       "updatedAt": "2026-12-03T10:26:05.934551+00:00"
     },
     {
-      "id": "daily-20261203-a28dba38df",
-      "topic": "生物",
-      "title": "水熊虫如何在无水条件下存活 30 年",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86071",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：水熊虫如何在无水条件下存活 30 年。故事要从研究人员观察到的具体线索说起：微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-      "durationSec": 120,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261203-a28dba38df.mp3",
-        "male": "./audio/clips/male/daily-20261203-a28dba38df.mp3"
-      },
-      "updatedAt": "2026-12-03T22:00:43.882174+00:00"
-    },
-    {
       "id": "daily-20261203-fbe51ce5be",
       "topic": "航天",
       "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
@@ -1825,24 +1951,6 @@
         "male": "./audio/clips/male/daily-20261203-fbe51ce5be.mp3"
       },
       "updatedAt": "2026-12-03T22:01:02.240926+00:00"
-    },
-    {
-      "id": "daily-20261202-10c4889f62",
-      "topic": "地理",
-      "title": "英格兰的荒山正在增长。为什么他们如此难以阻止？",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：英格兰的荒山正在增长。为什么他们如此难以阻止？。故事要从研究人员观察到的具体线索说起：为什么非法倾倒垃圾如此普遍——政府承诺解决这个问题会带来什么影响吗。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-      "durationSec": 77,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-10c4889f62.mp3",
-        "male": "./audio/clips/male/daily-20261202-10c4889f62.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:37.415980+00:00"
     },
     {
       "id": "daily-20261202-395bd2f74d",
@@ -1881,24 +1989,6 @@
       "updatedAt": "2026-12-02T06:05:40.756086+00:00"
     },
     {
-      "id": "daily-20261202-12af99f025",
-      "topic": "大自然",
-      "title": "观看：风暴给南加州带来暴雨和山洪",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据BBC Science & Environment的最新分享，观看：风暴给南加州带来暴雨和山洪。美国国家气象局表示，一些地区可能在短短 24 小时内就会遭遇一个月的降雨量。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 36,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-12af99f025.mp3",
-        "male": "./audio/clips/male/daily-20261202-12af99f025.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:42.130201+00:00"
-    },
-    {
       "id": "daily-20261202-99e40e55a7",
       "topic": "金融",
       "title": "碳定价：船舶估值的新市场信号",
@@ -1915,42 +2005,6 @@
         "male": "./audio/clips/male/daily-20261202-99e40e55a7.mp3"
       },
       "updatedAt": "2026-12-02T06:05:42.264834+00:00"
-    },
-    {
-      "id": "daily-20261202-92738b0332",
-      "topic": "大自然",
-      "title": "野生猴子根据天气和食物供应的变化调整生物钟",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Biology报道了一条关于“野生猴子根据天气和食物供应的变化调整生物钟”的新进展。具体是怎么回事呢？原来，一项揭示生物钟如何在自然世界不可预测的条件下运作的新研究表明，野生猴子会根据不断变化的天气、日光和季节性食物供应来调整每日体温节律的时间。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-      "durationSec": 60,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-92738b0332.mp3",
-        "male": "./audio/clips/male/daily-20261202-92738b0332.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:43.325132+00:00"
-    },
-    {
-      "id": "daily-20261202-c3265a7b18",
-      "topic": "地理",
-      "title": "为什么化石燃料的最终游戏不需要缔约方会议达成共识",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，为什么化石燃料的最终游戏不需要缔约方会议达成共识。今年在土耳其安塔利亚举行的联合国气候谈判未能达成协议。近 200 个国家花了两周时间争论最终协议是否可以提及逐步淘汰化石燃料。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-c3265a7b18.mp3",
-        "male": "./audio/clips/male/daily-20261202-c3265a7b18.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:43.789259+00:00"
     },
     {
       "id": "daily-20261202-816a7bdcf1",
@@ -2457,24 +2511,6 @@
       "updatedAt": "2026-11-23T20:25:15.475446+00:00"
     },
     {
-      "id": "daily-20261122-fa6a07c6e9",
-      "topic": "航天",
-      "title": "夜空中的人造卫星轨迹",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85953",
-      "date": "2026-11-22",
-      "publishedDate": "2026-11-22",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据Solidot 奇客科学的最新分享，夜空中的人造卫星轨迹。新西兰天文摄影师 Brendan Larsen 在今年 9 月的一个晚上，历时逾两个小时拍摄了 578 张夜空照片。随后通过后期拼接呈现出如今地球轨道上卫星的密集程度。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261122-fa6a07c6e9.mp3",
-        "male": "./audio/clips/male/daily-20261122-fa6a07c6e9.mp3"
-      },
-      "updatedAt": "2026-11-22T02:34:30.607128+00:00"
-    },
-    {
       "id": "daily-20261122-901fc926ae",
       "topic": "太空",
       "title": "地球捕获了一颗迷你月球",
@@ -2509,24 +2545,6 @@
         "male": "./audio/clips/male/daily-20261121-c6fd4e1582.mp3"
       },
       "updatedAt": "2026-11-21T16:16:29.131900+00:00"
-    },
-    {
-      "id": "daily-20261121-3e6c400ff3",
-      "topic": "太空",
-      "title": "地球 28 光年外发现一个三星系统",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85955",
-      "date": "2026-11-21",
-      "publishedDate": "2026-11-21",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据Solidot 奇客科学的最新分享，地球 28 光年外发现一个三星系统。天文学家在距离地球 28 光年处发现了一个三星系统，挑战了对恒星演化的现有观念。该系统被命名为 Welopōʻa，包括两颗白矮星和一颗红矮星。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 41,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261121-3e6c400ff3.mp3",
-        "male": "./audio/clips/male/daily-20261121-3e6c400ff3.mp3"
-      },
-      "updatedAt": "2026-11-21T16:16:33.900931+00:00"
     },
     {
       "id": "daily-20261121-13c3774efe",
@@ -2581,24 +2599,6 @@
         "male": "./audio/clips/male/daily-20261120-807000b746.mp3"
       },
       "updatedAt": "2026-11-20T17:07:38.736719+00:00"
-    },
-    {
-      "id": "daily-20261119-9ddcace2dd",
-      "topic": "发明",
-      "title": "美国和欧洲聚乙烯包装和替代品的新生命周期评估",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-11-life-polyethylene-packaging-alternatives-europe.html",
-      "date": "2026-11-19",
-      "publishedDate": "2026-11-19",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。根据Phys.org Earth的最新分享，美国和欧洲聚乙烯包装和替代品的新生命周期评估。一项新的研究评估了五种主要的 PE 包装应用，并围绕三个密切相关的当前问题进行了分析。PE 与纸张、玻璃和金属替代品相比如何。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261119-9ddcace2dd.mp3",
-        "male": "./audio/clips/male/daily-20261119-9ddcace2dd.mp3"
-      },
-      "updatedAt": "2026-11-19T03:48:31.270170+00:00"
     }
   ],
   "verifiedClipCount": 286
