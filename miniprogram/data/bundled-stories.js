@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261214-15b37a160d",
+    "topic": "科学",
+    "title": "加州沿海水域创纪录高温",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。今天我们要深入聊聊来自NASA Earth Observatory的一篇特别报道：加州沿海水域创纪录高温。故事要从研究人员观察到的具体线索说起：厄尔尼诺现象在持续的海洋热浪之后到来，导致海面温度创下历史新高。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-15b37a160d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-15b37a160d.mp3"
+    }
+  },
+  {
+    "id": "daily-20261214-841bb01b35",
+    "topic": "科学",
+    "title": "1985 年最后一次出现的喜马拉雅青蛙意外现身",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "medium",
+    "durationSec": 96,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：1985 年最后一次出现的喜马拉雅青蛙意外现身。故事要从研究人员观察到的具体线索说起：印度 Mongabay 的 Manish Chandra Mishra 报道称，印度研究人员证实在喜马拉雅山重新发现了一种 40 多年来没有记录的青蛙。德拉敦溪蛙 (Amolops chakrataensis) 此前仅通过 1985 年在查克拉塔 (Chakrata) 镇附近采集的单个标本得知，该镇距离约 65 公里（40 英里）。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-841bb01b35.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-841bb01b35.mp3"
+    }
+  },
+  {
     "id": "daily-20261213-615ebd96df",
     "topic": "科学",
     "title": "五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261210-a3b9376472",
-    "topic": "科学",
-    "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86130",
-    "date": "2026-12-10",
-    "publishedDate": "2026-12-10",
-    "lengthCategory": "short",
-    "durationSec": 58,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，上海公司称其超导托卡马克装置等离子体稳态运行三小时。总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-a3b9376472.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-a3b9376472.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-324814bada",
-    "topic": "科学",
-    "title": "科学家发现一种隐藏生物钟与月球相关",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86116",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
+    "id": "daily-20261214-3b4957163c",
+    "topic": "航天",
+    "title": "一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
     "lengthCategory": "short",
     "durationSec": 38,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现一种隐藏生物钟与月球相关。人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据BBC Science & Environment的最新分享，一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境。一些欧洲人的梦想是不依赖美国来实现梦想——但这需要付出代价。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-324814bada.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-324814bada.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-3b4957163c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-3b4957163c.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261202-fe543ece2f",
-    "topic": "航天",
-    "title": "科学史上的今天（1823年）：美国president James Monr…",
+    "id": "daily-20261214-37770fac6e",
+    "topic": "太空",
+    "title": "科学史上的今天（1972年）：在完成阿波罗17号的第三次舱外活动后，美国宇…",
     "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/James_Monroe",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
+    "url": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
     "lengthCategory": "medium",
-    "durationSec": 82,
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1823年）：美国president James Monr…”的新进展。具体是怎么回事呢？原来，詹姆斯·门罗 (James Monroe) 是美国开国元勋和第五任总统，任期从 1817 年至 1825 年。他是最后一位担任总统的开国元勋。作为民主共和党成员，他的总统任期恰逢“好感时代”，美国政治的第一党制随着联邦党的垮台而结束。他还颁布了“门罗主义”，将任何形式的外国对西半球的干涉视为针对美国的敌对行为，并且他的主义在进入21世纪后仍然受到谴责、恢复和重新解释。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "durationSec": 112,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（1972年）：在完成阿波罗17号的第三次舱外活动后，美国宇…。故事要从研究人员观察到的具体线索说起：舱外活动（EVA）是宇航员在航天器外的外层空间进行的任何活动。这包括太空行走、月球或行星表面探索以及站立式舱外活动 (SEVA)，其中宇航员站在打开的舱口内，而无需完全离开航天器。苏联/俄罗斯、美国和中国进行了舱外活动，加拿大、日本、阿拉伯联合酋长国和欧洲航天局的宇航员也参加了这些国家进行的舱外活动。由于太空中没有大气层，宇航员完全依赖宇航服来获得环境支持。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-fe543ece2f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-fe543ece2f.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-37770fac6e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-37770fac6e.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261202-395bd2f74d",
-    "topic": "太空",
-    "title": "哈勃观测星海",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 53,
-    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，NASA Image of the Day报道了一条关于“哈勃观测星海”的新进展。具体是怎么回事呢？原来，这张美国宇航局哈勃太空望远镜的图像充满了彩虹色的星星，将帮助研究人员解释同一地区未来南希·格雷斯·罗马太空望远镜的数据。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
+    "id": "daily-20261214-dcd530839e",
+    "topic": "AI",
+    "title": "法国计划新建 14 座核反应堆",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86160",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "medium",
+    "durationSec": 107,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：法国计划新建 14 座核反应堆。故事要从研究人员观察到的具体线索说起：法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-395bd2f74d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-395bd2f74d.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-dcd530839e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-dcd530839e.mp3"
+    }
+  },
+  {
+    "id": "daily-20261214-7e71d37c02",
+    "topic": "AI",
+    "title": "调查显示 92% 的 Web 开发者使用 AI",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86159",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "long",
+    "durationSec": 121,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：调查显示 92% 的 Web 开发者使用 AI。故事要从研究人员观察到的具体线索说起：一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 工具的回答中表现更好而改变了内容。受访者更青睐 Statamic、Craft CMS 和 October CMS 等小型 CMS，WordPress 正在大量流失用户，离开它的受访者人数远多于选择使用它的人数。还有很多受访者不使用 CMS 而是建立静态网站或使用 AI 构建的网站。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-7e71d37c02.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-7e71d37c02.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-40eb74e37f.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-40eb74e37f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261210-088f4e037a",
-    "topic": "AI",
-    "title": "Valve 更新 Steam 客户端支持后量子加密",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86128",
-    "date": "2026-12-10",
-    "publishedDate": "2026-12-10",
-    "lengthCategory": "medium",
-    "durationSec": 77,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“Valve 更新 Steam 客户端支持后量子加密”的新进展。具体是怎么回事呢？原来，Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-088f4e037a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-088f4e037a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261210-2854f165fa",
-    "topic": "AI",
-    "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86126",
-    "date": "2026-12-10",
-    "publishedDate": "2026-12-10",
-    "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻。《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-2854f165fa.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-2854f165fa.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261214-f921b75dc6",
+    "topic": "地理",
+    "title": "研究将狗和人类的长寿模式联系起来",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "short",
+    "durationSec": 62,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，Phys.org Biology报道了一条关于“研究将狗和人类的长寿模式联系起来”的新进展。具体是怎么回事呢？原来，对送货司机吠叫、追逐松鼠和在草地上吃零食可能会考验狗主人的耐心。但德克萨斯农工大学兽医与生物医学科学学院 (VMBS) 的一项新研究发现，主人报告这些行为的狗往往寿命更长。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-f921b75dc6.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-f921b75dc6.mp3"
+    }
+  },
+  {
+    "id": "daily-20261214-e7d81818df",
+    "topic": "地理",
+    "title": "科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "short",
+    "durationSec": 42,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…。罗尔德·恩格尔布雷特·格拉夫宁·阿蒙森是一位挪威极地探险家。他是南极探险英雄时代的关键人物。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-e7d81818df.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-e7d81818df.mp3"
+    }
+  },
+  {
     "id": "daily-20261213-763a340d50",
     "topic": "地理",
     "title": "鼠兔本世纪可能会从落基山国家公园消失",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-38002573f8.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-38002573f8.mp3"
-    }
-  },
-  {
-    "id": "daily-20261210-577ed82d15",
-    "topic": "地理",
-    "title": "Toba 超级火山部分区域有再次喷发潜力",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86131",
-    "date": "2026-12-10",
-    "publishedDate": "2026-12-10",
-    "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Solidot 奇客科学的最新分享，Toba 超级火山部分区域有再次喷发潜力。大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-577ed82d15.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-577ed82d15.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-6321bf4050",
-    "topic": "地理",
-    "title": "科学家发现 1800 年代的鱼仍在美国河流中游动",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Plants & Animals的最新分享，科学家发现 1800 年代的鱼仍在美国河流中游动。科学家发现，在蒙大拿州密苏里河中游泳的蓝吸盘可以活 130 多年，是北美最长寿的脊椎动物之一。值得注意的是，其中一些鱼自汽车出现以来就一直活着，但它们非凡的寿命可能掩盖了繁殖能力下降的危险。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-6321bf4050.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-6321bf4050.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261214-8221e6c908",
+    "topic": "生物",
+    "title": "呕吐物化石揭示了侏罗纪海怪的秘密生活",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "short",
+    "durationSec": 61,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“呕吐物化石揭示了侏罗纪海怪的秘密生活”的新进展。具体是怎么回事呢？原来，呕吐物化石显示，蛇颈龙很可能在深水中捕猎，然后游到海岸附近，排出难以消化的食物残渣。这一发现让我们得以一睹这些史前海洋爬行动物的秘密生活。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-8221e6c908.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-8221e6c908.mp3"
+    }
+  },
+  {
+    "id": "daily-20261214-df7fcfe016",
+    "topic": "生物",
+    "title": "分身青蛙揭示了不同的进化起源",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "short",
+    "durationSec": 48,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，分身青蛙揭示了不同的进化起源。夏威夷大学马诺阿生命科学学院的研究人员发现了一个新的树蛙属（密切相关物种的分类群）。这一发现揭示了进化史上一个以前未被认识的分支，并表明当不同的动物群体看起来几乎相同时，生物多样性可能会被忽视。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-df7fcfe016.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-df7fcfe016.mp3"
+    }
+  },
+  {
     "id": "daily-20261213-0eb515f8a4",
     "topic": "生物",
     "title": "鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261209-7ecf9af8a4",
-    "topic": "生物",
-    "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86108",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
+    "id": "daily-20261214-78d1992f04",
+    "topic": "大自然",
+    "title": "在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
     "lengthCategory": "short",
-    "durationSec": 56,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Solidot 奇客科学的最新分享，美国可再生能源新增发电量十倍于化石燃料和核能。据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 68,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法”的新进展。具体是怎么回事呢？原来，2026 年 1 月，一台摄像机对准南非印度洋海岸线的一片红树林地面，拍摄到一只小螃蟹侧身穿过沼泽沉积物。Cranuca inversa 是一种在红海和西印度洋海岸线发现的招潮蟹，南非科学家尚未对其进行明确记录。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-7ecf9af8a4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-7ecf9af8a4.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-78d1992f04.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-78d1992f04.mp3"
     }
   },
   {
-    "id": "daily-20261208-ddc9ccdd65",
-    "topic": "生物",
-    "title": "揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 41,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，揭开孔雀羽毛的虹彩：遗传学如何影响纳米结构。众所周知，鸟类鲜艳的色彩是羽毛本身的纳米结构造成的。但基因变化如何影响这些纳米结构的形成并产生如此绚丽的色彩呢。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261214-43e45db7ab",
+    "topic": "大自然",
+    "title": "威胁某些珊瑚礁的海洋热浪可以提前数年预测",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-14",
+    "lengthCategory": "medium",
+    "durationSec": 82,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：威胁某些珊瑚礁的海洋热浪可以提前数年预测。故事要从研究人员观察到的具体线索说起：来自釜山国立大学和韩国 IBS 气候物理中心 (ICCP) 的国际科学家团队在《自然通讯》上发表的一项研究表明，可以提前数月至数年预测威胁珊瑚礁的海洋热浪。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-ddc9ccdd65.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-ddc9ccdd65.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-43e45db7ab.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-43e45db7ab.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-04d622ccd9.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-04d622ccd9.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-c888d6718d",
-    "topic": "大自然",
-    "title": "香港首次在 12 月录得雷暴",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86124",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
-    "lengthCategory": "medium",
-    "durationSec": 76,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Solidot 奇客科学报道了一条关于“香港首次在 12 月录得雷暴”的新进展。具体是怎么回事呢？原来，香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-c888d6718d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-c888d6718d.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-14ba324c66",
-    "topic": "大自然",
-    "title": "如何发挥活屋顶的优势",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-benefits-roofs.html",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：如何发挥活屋顶的优势。故事要从研究人员观察到的具体线索说起：古代世界七大奇迹之一是活屋顶，可能建于 2,500 多年前。历史学家仍在争论巴比伦空中花园是否真实存在，但描述描述了头顶上的植物和下面阴凉芬芳的走道。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-14ba324c66.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-14ba324c66.mp3"
     }
   },
   {
