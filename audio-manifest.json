@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-15T05:25:10.456811+00:00",
+  "builtAt": "2026-12-15T16:12:23.779250+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,25 +8,24 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261215-620bad847e",
-    "daily-20261215-eab74a1c42",
-    "daily-20261215-16e96128aa",
-    "daily-20261215-4cd2acf01a",
-    "daily-20261215-e5880ad4a2",
-    "daily-20261215-44556536f3",
-    "daily-20261215-8cf6be7dde",
-    "daily-20261213-aed6a4f2b2",
-    "daily-20261211-ef44f893a6",
-    "daily-20261215-aa0a6f1e0a",
-    "daily-20261126-a9c09dec82",
-    "daily-20261212-2b0bfd993b",
-    "daily-20261209-c888d6718d",
-    "daily-20261127-96c1b34048",
-    "daily-20261210-a3b9376472",
-    "daily-20261213-0bc5b8133e",
-    "daily-20261124-10ae625b7c",
-    "daily-20261210-088f4e037a",
-    "daily-20261211-f7428314b5"
+    "daily-20261215-b3f09f4bc2",
+    "daily-20261215-a72d976dea",
+    "daily-20261215-90566a2c61",
+    "daily-20261215-b3c539a989",
+    "daily-20261208-a33b8eb2f0",
+    "daily-20261126-dc6fbeafb8",
+    "daily-20261215-bf71911d77",
+    "daily-20261208-20dd245dec",
+    "daily-20261209-0bb4777192",
+    "daily-20261215-10413ddc38",
+    "daily-20261215-0b8cdfecbc",
+    "daily-20261208-18aca3ae54",
+    "daily-20261213-be4df488f8",
+    "daily-20261204-b7820f687b",
+    "daily-20261213-dcf3fbe2b9",
+    "daily-20261203-fbe51ce5be",
+    "daily-20261208-a8c65a72fb",
+    "daily-20261211-4fa868e9d0"
   ],
   "stories": [
     {
@@ -280,6 +279,24 @@
         "male": "./audio/clips/male/daily-20261215-a72d976dea.mp3"
       },
       "updatedAt": "2026-12-15T05:24:45.452441+00:00"
+    },
+    {
+      "id": "daily-20261215-0b8cdfecbc",
+      "topic": "发明",
+      "title": "针对微软 IIS 漏洞的攻击在扩大",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86170",
+      "date": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，针对微软 IIS 漏洞的攻击在扩大。微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 49,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261215-0b8cdfecbc.mp3",
+        "male": "./audio/clips/male/daily-20261215-0b8cdfecbc.mp3"
+      },
+      "updatedAt": "2026-12-15T16:12:12.161794+00:00"
     },
     {
       "id": "daily-20261214-f921b75dc6",
@@ -2584,24 +2601,6 @@
         "male": "./audio/clips/male/daily-20261120-d52fe17139.mp3"
       },
       "updatedAt": "2026-11-20T03:41:45.591885+00:00"
-    },
-    {
-      "id": "daily-20261120-807000b746",
-      "topic": "发明",
-      "title": "Vint Cerf 谈 TCP/IP 为何从未申请专利",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85944",
-      "date": "2026-11-20",
-      "publishedDate": "2026-11-20",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Vint Cerf 谈 TCP/IP 为何从未申请专利。故事要从研究人员观察到的具体线索说起：现年 83 岁的 Vint Cerf 因在 1970 年代与 Bob Kahn 合作设计了 TCP/IP 协议而被誉为互联网之父，他在今年早些时候卸任 Google 首席互联网布道官一职，但并没停止工作，他正参与创办名为 Tolero 的公司，为星际 互联网构建软件。他接受采访时开玩笑的说，光速太慢了。Vint Cerf 谈论了当年设计 TCP/IP 协议时为什么没有为其申请专利。他说，1970 年代初在开发 TCP/IP 项目时，曾反复思考几个问题：是否应该为它申请专利。是否应该设置其它限制。是否应该将其作为一项需要获得许可才能使用的技术。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
-      "durationSec": 117,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261120-807000b746.mp3",
-        "male": "./audio/clips/male/daily-20261120-807000b746.mp3"
-      },
-      "updatedAt": "2026-11-20T17:07:38.736719+00:00"
     }
   ],
   "verifiedClipCount": 286
