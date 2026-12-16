@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261216-a59cc1eebc",
+    "topic": "金融",
+    "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86185",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "medium",
+    "durationSec": 94,
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元”的新进展。具体是怎么回事呢？原来，2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交易所币安在今年 10 月被盗走 63.6 亿美元——其中半数被追回。朝鲜黑客盗取的加密货币份额一直在稳步上升：从 2020 年的 7% 增长至 2025 年的 63%，今年进一步达到了 83%。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-a59cc1eebc.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-a59cc1eebc.mp3"
+    }
+  },
+  {
     "id": "daily-20261213-41b5248342",
     "topic": "金融",
     "title": "科学家破解了拯救生命的抗癌药物的大自然秘密配方",
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-56d3ee5814.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-56d3ee5814.mp3"
-    }
-  },
-  {
-    "id": "daily-20261203-67b41f5db7",
-    "topic": "金融",
-    "title": "玩家在 Steam 上减少原价购买游戏",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86058",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "short",
-    "durationSec": 52,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，玩家在 Steam 上减少原价购买游戏。对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-67b41f5db7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-67b41f5db7.mp3"
     }
   },
   {
@@ -971,6 +971,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261216-5caf097736",
+    "topic": "发明",
+    "title": "尼安德特人曾用赭石处理兽皮",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86186",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 50,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，尼安德特人曾用赭石处理兽皮。考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-5caf097736.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-5caf097736.mp3"
+    }
+  },
+  {
     "id": "daily-20261215-0b8cdfecbc",
     "topic": "发明",
     "title": "针对微软 IIS 漏洞的攻击在扩大",
@@ -1080,22 +1096,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-a901dec419.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-a901dec419.mp3"
-    }
-  },
-  {
-    "id": "daily-20261130-8e8f08a153",
-    "topic": "发明",
-    "title": "微软将弃用其 Telnet 应用",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86028",
-    "date": "2026-11-30",
-    "publishedDate": "2026-11-30",
-    "lengthCategory": "short",
-    "durationSec": 37,
-    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，微软将弃用其 Telnet 应用。微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261130-8e8f08a153.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261130-8e8f08a153.mp3"
     }
   },
   {

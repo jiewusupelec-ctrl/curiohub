@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T09:57:31.355770+00:00",
+  "builtAt": "2026-12-16T19:01:36.607010+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,23 +8,22 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261216-7d17032869",
-    "daily-20261127-96c1b34048",
-    "daily-20261216-ece8358e9f",
-    "daily-20261214-3b4957163c",
-    "daily-20261209-1d160a6bac",
-    "daily-20261214-7e71d37c02",
-    "daily-20261212-4d60be4de7",
-    "daily-20261211-ef44f893a6",
-    "daily-20261216-d5e370baf8",
-    "daily-20261126-a9c09dec82",
-    "daily-20261216-152bf75898",
-    "daily-20261212-8c1e46d648",
-    "daily-20261201-4893106bbd",
-    "daily-20261211-e039efa3e3",
-    "daily-20261202-fe543ece2f",
-    "daily-20261201-a16b819862",
-    "daily-20261215-8cf6be7dde"
+    "daily-20261211-123be7eb6a",
+    "daily-20261215-90566a2c61",
+    "daily-20261211-457ce07236",
+    "daily-20261208-a33b8eb2f0",
+    "daily-20261211-a828fe881e",
+    "daily-20261212-92e204dc86",
+    "daily-20261203-447470f544",
+    "daily-20261216-a59cc1eebc",
+    "daily-20261215-10413ddc38",
+    "daily-20261216-5caf097736",
+    "daily-20261214-df7fcfe016",
+    "daily-20261211-04d622ccd9",
+    "daily-20261124-e75a87b1c5",
+    "daily-20261215-4cd2acf01a",
+    "daily-20261213-0bc5b8133e",
+    "daily-20261213-6ea087800f"
   ],
   "stories": [
     {
@@ -242,6 +241,42 @@
         "male": "./audio/clips/male/daily-20261216-521a276946.mp3"
       },
       "updatedAt": "2026-12-16T03:50:01.295008+00:00"
+    },
+    {
+      "id": "daily-20261216-5caf097736",
+      "topic": "发明",
+      "title": "尼安德特人曾用赭石处理兽皮",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86186",
+      "date": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，尼安德特人曾用赭石处理兽皮。考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 50,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261216-5caf097736.mp3",
+        "male": "./audio/clips/male/daily-20261216-5caf097736.mp3"
+      },
+      "updatedAt": "2026-12-16T19:01:24.798398+00:00"
+    },
+    {
+      "id": "daily-20261216-a59cc1eebc",
+      "topic": "金融",
+      "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86185",
+      "date": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元”的新进展。具体是怎么回事呢？原来，2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交易所币安在今年 10 月被盗走 63.6 亿美元——其中半数被追回。朝鲜黑客盗取的加密货币份额一直在稳步上升：从 2020 年的 7% 增长至 2025 年的 63%，今年进一步达到了 83%。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
+      "durationSec": 94,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261216-a59cc1eebc.mp3",
+        "male": "./audio/clips/male/daily-20261216-a59cc1eebc.mp3"
+      },
+      "updatedAt": "2026-12-16T19:01:24.799218+00:00"
     },
     {
       "id": "daily-20261215-bf71911d77",
@@ -2368,24 +2403,6 @@
       "updatedAt": "2026-12-01T11:08:36.018173+00:00"
     },
     {
-      "id": "daily-20261130-8e976f85e0",
-      "topic": "金融",
-      "title": "加纳金融系统在遭网络攻击后限制取款",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86031",
-      "date": "2026-11-30",
-      "publishedDate": "2026-11-30",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据Solidot 奇客科学的最新分享，加纳金融系统在遭网络攻击后限制取款。在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261130-8e976f85e0.mp3",
-        "male": "./audio/clips/male/daily-20261130-8e976f85e0.mp3"
-      },
-      "updatedAt": "2026-11-30T21:33:44.299959+00:00"
-    },
-    {
       "id": "daily-20261130-8e8f08a153",
       "topic": "发明",
       "title": "微软将弃用其 Telnet 应用",
@@ -2582,24 +2599,6 @@
         "male": "./audio/clips/male/daily-20261121-13c3774efe.mp3"
       },
       "updatedAt": "2026-11-21T16:16:39.418262+00:00"
-    },
-    {
-      "id": "daily-20261120-d52fe17139",
-      "topic": "发明",
-      "title": "全球专利申请量创新高",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85933",
-      "date": "2026-11-20",
-      "publishedDate": "2026-11-20",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，全球专利申请量创新高。世界知识产权组织公布的年度《世界知识产权指标》（WIPI）报告显示，2025 年全球专利申请量 394 万件，同比增长 6%，创近十年来最快增速。这可能与利用 AI 加快专利申请相关。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 45,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261120-d52fe17139.mp3",
-        "male": "./audio/clips/male/daily-20261120-d52fe17139.mp3"
-      },
-      "updatedAt": "2026-11-20T03:41:45.591885+00:00"
     }
   ],
   "verifiedClipCount": 286
