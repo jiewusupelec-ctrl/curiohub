@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261216-63a6190542",
+    "topic": "科学",
+    "title": "当海龟吃草休息时，海草草甸会反弹",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 36,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，当海龟吃草休息时，海草草甸会反弹。埃迪斯科文大学 (ECU) 的最新研究表明，当海龟不再吃草时，海草草甸具有显着的恢复潜力。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-63a6190542.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-63a6190542.mp3"
+    }
+  },
+  {
+    "id": "daily-20261216-ece8358e9f",
+    "topic": "科学",
+    "title": "这位青少年测量了月经垫中潜在有害的化学物质",
+    "source": "Science News Explores",
+    "url": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 55,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Science News Explores报道了一条关于“这位青少年测量了月经垫中潜在有害的化学物质”的新进展。具体是怎么回事呢？原来，她的实验显示，药店品牌的卫生巾比有机卫生巾含有更多干扰激素的邻苯二甲酸盐。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-ece8358e9f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-ece8358e9f.mp3"
+    }
+  },
+  {
     "id": "daily-20261215-4cd2acf01a",
     "topic": "科学",
     "title": "科学家挑战百年概念后化学教科书可能需要重写",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261212-e20766668e",
-    "topic": "科学",
-    "title": "发现科学未知但渔民熟悉的鲨鱼",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "medium",
-    "durationSec": 94,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：发现科学未知但渔民熟悉的鲨鱼。故事要从研究人员观察到的具体线索说起：创始人简介：Mongabay 创始人 Rhett Ayers Butler 分享分析、观点和故事摘要的临时系列。斯里兰卡的一位渔民曾经向大卫·艾伯特保证，如果他第二天早上回来，就会有一条特别的鲨鱼在等着他。来自美国加利福尼亚州的海洋生物学家埃伯特向渔民展示了。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "id": "daily-20261216-5b27956bf3",
+    "topic": "航天",
+    "title": "欧空局为未来航天做出“历史性决定”",
+    "source": "Spaceflight News · SpacePolicyOnline.com",
+    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 57,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Spaceflight News · SpacePolicyOnline.com报道了一条关于“欧空局为未来航天做出“历史性决定””的新进展。具体是怎么回事呢？原来，欧洲航天局 23 个成员国今天同意发展自己的能力，将宇航员送入太空并进行其他人类和机器人太空飞行，这是一项“历史性决定”。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-e20766668e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-e20766668e.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-83fb9c88b5",
-    "topic": "科学",
-    "title": "寒冷的天气有助于缓解忧郁症",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86147",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "medium",
-    "durationSec": 85,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，Solidot 奇客科学报道了一条关于“寒冷的天气有助于缓解忧郁症”的新进展。具体是怎么回事呢？原来，最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-83fb9c88b5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-83fb9c88b5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-5b27956bf3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-5b27956bf3.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261204-11cb51e6d9",
-    "topic": "航天",
-    "title": "宇航员安装 IROSA",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "lengthCategory": "short",
-    "durationSec": 53,
-    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“宇航员安装 IROSA”的新进展。具体是怎么回事呢？原来，2026 年，另外部署了两个国际空间站滚出式太阳能电池阵列 (IROSA)，将研究和运营所需的电力增加了 160 千瓦以上。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "id": "daily-20261216-521a276946",
+    "topic": "太空",
+    "title": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "medium",
+    "durationSec": 90,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自NASA Earth Observatory的一篇特别报道：帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇。故事要从研究人员观察到的具体线索说起：描述 美国宇航局的欧罗巴快艇于 2026 年 12 月 3 日飞越地球后被发现，当时该航天器利用我们家乡行星的重力来改变其轨道并增加前往木星系统的速度。这一系列航天器观测是在晶圆级相机重力辅助下约 36 小时拍摄的 ]]>。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-11cb51e6d9.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-11cb51e6d9.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-521a276946.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-521a276946.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261205-a2084434e4",
-    "topic": "太空",
-    "title": "天问二号完成首次小行星采样",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86087",
-    "date": "2026-12-05",
-    "publishedDate": "2026-12-05",
+    "id": "daily-20261216-d7b10f9c59",
+    "topic": "AI",
+    "title": "人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
     "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据Solidot 奇客科学的最新分享，天问二号完成首次小行星采样。国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 69,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，TechXplore AI报道了一条关于“人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案”的新进展。具体是怎么回事呢？原来，填补我们对宇宙知识的空白——从宇宙的起源到将宇宙分开的神秘暗能量——不仅需要技术知识和数据，还需要创造力和创新思维。这是人工智能可以提供的东西，还是它受到训练数据的限制而无法根据对宇宙的新观察提出新的物理学。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261205-a2084434e4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261205-a2084434e4.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-d7b10f9c59.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-d7b10f9c59.mp3"
+    }
+  },
+  {
+    "id": "daily-20261216-3b690f2d4b",
+    "topic": "AI",
+    "title": "韩国全民 AI 服务启用第一天故障频发",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86175",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 48,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，韩国全民 AI 服务启用第一天故障频发。韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-3b690f2d4b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-3b690f2d4b.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-3639eb20f4.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-3639eb20f4.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-fee14b441f",
-    "topic": "AI",
-    "title": "从数据中心到棒球场，人工智能从轨道上发现施工情况并预测其何时完工",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "medium",
-    "durationSec": 93,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：从数据中心到棒球场，人工智能从轨道上发现施工情况并预测其何时完工。故事要从研究人员观察到的具体线索说起：大约有 17,000 颗卫星绕地球运行，足以生成整个地球的持续图像流。那些原本可能被忽视的变化，例如在发展中国家建立大型数据中心或雨林因非法采伐而逐渐消失，可以通过环绕全球的摄像机检测到。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-fee14b441f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-fee14b441f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-92e204dc86",
-    "topic": "AI",
-    "title": "人工智能在创意写作方面击败了人类，但有一个令人惊讶的弱点",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能在创意写作方面击败了人类，但有一个令人惊讶的弱点”的新进展。具体是怎么回事呢？原来，科学家发现，人类和人工智能为创造性任务带来了令人惊讶的互补优势，人工智能增强了想象力，而人类则保留了多样性。他们共同努力，实现了创造力和原创性的平衡，这是任何一方单独都无法比拟的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-92e204dc86.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-92e204dc86.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261216-c0c63f2ec6",
+    "topic": "地理",
+    "title": "机器学习模型揭秘云的微观物理",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "medium",
+    "durationSec": 91,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：机器学习模型揭秘云的微观物理。故事要从研究人员观察到的具体线索说起：云层深处的景象就像是拥挤的地铁站。微小的液滴像乘客一样互相推挤，被上升气流推挤，被湍流拉扯，被其他液滴猛烈撞击。这些混乱的微观过程导致降雨，并且它们也造成了地球系统模型中一些最大的不确定性来源。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-c0c63f2ec6.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-c0c63f2ec6.mp3"
+    }
+  },
+  {
+    "id": "daily-20261216-d5e370baf8",
+    "topic": "地理",
+    "title": "地球上最古老的晶体正在改写我们星球的起源故事",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，ScienceDaily Earth & Climate报道了一条关于“地球上最古老的晶体正在改写我们星球的起源故事”的新进展。具体是怎么回事呢？原来，来自西澳大利亚的古代晶体揭示了令人信服的证据，表明地球可能在 40 亿多年前就已经形成了大陆并循环利用了地壳。这一发现挑战了关于这颗年轻行星的长期理论，并表明宜居环境在地球历史的早期就出现了。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-d5e370baf8.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-d5e370baf8.mp3"
+    }
+  },
+  {
     "id": "daily-20261215-aa0a6f1e0a",
     "topic": "地理",
     "title": "马加迪湖的多种色调",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-709ee0db87.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-709ee0db87.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-6448501698",
-    "topic": "地理",
-    "title": "双旋风，相反旋转",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 50,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，NASA Earth Observatory报道了一条关于“双旋风，相反旋转”的新进展。具体是怎么回事呢？原来，热带气旋卡尼和伯特兰被赤道隔开，在印度洋上空旋转，形成近乎镜像的图像。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-6448501698.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-6448501698.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-5b1f67bb51",
-    "topic": "地理",
-    "title": "瑞士湖泥帮助揭示 27 亿年前微生物生命的迹象",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 37,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，瑞士湖泥帮助揭示 27 亿年前微生物生命的迹象。数十亿年前，海洋中的氧气含量非常少。那么，生活在其中的微生物是如何呼吸的呢。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-5b1f67bb51.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-5b1f67bb51.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261216-78760fa9c9",
+    "topic": "生物",
+    "title": "在树木出现之前，一只咖啡桌大小的蝎子就在地球上漫游",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "medium",
+    "durationSec": 75,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“在树木出现之前，一只咖啡桌大小的蝎子就在地球上漫游”的新进展。具体是怎么回事呢？原来，科学家们证实，一米长的史前掠食者是迄今为止已知存在的最大的蝎子，解开了持续 150 多年的化石之谜。这种巨大的生物生活在 4.15 亿年前，甚至在树木进化之前。化石证据表明它可能在水和陆地之间移动。它的巨大尺寸挑战了长期以来关于史前生物为何成为巨人的假设。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-78760fa9c9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-78760fa9c9.mp3"
+    }
+  },
+  {
+    "id": "daily-20261216-152bf75898",
+    "topic": "生物",
+    "title": "研究揭示气温升高如何影响男性生育能力",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "short",
+    "durationSec": 59,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Phys.org Biology报道了一条关于“研究揭示气温升高如何影响男性生育能力”的新进展。具体是怎么回事呢？原来，新的研究表明，男性和女性生殖系统对气温升高的反应不同——女性能够更好地保护自己的DNA，而男性更容易受到与高温相关的基因损伤。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-152bf75898.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-152bf75898.mp3"
+    }
+  },
+  {
     "id": "daily-20261215-b3f09f4bc2",
     "topic": "生物",
     "title": "性能优于铜的微小电线可能会彻底改变计算机芯片",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261212-2b0bfd993b",
-    "topic": "生物",
-    "title": "个体发挥作用：动物行为如何塑造自然",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 39,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，个体发挥作用：动物行为如何塑造自然。森肯伯格研究人员和瑞士鸟类研究所领导的一篇新文章展示了同一物种动物之间的个体行为差异如何影响生态过程。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261216-088d191b27",
+    "topic": "大自然",
+    "title": "狨猴像人类一样轮流交流",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
+    "lengthCategory": "medium",
+    "durationSec": 89,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：狨猴像人类一样轮流交流。故事要从研究人员观察到的具体线索说起：在巴西东部的一棵分叉的阿尔加罗巴树的裂缝中，在柔和的黎明光线下，狨猴从它们的拥挤中醒来，叽叽喳喳地说话。随着这一天的开始，猴子们会以一种听起来异常熟悉的方式来回叫唤。狨猴（Callithrix jacchus）和人类最后有一个共同的祖先。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-2b0bfd993b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-2b0bfd993b.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-088d191b27.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-088d191b27.mp3"
     }
   },
   {
-    "id": "daily-20261212-4652ccbe00",
-    "topic": "生物",
-    "title": "耗资 26 万英镑对稀有蝙蝠进行房屋翻修以保护物种",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
+    "id": "daily-20261216-7d17032869",
+    "topic": "大自然",
+    "title": "美国宇航局肯尼迪的大白鹭",
+    "source": "Spaceflight News · NASA",
+    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+    "date": "2026-12-16",
+    "publishedDate": "2026-12-16",
     "lengthCategory": "short",
-    "durationSec": 38,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据BBC Science & Environment的最新分享，耗资 26 万英镑对稀有蝙蝠进行房屋翻修以保护物种。一座石头建筑和一座旧小屋正在翻修，以便为稀有蝙蝠提供更好的家园。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 67,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Spaceflight News · NASA报道了一条关于“美国宇航局肯尼迪的大白鹭”的新进展。具体是怎么回事呢？原来，2026 年 11 月 24 日，一只大白鹭在梅里特岛野生动物保护区的湿地上空飞行。该避难所与美国宇航局位于佛罗里达州的肯尼迪航天中心接壤。大白鹭、雪鹭和苍鹭等常见涉水鸟类是 330 多种本地和候鸟中的一部分，25。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-4652ccbe00.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-4652ccbe00.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-7d17032869.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-7d17032869.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-8a24867470.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-8a24867470.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-8c1e46d648",
-    "topic": "大自然",
-    "title": "古老昆虫的合唱团让侏罗纪雨林充满歌声",
-    "source": "Science News Explores",
-    "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 39,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据Science News Explores的最新分享，古老昆虫的合唱团让侏罗纪雨林充满歌声。保存下来的翅膀上的发声结构揭示了古代昆虫的交配叫声。这使得科学家能够重新创建侏罗纪音景的一部分。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-8c1e46d648.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-8c1e46d648.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-19cea76a0a",
-    "topic": "大自然",
-    "title": "70万年前的粪便揭示了北极失落的世界",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据Mongabay Wildlife的最新分享，70万年前的粪便揭示了北极失落的世界。科学家在地松鼠 70 万年前的粪便中发现了猛犸象、古代掠食者以及 200 多种植物和其他生物的 DNA。这些化石粪便保存在加拿大的永久冻土中，揭示了数十万年前消失的北极生态系统。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-19cea76a0a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-19cea76a0a.mp3"
     }
   },
   {
