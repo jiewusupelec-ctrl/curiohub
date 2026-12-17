@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T02:45:08.998919+00:00",
+  "builtAt": "2026-12-17T15:16:14.505060+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,26 +8,22 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261208-be1f717dba",
-    "daily-20261217-ebcdcd3b24",
-    "daily-20261217-4f14de5527",
-    "daily-20261217-0e9b86d886",
-    "daily-20261213-3639eb20f4",
-    "daily-20261210-0f9040efd3",
-    "daily-20261201-b64f0e0f4a",
-    "daily-20261211-cdd52ea9b0",
-    "daily-20261207-d540a6be3b",
-    "daily-20261215-620bad847e",
-    "daily-20261217-ef14955d44",
-    "daily-20261204-b7820f687b",
-    "daily-20261215-b3c539a989",
-    "daily-20261206-0269810c04",
-    "daily-20261208-a8c65a72fb",
-    "daily-20261211-40eb74e37f",
-    "daily-20261207-4313e3354e",
-    "daily-20261204-099f2eeb11",
-    "daily-20261213-709ee0db87",
-    "daily-20261130-8e8f08a153"
+    "daily-20261217-e5b8d11592",
+    "daily-20261217-3194a670ef",
+    "daily-20261211-137c2cfeb5",
+    "daily-20261202-395bd2f74d",
+    "daily-20261217-567b94be27",
+    "daily-20261209-9bf090e5ca",
+    "daily-20261217-4709e45969",
+    "daily-20261217-f623db9266",
+    "daily-20261213-be79873367",
+    "daily-20261217-ae2ead4d76",
+    "daily-20261217-a7b5d129bc",
+    "daily-20261202-ab99fea8e4",
+    "daily-20261213-dcf3fbe2b9",
+    "daily-20261201-241faaaaaf",
+    "daily-20261216-521a276946",
+    "daily-20261214-dcd530839e"
   ],
   "stories": [
     {
@@ -119,6 +115,204 @@
         "male": "./audio/clips/male/daily-20261217-ef14955d44.mp3"
       },
       "updatedAt": "2026-12-17T02:44:51.240869+00:00"
+    },
+    {
+      "id": "daily-20261217-a7b5d129bc",
+      "topic": "大自然",
+      "title": "见树见森林的视觉语言模型",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，TechXplore AI报道了一条关于“见树见森林的视觉语言模型”的新进展。具体是怎么回事呢？原来，受人类感知的启发，密歇根工程大学开发的一种新的视觉语言模型在将图像与长而详细的说明文字进行匹配方面胜过以前的模型，而无需人类进行额外的标记。CAFT 是森林和树木跨域对齐的缩写，它通过首先识别各个部分（树木）并将它们组合成完整的场景（森林）来实现这一目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+      "durationSec": 71,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-a7b5d129bc.mp3",
+        "male": "./audio/clips/male/daily-20261217-a7b5d129bc.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:41.599445+00:00"
+    },
+    {
+      "id": "daily-20261217-efa62bc53d",
+      "topic": "生物",
+      "title": "DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸”的新进展。具体是怎么回事呢？原来，确定热带森林中的食腐鸟类吃什么可能是一项艰巨的任务。这主要是由于茂密的森林植被，这使得观察鸟类进食特别具有挑战性。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+      "durationSec": 61,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-efa62bc53d.mp3",
+        "male": "./audio/clips/male/daily-20261217-efa62bc53d.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:41.689459+00:00"
+    },
+    {
+      "id": "daily-20261217-ae2ead4d76",
+      "topic": "生物",
+      "title": "古代“阴茎蠕虫”掌握着动物生命诞生之初的遗传秘密",
+      "source": "ScienceDaily Plants & Animals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，古代“阴茎蠕虫”掌握着动物生命诞生之初的遗传秘密。基因组保存得非常完好的古代海洋蠕虫正在帮助科学家揭开 5.4 亿年前动物进化的秘密。隐藏在他们 DNA 中的一项令人惊讶的发现挑战了人们长期以来关于基因变化如何推动进化创新的信念。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 46,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-ae2ead4d76.mp3",
+        "male": "./audio/clips/male/daily-20261217-ae2ead4d76.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:42.058559+00:00"
+    },
+    {
+      "id": "daily-20261217-e5b8d11592",
+      "topic": "简单政治",
+      "title": "为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应。故事要从研究人员观察到的具体线索说起：Geoforum 最近发表的一篇论文发现，一些原住民社区对厄瓜多尔亚苏尼国家公园石油开采的接受程度取决于环境压力、未满足的需求以及根据石油项目的距离对成本和效益进行的计算分析。这些社区是投票维持该政策的社区之一。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
+      "durationSec": 92,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-e5b8d11592.mp3",
+        "male": "./audio/clips/male/daily-20261217-e5b8d11592.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:42.810946+00:00"
+    },
+    {
+      "id": "daily-20261217-f6bcb48726",
+      "topic": "地理",
+      "title": "泰拉的离别镜头",
+      "source": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据NASA Earth Observatory的最新分享，泰拉的离别镜头。NASA 卫星最后一次拍摄了密西西比河三角洲的图像，结束了近 27 年对地球陆地、海洋和大气的观测。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 35,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-f6bcb48726.mp3",
+        "male": "./audio/clips/male/daily-20261217-f6bcb48726.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:42.890032+00:00"
+    },
+    {
+      "id": "daily-20261217-6cd5aca34a",
+      "topic": "简单政治",
+      "title": "科学史上的今天（1790年）：阿兹特克太阳石，现在是墨西哥文化的现代象征，…",
+      "source": "维基百科 · 科学史上的今天",
+      "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1790年）：阿兹特克太阳石，现在是墨西哥文化的现代象征，…。阿兹特克太阳石是墨西哥城国家人类学博物馆收藏的后经典墨西加晚期雕塑，也许是墨西加最著名的雕塑作品。它直径为 3.6 米（12 英尺），厚 98 厘米（39 英寸），重 24,590 公斤（54,210 磅）。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 53,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-6cd5aca34a.mp3",
+        "male": "./audio/clips/male/daily-20261217-6cd5aca34a.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:43.837708+00:00"
+    },
+    {
+      "id": "daily-20261217-567b94be27",
+      "topic": "AI",
+      "title": "新研究显示，智能眼镜视频的人工智能分析令人不安，但仍然对用户有吸引力",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“新研究显示，智能眼镜视频的人工智能分析令人不安，但仍然对用户有吸引力”的新进展。具体是怎么回事呢？原来，随着能够捕捉用户周围环境视频的智能眼镜变得越来越复杂，它们正在与内置人工智能配对，可以分析收集到的镜头，从而得出有关佩戴者的生活方式和习惯的结论。新的研究表明，用户可能会对人工智能分析所提供的有关他们生活的洞察的准确性感到不安，但他们仍然愿意分享他们的个人数据，以换取智能眼镜可以提供的好处。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 78,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-567b94be27.mp3",
+        "male": "./audio/clips/male/daily-20261217-567b94be27.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:43.919927+00:00"
+    },
+    {
+      "id": "daily-20261217-4709e45969",
+      "topic": "金融",
+      "title": "气候损失和损害基金批准“历史性”第一笔付款",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Phys.org Earth的最新分享，气候损失和损害基金批准“历史性”第一笔付款。一家帮助脆弱国家应对气候灾难的国际基金周四宣布，已批准第一笔近 8400 万美元的付款，此举被誉为象征性的，但远远满足不了需要。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 42,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-4709e45969.mp3",
+        "male": "./audio/clips/male/daily-20261217-4709e45969.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:44.071000+00:00"
+    },
+    {
+      "id": "daily-20261217-f623db9266",
+      "topic": "地理",
+      "title": "曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-seconds-manhattan-beach-quake-soft.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向”的新进展。具体是怎么回事呢？原来，上个月末，许多洛杉矶地区的居民在吃完感恩节的剩菜时，被加利福尼亚州曼哈顿海滩附近发生的 5.0 级地震吓了一跳。最初的地震发生在 11 月 28 日上午 9 点 30 分，随后发生了 200 多次余震，其中一些震级相似。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+      "durationSec": 68,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-f623db9266.mp3",
+        "male": "./audio/clips/male/daily-20261217-f623db9266.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:45.172467+00:00"
+    },
+    {
+      "id": "daily-20261217-cf1ff16686",
+      "topic": "AI",
+      "title": "英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp",
+      "source": "TechXplore AI",
+      "url": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据TechXplore AI的最新分享，英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp。英国竞争监管机构表示，Meta 必须允许竞争对手的人工智能代理使用其消息平台 WhatsApp，因为它正在调查这家美国科技巨头是否滥用其主导地位。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 42,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-cf1ff16686.mp3",
+        "male": "./audio/clips/male/daily-20261217-cf1ff16686.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:45.512865+00:00"
+    },
+    {
+      "id": "daily-20261217-96ab414674",
+      "topic": "金融",
+      "title": "中国碳排放预计十年来首次下降",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86193",
+      "date": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，中国碳排放预计十年来首次下降。全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 46,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261217-96ab414674.mp3",
+        "male": "./audio/clips/male/daily-20261217-96ab414674.mp3"
+      },
+      "updatedAt": "2026-12-17T15:15:45.514189+00:00"
     },
     {
       "id": "daily-20261216-63a6190542",
@@ -1435,24 +1629,6 @@
       "updatedAt": "2026-12-11T01:44:33.944855+00:00"
     },
     {
-      "id": "daily-20261211-40eb74e37f",
-      "topic": "AI",
-      "title": "下一个大型减肥药已经引发了意想不到的安全问题",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“下一个大型减肥药已经引发了意想不到的安全问题”的新进展。具体是怎么回事呢？原来，瑞他鲁肽是一种实验性的下一代减肥药，尚未获得 FDA 的批准，但成千上万的人已经通过灰色市场获得了未经批准的版本。宾夕法尼亚大学的研究人员使用人工智能分析了近 15 万条 Reddit 帖子和评论，发现了与临床试验结果不同的令人惊讶的报告症状模式。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 69,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-40eb74e37f.mp3",
-        "male": "./audio/clips/male/daily-20261211-40eb74e37f.mp3"
-      },
-      "updatedAt": "2026-12-11T01:44:34.099741+00:00"
-    },
-    {
       "id": "daily-20261211-134cb1e5e0",
       "topic": "生物",
       "title": "希望是有蹄子的东西——阿拉伯大羚羊在康复之路上又迈出了一步",
@@ -1525,24 +1701,6 @@
       "updatedAt": "2026-12-11T01:44:35.657908+00:00"
     },
     {
-      "id": "daily-20261211-38002573f8",
-      "topic": "地理",
-      "title": "NASA 未来数周、数月升级天气模型",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：NASA 未来数周、数月升级天气模型。故事要从研究人员观察到的具体线索说起：今年冬天，厄尔尼诺现象出现了历史性的强烈，许多人可能会对当地的天气前景产生疑问：三周后会比平常多雨吗。今年我家的取暖费要花多少钱。美国宇航局新升级的建模系统使用卫星观测和尖端的大气-海洋模型来帮助弥合我们在天气知识方面的差距。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-      "durationSec": 93,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-38002573f8.mp3",
-        "male": "./audio/clips/male/daily-20261211-38002573f8.mp3"
-      },
-      "updatedAt": "2026-12-11T01:44:36.020340+00:00"
-    },
-    {
       "id": "daily-20261211-ef44f893a6",
       "topic": "金融",
       "title": "现代汽车排放的污染较少，但其尾气却含有令人惊讶的有毒物质",
@@ -1559,42 +1717,6 @@
         "male": "./audio/clips/male/daily-20261211-ef44f893a6.mp3"
       },
       "updatedAt": "2026-12-11T01:44:36.173438+00:00"
-    },
-    {
-      "id": "daily-20261211-04d622ccd9",
-      "topic": "大自然",
-      "title": "蜘蛛纸牌从免费应用变成订阅应用",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86138",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：蜘蛛纸牌从免费应用变成订阅应用。故事要从研究人员观察到的具体线索说起：Windowslatest 的一篇文章回顾了 Windows 操作系统曾经预装的休闲游戏蜘蛛纸牌过去三十多年的变迁。蜘蛛纸牌最早是捆绑在 Windows 3.0 中于 1990 年发布的 ，一直到 Windows 7 时代纸牌游戏一直免费且预装在操作系统中。但 Windows 8 微软决定不再预装游戏，而是通过其应用商店发布名为 Solitaire Collection 的纸牌游戏合集。它有广告，用户可通过付费移除广告。Windows 11 的纸牌游戏 Premium 版本是订阅制付费，其费用为每月 2.99 美元或每年 19.99 美元。有用户抱怨，即使付过费游戏中仍然看到广告。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-      "durationSec": 116,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-04d622ccd9.mp3",
-        "male": "./audio/clips/male/daily-20261211-04d622ccd9.mp3"
-      },
-      "updatedAt": "2026-12-11T01:44:36.173883+00:00"
-    },
-    {
-      "id": "daily-20261211-e54e8f4e28",
-      "topic": "生物",
-      "title": "X射线揭示蛋白质如何通过缓慢展开来感知光",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：X射线揭示蛋白质如何通过缓慢展开来感知光。故事要从研究人员观察到的具体线索说起：在一项国际合作中，国立台湾大学和欧洲同步辐射设施的科学家们以精细的时间步长跟踪了隐花色素（一种光敏蛋白）如何通过展开来响应光照。研究结果发表在《美国化学会杂志》上，将蛋白质的经典理论模型与高度详细的现实实验联系起来。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-      "durationSec": 94,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-e54e8f4e28.mp3",
-        "male": "./audio/clips/male/daily-20261211-e54e8f4e28.mp3"
-      },
-      "updatedAt": "2026-12-11T01:44:36.341512+00:00"
     },
     {
       "id": "daily-20261211-a828fe881e",
@@ -1723,42 +1845,6 @@
       "updatedAt": "2026-12-10T10:44:39.251710+00:00"
     },
     {
-      "id": "daily-20261210-577ed82d15",
-      "topic": "地理",
-      "title": "Toba 超级火山部分区域有再次喷发潜力",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86131",
-      "date": "2026-12-10",
-      "publishedDate": "2026-12-10",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Solidot 奇客科学的最新分享，Toba 超级火山部分区域有再次喷发潜力。大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 59,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261210-577ed82d15.mp3",
-        "male": "./audio/clips/male/daily-20261210-577ed82d15.mp3"
-      },
-      "updatedAt": "2026-12-10T10:44:58.994233+00:00"
-    },
-    {
-      "id": "daily-20261210-088f4e037a",
-      "topic": "AI",
-      "title": "Valve 更新 Steam 客户端支持后量子加密",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86128",
-      "date": "2026-12-10",
-      "publishedDate": "2026-12-10",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“Valve 更新 Steam 客户端支持后量子加密”的新进展。具体是怎么回事呢？原来，Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 77,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261210-088f4e037a.mp3",
-        "male": "./audio/clips/male/daily-20261210-088f4e037a.mp3"
-      },
-      "updatedAt": "2026-12-10T10:45:12.405072+00:00"
-    },
-    {
       "id": "daily-20261209-1d160a6bac",
       "topic": "太空",
       "title": "Roman 望远镜发布首批图像",
@@ -1775,24 +1861,6 @@
         "male": "./audio/clips/male/daily-20261209-1d160a6bac.mp3"
       },
       "updatedAt": "2026-12-09T07:02:45.642447+00:00"
-    },
-    {
-      "id": "daily-20261209-7ecf9af8a4",
-      "topic": "生物",
-      "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86108",
-      "date": "2026-12-09",
-      "publishedDate": "2026-12-09",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Solidot 奇客科学的最新分享，美国可再生能源新增发电量十倍于化石燃料和核能。据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 56,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261209-7ecf9af8a4.mp3",
-        "male": "./audio/clips/male/daily-20261209-7ecf9af8a4.mp3"
-      },
-      "updatedAt": "2026-12-09T07:03:18.742365+00:00"
     },
     {
       "id": "daily-20261209-0bb4777192",
@@ -2371,24 +2439,6 @@
       "updatedAt": "2026-12-01T11:08:33.891447+00:00"
     },
     {
-      "id": "daily-20261201-ab6a375bb9",
-      "topic": "金融",
-      "title": "朝霞让喜马拉雅山沐浴在金色之中",
-      "source": "NASA Earth Observatory",
-      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，NASA Earth Observatory报道了一条关于“朝霞让喜马拉雅山沐浴在金色之中”的新进展。具体是怎么回事呢？原来，低角度的阳光照亮了最高的山峰，而周围的山谷则陷入了阴影。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-      "durationSec": 51,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-ab6a375bb9.mp3",
-        "male": "./audio/clips/male/daily-20261201-ab6a375bb9.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:34.760541+00:00"
-    },
-    {
       "id": "daily-20261201-241faaaaaf",
       "topic": "航天",
       "title": "碳足迹超越食品标签——减排需要涉及整个供应链",
@@ -2423,24 +2473,6 @@
         "male": "./audio/clips/male/daily-20261201-696306cad3.mp3"
       },
       "updatedAt": "2026-12-01T11:08:35.227306+00:00"
-    },
-    {
-      "id": "daily-20261201-b64f0e0f4a",
-      "topic": "金融",
-      "title": "它正在为您列出清单并检查价格：人工智能假日购物",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-11-price-holiday-ai.html",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，TechXplore AI报道了一条关于“它正在为您列出清单并检查价格：人工智能假日购物”的新进展。具体是怎么回事呢？原来，从销售似乎每年都提早开始，到购物者清晨在大型商店外扎营抢购最优惠商品的愿望逐渐减弱，黑色星期五多年来发生了变化。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-      "durationSec": 58,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-b64f0e0f4a.mp3",
-        "male": "./audio/clips/male/daily-20261201-b64f0e0f4a.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:36.018173+00:00"
     },
     {
       "id": "daily-20261130-8e8f08a153",
@@ -2513,42 +2545,6 @@
         "male": "./audio/clips/male/daily-20261126-a9c09dec82.mp3"
       },
       "updatedAt": "2026-11-26T18:32:01.442865+00:00"
-    },
-    {
-      "id": "daily-20261124-91521d5372",
-      "topic": "简单政治",
-      "title": "英伟达重新任命黄仁勋为 CEO",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85969",
-      "date": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。根据Solidot 奇客科学的最新分享，英伟达重新任命黄仁勋为 CEO。仅仅过了 10 天，英伟达宣布重新任命黄仁勋为总裁兼 CEO，重返董事会。董事会主席 Harvey C. Jones 在声明中称，董事会认为黄仁勋是领导英伟达的合适人选，他的复职符合股东、员工、合作伙伴和客户的最大利益。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 50,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261124-91521d5372.mp3",
-        "male": "./audio/clips/male/daily-20261124-91521d5372.mp3"
-      },
-      "updatedAt": "2026-11-24T06:19:24.703985+00:00"
-    },
-    {
-      "id": "daily-20261124-e75a87b1c5",
-      "topic": "简单政治",
-      "title": "GrapheneOS 指责 Google 恐吓其合作伙伴",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=85968",
-      "date": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "isToday": false,
-      "lengthCategory": "long",
-      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：GrapheneOS 指责 Google 恐吓其合作伙伴。故事要从研究人员观察到的具体线索说起：Android 安全加固发行版项目 GrapheneOS 指责 Google 恐吓其合作伙伴。摩托罗拉最近与 GrapheneOS 合作推出了首款支持 GrapheneOS 的高端智能手机 Signature 27。GrapheneOS 通过其社交媒体账号指责 Google 向 Android 手机厂商施压，手机厂商因与其合作而受到质询，甚至还遭到了撤销 Google 应用授权的威胁。GrapheneOS 认为 Google 正针对其采取阻挠行动，且打压态势可能会进一步升级。GrapheneOS 认为，Google 的部分行为已触犯美国刑法，其违反反垄断的行为可能导致相关个人面临入狱。该项目希望与美国司法部进行沟通，指出此前针对 Google 的反垄断诉讼未触及该公司最严重的违规行为。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-      "durationSec": 128,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261124-e75a87b1c5.mp3",
-        "male": "./audio/clips/male/daily-20261124-e75a87b1c5.mp3"
-      },
-      "updatedAt": "2026-11-24T06:19:29.911429+00:00"
     },
     {
       "id": "daily-20261123-0ac3b8d6d8",

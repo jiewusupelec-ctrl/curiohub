@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261217-567b94be27",
+    "topic": "AI",
+    "title": "新研究显示，智能眼镜视频的人工智能分析令人不安，但仍然对用户有吸引力",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "medium",
+    "durationSec": 78,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，TechXplore AI报道了一条关于“新研究显示，智能眼镜视频的人工智能分析令人不安，但仍然对用户有吸引力”的新进展。具体是怎么回事呢？原来，随着能够捕捉用户周围环境视频的智能眼镜变得越来越复杂，它们正在与内置人工智能配对，可以分析收集到的镜头，从而得出有关佩戴者的生活方式和习惯的结论。新的研究表明，用户可能会对人工智能分析所提供的有关他们生活的洞察的准确性感到不安，但他们仍然愿意分享他们的个人数据，以换取智能眼镜可以提供的好处。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-567b94be27.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-567b94be27.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-cf1ff16686",
+    "topic": "AI",
+    "title": "英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 42,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据TechXplore AI的最新分享，英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp。英国竞争监管机构表示，Meta 必须允许竞争对手的人工智能代理使用其消息平台 WhatsApp，因为它正在调查这家美国科技巨头是否滥用其主导地位。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-cf1ff16686.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-cf1ff16686.mp3"
+    }
+  },
+  {
     "id": "daily-20261216-d7b10f9c59",
     "topic": "AI",
     "title": "人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-7e71d37c02.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-7e71d37c02.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-63da6e093c",
-    "topic": "AI",
-    "title": "在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-openai-ai.html",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "medium",
-    "durationSec": 88,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：在呼吁减缓人工智能竞赛的呼声日益高涨之际，OpenAI 推出了新模型。故事要从研究人员观察到的具体线索说起：ChatGPT 制造商 OpenAI 周五发布了一种新模型，该公司表示，在许多类型的任务上效率更高，同时也优先考虑安全性，因为该行业放慢开发速度的压力越来越大。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-63da6e093c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-63da6e093c.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-3639eb20f4",
-    "topic": "AI",
-    "title": "德州拟建数据中心项目大部分未找到客户",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86153",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，德州拟建数据中心项目大部分未找到客户。德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-3639eb20f4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-3639eb20f4.mp3"
     }
   },
   {
@@ -715,6 +715,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261217-4709e45969",
+    "topic": "金融",
+    "title": "气候损失和损害基金批准“历史性”第一笔付款",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 42,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Phys.org Earth的最新分享，气候损失和损害基金批准“历史性”第一笔付款。一家帮助脆弱国家应对气候灾难的国际基金周四宣布，已批准第一笔近 8400 万美元的付款，此举被誉为象征性的，但远远满足不了需要。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-4709e45969.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-4709e45969.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-96ab414674",
+    "topic": "金融",
+    "title": "中国碳排放预计十年来首次下降",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86193",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，中国碳排放预计十年来首次下降。全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-96ab414674.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-96ab414674.mp3"
+    }
+  },
+  {
     "id": "daily-20261216-a59cc1eebc",
     "topic": "金融",
     "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
@@ -811,35 +843,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261204-099f2eeb11",
-    "topic": "金融",
-    "title": "拯救猎豹需要转变保护思维和继任计划（分析）",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
+    "id": "daily-20261217-f6bcb48726",
+    "topic": "地理",
+    "title": "泰拉的离别镜头",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
     "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Mongabay Wildlife的最新分享，拯救猎豹需要转变保护思维和继任计划（分析）。2025 年 3 月，42 岁的 Vincent van der Merwe 去世，我失去了一位同事，他的愿景改变了我的职业生涯。我加入了他，因为我相信他了解如何通过共同管理孤立的种群并为它们的后代找到合适的居住地来恢复猎豹数量。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 35,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据NASA Earth Observatory的最新分享，泰拉的离别镜头。NASA 卫星最后一次拍摄了密西西比河三角洲的图像，结束了近 27 年对地球陆地、海洋和大气的观测。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-099f2eeb11.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-099f2eeb11.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-f6bcb48726.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-f6bcb48726.mp3"
     }
   },
   {
-    "id": "daily-20261203-56d3ee5814",
-    "topic": "金融",
-    "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86062",
-    "date": "2026-12-03",
-    "publishedDate": "2026-12-03",
-    "lengthCategory": "long",
-    "durationSec": 139,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：币安律师通过小额比特币支付向黑客递交法庭命令。故事要从研究人员观察到的具体线索说起：币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持有任何比特币；其余 1,322 个地址仍有余额。黑客盗取的比特币仍有 18,270 枚 BTC 未动用，价值约 11 亿美元。币安律师向每个地址转发了 294-546 satoshi（比特币最小单位），价值约为 18-33 美分。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "id": "daily-20261217-f623db9266",
+    "topic": "地理",
+    "title": "曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-seconds-manhattan-beach-quake-soft.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 68,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向”的新进展。具体是怎么回事呢？原来，上个月末，许多洛杉矶地区的居民在吃完感恩节的剩菜时，被加利福尼亚州曼哈顿海滩附近发生的 5.0 级地震吓了一跳。最初的地震发生在 11 月 28 日上午 9 点 30 分，随后发生了 200 多次余震，其中一些震级相似。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261203-56d3ee5814.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261203-56d3ee5814.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-f623db9266.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-f623db9266.mp3"
     }
   },
   {
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-e7d81818df.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-e7d81818df.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-763a340d50",
-    "topic": "地理",
-    "title": "鼠兔本世纪可能会从落基山国家公园消失",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 52,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Phys.org Biology的最新分享，鼠兔本世纪可能会从落基山国家公园消失。在科罗拉多落基山脉的高处，一群美国鼠兔的衰老速度似乎比美国人口的衰老速度还要快。在科罗拉多州博尔德县尼沃特岭的一项长期研究中，从 1981 年到 2020 年的短短 40 年里，幼年鼠兔与成年鼠兔的比例从近 3 比 1 下降到不到 1 比 2。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-763a340d50.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-763a340d50.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-709ee0db87",
-    "topic": "地理",
-    "title": "科学家在校园建筑中建造一条河流来研究水道如何演变",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“科学家在校园建筑中建造一条河流来研究水道如何演变”的新进展。具体是怎么回事呢？原来，在杜兰大学布莱西大厅的一个实验室里，水在搅拌并溢出室内河岸。计算机控制系统模拟洪水，精密测绘仪器测量河流蜿蜒穿过沙池时水流的流动情况。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-709ee0db87.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-709ee0db87.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261217-efa62bc53d",
+    "topic": "生物",
+    "title": "DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 61,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸”的新进展。具体是怎么回事呢？原来，确定热带森林中的食腐鸟类吃什么可能是一项艰巨的任务。这主要是由于茂密的森林植被，这使得观察鸟类进食特别具有挑战性。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-efa62bc53d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-efa62bc53d.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-ae2ead4d76",
+    "topic": "生物",
+    "title": "古代“阴茎蠕虫”掌握着动物生命诞生之初的遗传秘密",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，古代“阴茎蠕虫”掌握着动物生命诞生之初的遗传秘密。基因组保存得非常完好的古代海洋蠕虫正在帮助科学家揭开 5.4 亿年前动物进化的秘密。隐藏在他们 DNA 中的一项令人惊讶的发现挑战了人们长期以来关于基因变化如何推动进化创新的信念。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-ae2ead4d76.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-ae2ead4d76.mp3"
+    }
+  },
+  {
     "id": "daily-20261216-78760fa9c9",
     "topic": "生物",
     "title": "在树木出现之前，一只咖啡桌大小的蝎子就在地球上漫游",
@@ -1195,38 +1227,6 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261213-0eb515f8a4",
-    "topic": "生物",
-    "title": "鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，鲨鱼安装的摄像机揭示了世界上最大的鱼类的秘密生活。鲨鱼安装的摄像机显示，鲸鲨是令人惊讶的多才多艺的捕食者，它们在以前被研究人员忽视的深处随意吃零食。它们多样化的进食策略或许可以解释世界上最大的鱼类如何在食物匮乏的海洋中繁衍生息。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-0eb515f8a4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-0eb515f8a4.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-93305107af",
-    "topic": "生物",
-    "title": "研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“研究表明，主要的淡水鱼谱系是在非鸟类恐龙灭绝附近出现的”的新进展。具体是怎么回事呢？原来，尽管河流和湖泊只占地球水生生态系统的一小部分，但它们却拥有种类繁多的鱼类。追溯淡水鱼的进化可能有助于揭示当今河流和湖泊中物种丰富的因素。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-93305107af.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-93305107af.mp3"
-    }
-  },
-  {
     "id": "daily-20261217-ef14955d44",
     "topic": "大自然",
     "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
@@ -1240,6 +1240,22 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-ef14955d44.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-ef14955d44.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-a7b5d129bc",
+    "topic": "大自然",
+    "title": "见树见森林的视觉语言模型",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "medium",
+    "durationSec": 71,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，TechXplore AI报道了一条关于“见树见森林的视觉语言模型”的新进展。具体是怎么回事呢？原来，受人类感知的启发，密歇根工程大学开发的一种新的视觉语言模型在将图像与长而详细的说明文字进行匹配方面胜过以前的模型，而无需人类进行额外的标记。CAFT 是森林和树木跨域对齐的缩写，它通过首先识别各个部分（树木）并将它们组合成完整的场景（森林）来实现这一目标。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-a7b5d129bc.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-a7b5d129bc.mp3"
     }
   },
   {
@@ -1339,19 +1355,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261213-be4df488f8",
-    "topic": "大自然",
-    "title": "印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态",
+    "id": "daily-20261217-e5b8d11592",
+    "topic": "简单政治",
+    "title": "为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应",
     "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，印度尼西亚救援中心将开设新的邦加懒猴设施，敦促审查“可能灭绝”状态。印度尼西亚邦加岛的一个野生动物救援中心正在为一种罕见的有毒灵长类动物开设专门的康复设施，研究表明该物种尽管被列为可能灭绝的物种，但仍然可以在野外生存。阿洛比野生动物救援中心已经救出了数十只据称可能是邦加懒猴的动物 (Nycticebus。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "medium",
+    "durationSec": 92,
+    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应。故事要从研究人员观察到的具体线索说起：Geoforum 最近发表的一篇论文发现，一些原住民社区对厄瓜多尔亚苏尼国家公园石油开采的接受程度取决于环境压力、未满足的需求以及根据石油项目的距离对成本和效益进行的计算分析。这些社区是投票维持该政策的社区之一。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-be4df488f8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-be4df488f8.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-e5b8d11592.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-e5b8d11592.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-6cd5aca34a",
+    "topic": "简单政治",
+    "title": "科学史上的今天（1790年）：阿兹特克太阳石，现在是墨西哥文化的现代象征，…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 53,
+    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1790年）：阿兹特克太阳石，现在是墨西哥文化的现代象征，…。阿兹特克太阳石是墨西哥城国家人类学博物馆收藏的后经典墨西加晚期雕塑，也许是墨西加最著名的雕塑作品。它直径为 3.6 米（12 英尺），厚 98 厘米（39 英寸），重 24,590 公斤（54,210 磅）。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-6cd5aca34a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-6cd5aca34a.mp3"
     }
   },
   {
@@ -1448,38 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-c87da565e9.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-c87da565e9.mp3"
-    }
-  },
-  {
-    "id": "daily-20261202-ab99fea8e4",
-    "topic": "简单政治",
-    "title": "新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-eu-environmental-footprint-hotel.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，Phys.org Earth报道了一条关于“新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录”的新进展。具体是怎么回事呢？原来，根据萨里大学和 Therme Group 的同行评审研究，欧盟委员会针对酒店住宿服务提出的产品环境足迹类别规则可适用于酒店已经保存的记录，并且在整个行业中都是可行的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261202-ab99fea8e4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261202-ab99fea8e4.mp3"
-    }
-  },
-  {
-    "id": "daily-20261201-4893106bbd",
-    "topic": "简单政治",
-    "title": "新拨款支持南部非洲六个主要保护区的当地管理",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
-    "date": "2026-12-01",
-    "publishedDate": "2026-12-01",
-    "lengthCategory": "short",
-    "durationSec": 70,
-    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，Mongabay Wildlife报道了一条关于“新拨款支持南部非洲六个主要保护区的当地管理”的新进展。具体是怎么回事呢？原来，和平公园基金会是一家致力于保护南部非洲自然保护区的非营利组织，已获得 2920 万美元的赠款，用于加强该地区六个重要保护区的当地管理。这笔资金来自美国罗伯·沃尔顿基金会（Rob Walton Foundation）——由沃尔玛前董事长、美国零售商创始人的儿子建立——。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261201-4893106bbd.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261201-4893106bbd.mp3"
     }
   }
 ];
