@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261217-ebcdcd3b24",
+    "topic": "科学",
+    "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86183",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，为追赶 AI 竞争对手 Meta 大规模拆书扫描。根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-ebcdcd3b24.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-ebcdcd3b24.mp3"
+    }
+  },
+  {
+    "id": "daily-20261217-3194a670ef",
+    "topic": "科学",
+    "title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86179",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "long",
+    "durationSec": 130,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：趋势科技成为正在进行的 IIS 漏洞攻击的受害者。故事要从研究人员观察到的具体线索说起：安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始利用自动化工具攻击未及时打上补丁的 IIS 服务器。而安全公司趋势科技的 IIS 服务器在这一波攻击中遭到入侵，导致用户信息泄露。趋势科技日本公司周二发表声明，一台面向日本市场的资源服务器遭到入侵，逾 5 万项资产可能受到影响。泄露的数据涉及公司的合作伙伴门户，具体包括姓名、公司名称、电子邮件地址、用户名以及合作伙伴门户的登录密码。合作伙伴门户旨在为业务合作伙伴提供销售工具、培训资源、许可信息以及潜在客户开发活动等。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-3194a670ef.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-3194a670ef.mp3"
+    }
+  },
+  {
     "id": "daily-20261216-63a6190542",
     "topic": "科学",
     "title": "当海龟吃草休息时，海草草甸会反弹",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261213-615ebd96df",
-    "topic": "科学",
-    "title": "五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
+    "id": "daily-20261217-4f14de5527",
+    "topic": "航天",
+    "title": "美国卫星市场面临发射危机",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86184",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
     "lengthCategory": "short",
-    "durationSec": 69,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Matter & Energy报道了一条关于“五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密”的新进展。具体是怎么回事呢？原来，物理学家发现了迄今为止最有力的证据，证明极其罕见的希格斯玻色子衰变可能有助于解开基本粒子如何获得质量的秘密。这些发现强化了粒子物理学的标准模型，并使科学家们更接近证实长期寻求的预测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "durationSec": 45,
+    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据Solidot 奇客科学的最新分享，美国卫星市场面临发射危机。发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-615ebd96df.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-615ebd96df.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-dcf3fbe2b9",
-    "topic": "科学",
-    "title": "新型塑料利用原子混沌来阻挡热量而不牺牲强度",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据ScienceDaily Matter & Energy的最新分享，新型塑料利用原子混沌来阻挡热量而不牺牲强度。研究人员发现了一种通过破坏原子水平的振动来减缓塑料中热量运动的方法，从而在不牺牲所需机械性能的情况下创造出阻燃材料。这一突破可能会导致从宇航服到节能住宅等各种产品的先进隔热技术。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-dcf3fbe2b9.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-dcf3fbe2b9.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-4f14de5527.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-4f14de5527.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261206-0269810c04",
-    "topic": "航天",
-    "title": "阿耳忒弥斯三号船员检查猎户座",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
-    "date": "2026-12-06",
-    "publishedDate": "2026-12-06",
+    "id": "daily-20261217-0e9b86d886",
+    "topic": "太空",
+    "title": "《Squadron 42》将于 6 月 30 日发售",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86188",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
     "lengthCategory": "short",
-    "durationSec": 56,
-    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“阿耳忒弥斯三号船员检查猎户座”的新进展。具体是怎么回事呢？原来，2026 年 11 月 17 日星期二，阿耳忒弥斯 III 号机组人员在参观位于佛罗里达州的 NASA 肯尼迪航天中心时，透过猎户座飞船的窗板微笑。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "durationSec": 44,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据Solidot 奇客科学的最新分享，《Squadron 42》将于 6 月 30 日发售。《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261206-0269810c04.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261206-0269810c04.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-0e9b86d886.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-0e9b86d886.mp3"
     }
   },
   {
@@ -440,22 +456,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-1d160a6bac.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-1d160a6bac.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-a8c65a72fb",
-    "topic": "太空",
-    "title": "美国宇航局罗马太空望远镜首张图像揭晓",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。最近，NASA Image of the Day报道了一条关于“美国宇航局罗马太空望远镜首张图像揭晓”的新进展。具体是怎么回事呢？原来，美国宇航局 (NASA) 在加利福尼亚州旧金山莫斯康中心举行的美国地球物理联盟 (AGU) 2026 年年会上公布了南希·格雷斯·罗马太空望远镜的第一批图像，该年会是重要的地球和空间科学会议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a8c65a72fb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a8c65a72fb.mp3"
     }
   },
   {
@@ -1227,6 +1227,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261217-ef14955d44",
+    "topic": "大自然",
+    "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86178",
+    "date": "2026-12-17",
+    "publishedDate": "2026-12-17",
+    "lengthCategory": "medium",
+    "durationSec": 107,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Windows 将只支持 UEFI 固件不再支持旧的 BIOS。故事要从研究人员观察到的具体线索说起：微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 BIOS 固件——其中包括第一代 Hyper-V 虚拟机——设备将不会收到新版本的推送，而新版本也将无法在这些设备上启动。微软此前已声明将停止支持 BIOS，Windows Server 2028 也将不支持 BIOS。从 BIOS 到 UEFI 的过渡已经持续了二十多年，微软现在认为完全停止支持 BIOS 的时机已经成熟。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-ef14955d44.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-ef14955d44.mp3"
+    }
+  },
+  {
     "id": "daily-20261216-088d191b27",
     "topic": "大自然",
     "title": "狨猴像人类一样轮流交流",
@@ -1336,22 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-be4df488f8.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-be4df488f8.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-8a24867470",
-    "topic": "大自然",
-    "title": "意大利 25 年的数据揭示了当地地形如何影响极端气候",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "medium",
-    "durationSec": 76,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Phys.org Earth报道了一条关于“意大利 25 年的数据揭示了当地地形如何影响极端气候”的新进展。具体是怎么回事呢？原来，当人们谈论气候变化时，话题通常围绕全球平均水平展开——这里升高零点几度，那里海平面上升。当然，这些宏观数字很重要。然而，当你观察气候如何实际影响日常生活时，你会发现全球平均水平很少能说明全部情况。天气和风险发生在局部，由我们脚下的地面、附近山谷的形状以及我们在土壤上浇筑的混凝土决定。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-8a24867470.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-8a24867470.mp3"
     }
   },
   {
