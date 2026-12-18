@@ -475,6 +475,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261218-cc49f013b1",
+    "topic": "AI",
+    "title": "英国手语新增 100 个 AI 相关词汇",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86201",
+    "date": "2026-12-18",
+    "publishedDate": "2026-12-18",
+    "lengthCategory": "medium",
+    "durationSec": 81,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“英国手语新增 100 个 AI 相关词汇”的新进展。具体是怎么回事呢？原来，英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-cc49f013b1.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-cc49f013b1.mp3"
+    }
+  },
+  {
     "id": "daily-20261217-567b94be27",
     "topic": "AI",
     "title": "新研究显示，智能眼镜视频的人工智能分析令人不安，但仍然对用户有吸引力",
@@ -571,19 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261214-dcd530839e",
-    "topic": "AI",
-    "title": "法国计划新建 14 座核反应堆",
+    "id": "daily-20261218-95d3dbadb9",
+    "topic": "科技",
+    "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
     "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86160",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
+    "url": "https://www.solidot.org/story?sid=86204",
+    "date": "2026-12-18",
+    "publishedDate": "2026-12-18",
     "lengthCategory": "medium",
-    "durationSec": 107,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：法国计划新建 14 座核反应堆。故事要从研究人员观察到的具体线索说起：法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "durationSec": 75,
+    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。最近，Solidot 奇客科学报道了一条关于“加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案”的新进展。具体是怎么回事呢？原来，在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-dcd530839e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-dcd530839e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-95d3dbadb9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-95d3dbadb9.mp3"
     }
   },
   {
@@ -696,22 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261210-0f9040efd3.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261210-0f9040efd3.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-9bf090e5ca",
-    "topic": "科技",
-    "title": "亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86120",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
-    "lengthCategory": "medium",
-    "durationSec": 104,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，Solidot 奇客科学报道了一条关于“亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼”的新进展。具体是怎么回事呢？原来，根据 IPinfo 的最新报告《State of the Internet 2026》：截至 2026 年 2 月亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼（T-Mobile 当月向亚马逊出售了 918 万个地址），到 2026 年 11 月 1 日这三大云计算巨头拥有 3.056 亿个 IPv4 地址，而五角大楼拥有 2.99 亿个地址；全球 65% 的 IPv4 路由地址空间已被网络路由验证机制覆盖，其中中国的比例从 3.7% 提升至 83.0%，而韩国仍然低于 4%；62% 的 SSH 服务器支持后量子密钥交换，而一年前这一比例是 44%；尼日尔 60.1% 的网络请求来自 Starlink；伊朗断网时长 1,940 小时；多数断网的原因是因为断电；等等。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-9bf090e5ca.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-9bf090e5ca.mp3"
     }
   },
   {
@@ -1115,6 +1115,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261218-11d20d653a",
+    "topic": "生物",
+    "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86206",
+    "date": "2026-12-18",
+    "publishedDate": "2026-12-18",
+    "lengthCategory": "long",
+    "durationSec": 129,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想。故事要从研究人员观察到的具体线索说起：Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-11d20d653a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-11d20d653a.mp3"
+    }
+  },
+  {
     "id": "daily-20261217-efa62bc53d",
     "topic": "生物",
     "title": "DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸",
@@ -1211,19 +1227,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261214-8221e6c908",
-    "topic": "生物",
-    "title": "呕吐物化石揭示了侏罗纪海怪的秘密生活",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
+    "id": "daily-20261218-a1d9ad3847",
+    "topic": "大自然",
+    "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86205",
+    "date": "2026-12-18",
+    "publishedDate": "2026-12-18",
     "lengthCategory": "short",
-    "durationSec": 61,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“呕吐物化石揭示了侏罗纪海怪的秘密生活”的新进展。具体是怎么回事呢？原来，呕吐物化石显示，蛇颈龙很可能在深水中捕猎，然后游到海岸附近，排出难以消化的食物残渣。这一发现让我们得以一睹这些史前海洋爬行动物的秘密生活。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 48,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Solidot 奇客科学的最新分享，Windows 11 KB5135566 问题可能需要用户重新安装操作系统。大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-8221e6c908.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-8221e6c908.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-a1d9ad3847.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-a1d9ad3847.mp3"
     }
   },
   {
@@ -1336,22 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-78d1992f04.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-78d1992f04.mp3"
-    }
-  },
-  {
-    "id": "daily-20261214-43e45db7ab",
-    "topic": "大自然",
-    "title": "威胁某些珊瑚礁的海洋热浪可以提前数年预测",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
-    "lengthCategory": "medium",
-    "durationSec": 82,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：威胁某些珊瑚礁的海洋热浪可以提前数年预测。故事要从研究人员观察到的具体线索说起：来自釜山国立大学和韩国 IBS 气候物理中心 (ICCP) 的国际科学家团队在《自然通讯》上发表的一项研究表明，可以提前数月至数年预测威胁珊瑚礁的海洋热浪。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-43e45db7ab.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-43e45db7ab.mp3"
     }
   },
   {

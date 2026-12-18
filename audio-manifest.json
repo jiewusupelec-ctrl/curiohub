@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T01:41:50.500003+00:00",
+  "builtAt": "2026-12-18T15:11:18.540044+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,25 +8,22 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261218-b86f5f5e0b",
-    "daily-20261202-fe543ece2f",
-    "daily-20261215-44556536f3",
-    "daily-20261218-3cadacb0f0",
-    "daily-20261203-447470f544",
-    "daily-20261208-a499c1323f",
-    "daily-20261217-f6bcb48726",
-    "daily-20261207-b46b873c8c",
-    "daily-20261218-2790a3480d",
-    "daily-20261214-43e45db7ab",
-    "daily-20261218-3ffdd0b6f5",
-    "daily-20261216-63a6190542",
-    "daily-20261214-3b4957163c",
-    "daily-20261211-a828fe881e",
-    "daily-20261216-3b690f2d4b",
-    "daily-20261212-691fd36461",
-    "daily-20261217-96ab414674",
-    "daily-20261214-e7d81818df",
-    "daily-20261123-0ac3b8d6d8"
+    "daily-20261218-05f7a2d1fb",
+    "daily-20261213-0bc5b8133e",
+    "daily-20261208-a8c65a72fb",
+    "daily-20261218-cc49f013b1",
+    "daily-20261218-95d3dbadb9",
+    "daily-20261204-099f2eeb11",
+    "daily-20261216-c0c63f2ec6",
+    "daily-20261211-f24cb3b164",
+    "daily-20261218-11d20d653a",
+    "daily-20261218-a1d9ad3847",
+    "daily-20261201-4893106bbd",
+    "daily-20261214-15b37a160d",
+    "daily-20261206-0269810c04",
+    "daily-20261204-104d939b4e",
+    "daily-20261212-fee14b441f",
+    "daily-20261212-4d60be4de7"
   ],
   "stories": [
     {
@@ -118,6 +115,78 @@
         "male": "./audio/clips/male/daily-20261218-3cadacb0f0.mp3"
       },
       "updatedAt": "2026-12-18T01:41:30.118440+00:00"
+    },
+    {
+      "id": "daily-20261218-11d20d653a",
+      "topic": "生物",
+      "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86206",
+      "date": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "isToday": true,
+      "lengthCategory": "long",
+      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想。故事要从研究人员观察到的具体线索说起：Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+      "durationSec": 129,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261218-11d20d653a.mp3",
+        "male": "./audio/clips/male/daily-20261218-11d20d653a.mp3"
+      },
+      "updatedAt": "2026-12-18T15:10:33.311199+00:00"
+    },
+    {
+      "id": "daily-20261218-a1d9ad3847",
+      "topic": "大自然",
+      "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86205",
+      "date": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Solidot 奇客科学的最新分享，Windows 11 KB5135566 问题可能需要用户重新安装操作系统。大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261218-a1d9ad3847.mp3",
+        "male": "./audio/clips/male/daily-20261218-a1d9ad3847.mp3"
+      },
+      "updatedAt": "2026-12-18T15:10:38.905743+00:00"
+    },
+    {
+      "id": "daily-20261218-95d3dbadb9",
+      "topic": "科技",
+      "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86204",
+      "date": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。最近，Solidot 奇客科学报道了一条关于“加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案”的新进展。具体是怎么回事呢？原来，在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
+      "durationSec": 75,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261218-95d3dbadb9.mp3",
+        "male": "./audio/clips/male/daily-20261218-95d3dbadb9.mp3"
+      },
+      "updatedAt": "2026-12-18T15:10:44.307709+00:00"
+    },
+    {
+      "id": "daily-20261218-cc49f013b1",
+      "topic": "AI",
+      "title": "英国手语新增 100 个 AI 相关词汇",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86201",
+      "date": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“英国手语新增 100 个 AI 相关词汇”的新进展。具体是怎么回事呢？原来，英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 81,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261218-cc49f013b1.mp3",
+        "male": "./audio/clips/male/daily-20261218-cc49f013b1.mp3"
+      },
+      "updatedAt": "2026-12-18T15:10:49.762043+00:00"
     },
     {
       "id": "daily-20261217-0e9b86d886",
@@ -1452,24 +1521,6 @@
       "updatedAt": "2026-12-12T01:43:10.448115+00:00"
     },
     {
-      "id": "daily-20261212-92e204dc86",
-      "topic": "AI",
-      "title": "人工智能在创意写作方面击败了人类，但有一个令人惊讶的弱点",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "date": "2026-12-12",
-      "publishedDate": "2026-12-12",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能在创意写作方面击败了人类，但有一个令人惊讶的弱点”的新进展。具体是怎么回事呢？原来，科学家发现，人类和人工智能为创造性任务带来了令人惊讶的互补优势，人工智能增强了想象力，而人类则保留了多样性。他们共同努力，实现了创造力和原创性的平衡，这是任何一方单独都无法比拟的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 65,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261212-92e204dc86.mp3",
-        "male": "./audio/clips/male/daily-20261212-92e204dc86.mp3"
-      },
-      "updatedAt": "2026-12-12T01:43:10.654910+00:00"
-    },
-    {
       "id": "daily-20261212-2b0bfd993b",
       "topic": "生物",
       "title": "个体发挥作用：动物行为如何塑造自然",
@@ -1504,24 +1555,6 @@
         "male": "./audio/clips/male/daily-20261212-e20766668e.mp3"
       },
       "updatedAt": "2026-12-12T01:43:13.314442+00:00"
-    },
-    {
-      "id": "daily-20261212-4652ccbe00",
-      "topic": "生物",
-      "title": "耗资 26 万英镑对稀有蝙蝠进行房屋翻修以保护物种",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "publishedDate": "2026-12-12",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据BBC Science & Environment的最新分享，耗资 26 万英镑对稀有蝙蝠进行房屋翻修以保护物种。一座石头建筑和一座旧小屋正在翻修，以便为稀有蝙蝠提供更好的家园。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 38,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261212-4652ccbe00.mp3",
-        "male": "./audio/clips/male/daily-20261212-4652ccbe00.mp3"
-      },
-      "updatedAt": "2026-12-12T01:43:14.629332+00:00"
     },
     {
       "id": "daily-20261212-6448501698",
@@ -1684,24 +1717,6 @@
         "male": "./audio/clips/male/daily-20261212-691fd36461.mp3"
       },
       "updatedAt": "2026-12-12T01:43:23.978504+00:00"
-    },
-    {
-      "id": "daily-20261211-123be7eb6a",
-      "topic": "大自然",
-      "title": "霍利黑德港第二个航站楼将于新年重新开放",
-      "source": "BBC Science & Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，BBC Science & Environment报道了一条关于“霍利黑德港第二个航站楼将于新年重新开放”的新进展。具体是怎么回事呢？原来，英国第二大港口两年多来一直面临中断，部分原因是天气破坏。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-      "durationSec": 53,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-123be7eb6a.mp3",
-        "male": "./audio/clips/male/daily-20261211-123be7eb6a.mp3"
-      },
-      "updatedAt": "2026-12-11T01:44:35.507453+00:00"
     },
     {
       "id": "daily-20261211-cdd52ea9b0",
@@ -2278,24 +2293,6 @@
         "male": "./audio/clips/male/daily-20261203-56d3ee5814.mp3"
       },
       "updatedAt": "2026-12-03T10:25:52.076747+00:00"
-    },
-    {
-      "id": "daily-20261203-447470f544",
-      "topic": "科技",
-      "title": "NSA 建议立即转向后量子加密",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86060",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：NSA 建议立即转向后量子加密。故事要从研究人员观察到的具体线索说起：NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
-      "durationSec": 100,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261203-447470f544.mp3",
-        "male": "./audio/clips/male/daily-20261203-447470f544.mp3"
-      },
-      "updatedAt": "2026-12-03T10:25:56.482309+00:00"
     },
     {
       "id": "daily-20261203-67b41f5db7",
