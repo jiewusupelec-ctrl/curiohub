@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261219-4349a8f51f",
+    "topic": "科学",
+    "title": "科学家发现一种奇怪的北极微生物，它像动物一样进食，像植物一样捕获碳",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily Earth & Climate的最新分享，科学家发现一种奇怪的北极微生物，它像动物一样进食，像植物一样捕获碳。一种新发现的北极细菌似乎具有非凡的生存策略，结合了植物和动物的特征。遗传证据表明，它利用丙酮将二氧化碳纳入新陈代谢，同时从阳光中获取能量。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-4349a8f51f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-4349a8f51f.mp3"
+    }
+  },
+  {
+    "id": "daily-20261219-ef52fd8e58",
+    "topic": "科学",
+    "title": "工程师创造了革命性的新声音技术，可以改变音乐",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 62,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily Matter & Energy报道了一条关于“工程师创造了革命性的新声音技术，可以改变音乐”的新进展。具体是怎么回事呢？原来，研究人员开发了一种革命性的扬声器技术，可以操纵空气中的声波，产生丰富、身临其境的音频效果，而无需移动部件。这项创新可以开辟音乐制作和表演的全新领域。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-ef52fd8e58.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-ef52fd8e58.mp3"
+    }
+  },
+  {
     "id": "daily-20261218-b86f5f5e0b",
     "topic": "科学",
     "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261215-4cd2acf01a",
-    "topic": "科学",
-    "title": "科学家挑战百年概念后化学教科书可能需要重写",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily Matter & Energy的最新分享，科学家挑战百年概念后化学教科书可能需要重写。近一个世纪以来，世界各地化学课堂上教授的一个基本概念可能存在缺陷。使用现代计算机建模，澳大利亚-英国。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261219-efb79c180f",
+    "topic": "航天",
+    "title": "空间站庆祝活动",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。今天我们要深入聊聊来自NASA Image of the Day的一篇特别报道：空间站庆祝活动。故事要从研究人员观察到的具体线索说起：四名 Expedition 75 飞行工程师在国际空间站的 Unity 舱上拍摄节日肖像。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-4cd2acf01a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-4cd2acf01a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-b3c539a989",
-    "topic": "科学",
-    "title": "钻石不可能永远保持八倍音速",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 42,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily Matter & Energy的最新分享，钻石不可能永远保持八倍音速。科学家们用时速约 6,500 英里的铝弹丸轰击金刚石复合材料，发现了惊人的转变。在几微秒内，部分钻石转化为石墨，这有助于吸收和消散冲击能量。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-b3c539a989.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-b3c539a989.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-efb79c180f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-efb79c180f.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-a33b8eb2f0",
-    "topic": "航天",
-    "title": "接近非洲之上",
+    "id": "daily-20261219-80795a4d96",
+    "topic": "太空",
+    "title": "北部煤袋星云",
     "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
+    "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
     "lengthCategory": "short",
-    "durationSec": 31,
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据NASA Image of the Day的最新分享，接近非洲之上。11 月 26 日，进步 97 号货运飞船接近国际空间站。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 37,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，北部煤袋星云。欧空局/哈勃 2026 年最终月图片已发布，其中展示了哈勃太空望远镜图像中首次发现的罕见恒星形成地点。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a33b8eb2f0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a33b8eb2f0.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-80795a4d96.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-80795a4d96.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261209-1d160a6bac",
-    "topic": "太空",
-    "title": "Roman 望远镜发布首批图像",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86113",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
+    "id": "daily-20261219-061464f50e",
+    "topic": "AI",
+    "title": "全球最节能的十亿参数法学硕士采用类脑芯片",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
     "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Solidot 奇客科学报道了一条关于“Roman 望远镜发布首批图像”的新进展。具体是怎么回事呢？原来，NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的 L2 拉格朗日点。L2 点位于地球背向太阳一侧约 150 万公里处，是一个引力稳定的位置。望远镜预计将于 1 月初正式开始科学观测。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "durationSec": 93,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：全球最节能的十亿参数法学硕士采用类脑芯片。故事要从研究人员观察到的具体线索说起：随着人工智能的使用变得越来越广泛，加州大学圣克鲁斯分校的工程师正在寻找减少这些工具能源消耗的方法。电气与计算机工程助理教授 Jason Eshraghian 领导了一个研究团队，据他们所知，创建了现有同类规模中最节能的大型语言模型。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-1d160a6bac.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-1d160a6bac.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-061464f50e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-061464f50e.mp3"
+    }
+  },
+  {
+    "id": "daily-20261219-bb05b56bdc",
+    "topic": "AI",
+    "title": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象",
+    "source": "ScienceDaily AI & Math",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能可以在一分钟内发现阿尔茨海默病的早期迹象”的新进展。具体是怎么回事呢？原来，科学家们正在开发一种人工智能驱动的筛查工具，只需分析人们的说话方式即可发现痴呆症和阿尔茨海默病的隐藏迹象。该技术可以在一分钟内检测出微妙的认知变化，可能比传统筛查方法早几年。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-bb05b56bdc.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-bb05b56bdc.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-3b690f2d4b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-3b690f2d4b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-bf71911d77",
-    "topic": "AI",
-    "title": "摩尔斯电码基准测试受大脑启发的人工智能的时间感",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "medium",
-    "durationSec": 106,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：摩尔斯电码基准测试受大脑启发的人工智能的时间感。故事要从研究人员观察到的具体线索说起：博伊西州立大学的研究人员创建了 TEMPO，即面向操作员的时间编码莫尔斯协议。它是一个公开可用的基准测试，用于测试尖峰神经网络是否真正使用时序来处理信息。这些受大脑启发的网络是低功耗神经形态计算的领先方法。TEMPO 建立在摩尔斯电码和人们发送电码方式的自然变化的基础上。该论文发表在神经形态计算和工程关于神经形态计算生态系统的焦点问题上。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-bf71911d77.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-bf71911d77.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-8cf6be7dde",
-    "topic": "AI",
-    "title": "新的人工智能系统可能会揭示人体运动的隐形机制",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 64,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，TechXplore AI报道了一条关于“新的人工智能系统可能会揭示人体运动的隐形机制”的新进展。具体是怎么回事呢？原来，事实证明，计算机非常擅长某种智能，可以破解密码、解决数学问题、击败国际象棋大师、在“危险边缘”中获胜。并写一篇大学论文。对于机器来说，更具挑战性的是行走时不摔倒所需的智能。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-8cf6be7dde.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-8cf6be7dde.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261219-52e1dde8fb",
+    "topic": "地理",
+    "title": "史前粪便如何永远改变了地球上的生命",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据ScienceDaily Earth & Climate的最新分享，史前粪便如何永远改变了地球上的生命。地球生命史上最引人注目的转折点之一可能是由一种极其普通的东西推动的：粪便。科学家提出，大约 5.4 亿年前，动物粪便的积累推动了寒武纪生物大爆发，当时大多数主要动物群体开始出现。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-52e1dde8fb.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-52e1dde8fb.mp3"
+    }
+  },
+  {
+    "id": "daily-20261219-d67b3067e2",
+    "topic": "地理",
+    "title": "几十年后，最大的海洋鱼类之一返回英国水域——专家解释了原因",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 40,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Phys.org Biology的最新分享，几十年后，最大的海洋鱼类之一返回英国水域——专家解释了原因。蓝鳍金枪鱼曾经是英国部分水域常见的景象，但在 20 世纪 60 年代基本上从英国和更广阔的东北大西洋消失。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-d67b3067e2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-d67b3067e2.mp3"
+    }
+  },
+  {
     "id": "daily-20261217-f6bcb48726",
     "topic": "地理",
     "title": "泰拉的离别镜头",
@@ -939,35 +971,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261214-f921b75dc6",
-    "topic": "地理",
-    "title": "研究将狗和人类的长寿模式联系起来",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
+    "id": "daily-20261219-6683156344",
+    "topic": "发明",
+    "title": "Linux Mint 27 释出",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86207",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
     "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，Phys.org Biology报道了一条关于“研究将狗和人类的长寿模式联系起来”的新进展。具体是怎么回事呢？原来，对送货司机吠叫、追逐松鼠和在草地上吃零食可能会考验狗主人的耐心。但德克萨斯农工大学兽医与生物医学科学学院 (VMBS) 的一项新研究发现，主人报告这些行为的狗往往寿命更长。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "durationSec": 65,
+    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。最近，Solidot 奇客科学报道了一条关于“Linux Mint 27 释出”的新进展。具体是怎么回事呢？原来，代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？如果你在生活或学习中觉得某样东西用起来不够顺手，别急着抱怨，试着画张草图改一改——说不定下一个改变生活的发明就诞生在你的书桌上！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-f921b75dc6.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-f921b75dc6.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-6683156344.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-6683156344.mp3"
     }
   },
   {
-    "id": "daily-20261214-e7d81818df",
-    "topic": "地理",
-    "title": "科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…",
-    "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
+    "id": "daily-20261219-b29793bf0b",
+    "topic": "发明",
+    "title": "研究表明，传统的斯里兰卡盐罐可能蕴藏着减少微塑料的线索",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
     "lengthCategory": "short",
-    "durationSec": 42,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…。罗尔德·恩格尔布雷特·格拉夫宁·阿蒙森是一位挪威极地探险家。他是南极探险英雄时代的关键人物。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 45,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Mongabay Wildlife的最新分享，研究表明，传统的斯里兰卡盐罐可能蕴藏着减少微塑料的线索。科伦坡——斯里兰卡家庭世世代代依赖传统的lunu polkatta，一种用椰子壳制成的盐容器。在玻璃或塑料制成的容器进入当地厨房之前，盐罐是一种常见物品。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-e7d81818df.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-e7d81818df.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-b29793bf0b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-b29793bf0b.mp3"
     }
   },
   {
@@ -1067,35 +1099,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261207-d540a6be3b",
-    "topic": "发明",
-    "title": "FreeCAD 26.3 发布，将每年发布 3 个版本",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86096",
-    "date": "2026-12-07",
-    "publishedDate": "2026-12-07",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。最近，Solidot 奇客科学报道了一条关于“FreeCAD 26.3 发布，将每年发布 3 个版本”的新进展。具体是怎么回事呢？原来，FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动补全功能现在支持模糊匹配。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
+    "id": "daily-20261219-8972ab85fb",
+    "topic": "生物",
+    "title": "细菌马达如何在膜易位过程中捕获蛋白质",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "short",
+    "durationSec": 45,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，细菌马达如何在膜易位过程中捕获蛋白质。活细胞不断合成蛋白质，其中许多蛋白质必须穿过生物膜才能到达它们发挥功能的地方。在细菌中，许多未折叠的蛋白质链通过称为 SecYEG 的膜通道，这一过程称为易位。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-d540a6be3b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-d540a6be3b.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-8972ab85fb.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-8972ab85fb.mp3"
     }
   },
   {
-    "id": "daily-20261204-a901dec419",
-    "topic": "发明",
-    "title": "Mastodon 5.0 释出",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86076",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "lengthCategory": "short",
-    "durationSec": 57,
-    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，Mastodon 5.0 释出。去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261219-de4ebe2cc5",
+    "topic": "生物",
+    "title": "蝙蝠翅膀在飞行中具有双重作用，产生升力和调节热量损失",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "medium",
+    "durationSec": 75,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“蝙蝠翅膀在飞行中具有双重作用，产生升力和调节热量损失”的新进展。具体是怎么回事呢？原来，任何在寒冷天气中进行过训练的运动员都知道，气温下降会导致灵活性和整体表现下降。虽然人类可以使用多层衣服来保持身体热量，但动物运动员却依赖脂肪、羽毛和皮毛等生物绝缘体。但在动物王国中，有一种动物在表现出色的运动壮举时面临着独特的体温调节挑战：蝙蝠。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261204-a901dec419.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261204-a901dec419.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-de4ebe2cc5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-de4ebe2cc5.mp3"
     }
   },
   {
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261215-b3f09f4bc2",
-    "topic": "生物",
-    "title": "性能优于铜的微小电线可能会彻底改变计算机芯片",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
+    "id": "daily-20261219-fddc35b526",
+    "topic": "大自然",
+    "title": "布拉格购物者从捷克森林抢购“不完美”圣诞树",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
     "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，ScienceDaily AI & Math报道了一条关于“性能优于铜的微小电线可能会彻底改变计算机芯片”的新进展。具体是怎么回事呢？原来，斯坦福大学的研究人员发现，磷化铌在缩小时导电性能变得更好，突破了传统铜线的限制。这一突破可能会催生新一代更小、更强大、更节能的计算机芯片。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 47,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，布拉格购物者从捷克森林抢购“不完美”圣诞树。布拉格（美联社）——长期以来，完美对称的针叶树似乎一直是捷克共和国圣诞节不可或缺的一部分。但布拉格的圣诞树购物者现在除了农场种植的那些风景如画的圣诞树之外，还有另一种选择。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-b3f09f4bc2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-b3f09f4bc2.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-fddc35b526.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-fddc35b526.mp3"
     }
   },
   {
-    "id": "daily-20261215-620bad847e",
-    "topic": "生物",
-    "title": "新发现的控制鱼类光线的技巧可以激发智能材料的灵感",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，新发现的控制鱼类光线的技巧可以激发智能材料的灵感。从变色龙伪装的颜色变化到斑马鱼在压力下变黄的蓝色条纹，人们长期以来都知道自然界的颜色变化依赖于细胞内光吸收或光反射物质的运动。现在，魏茨曼科学研究所 Dvir Gur 博士实验室的一项新研究揭示了动物世界中一种不同的、以前未知的颜色变化机制。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261219-71f2d5a344",
+    "topic": "大自然",
+    "title": "美国和欧洲的荒地管理者如何适应不断变化的气候",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-wildland-europe-climate.html",
+    "date": "2026-12-19",
+    "publishedDate": "2026-12-19",
+    "lengthCategory": "medium",
+    "durationSec": 84,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：美国和欧洲的荒地管理者如何适应不断变化的气候。故事要从研究人员观察到的具体线索说起：在美国西部，长期适应周期性野火的黄松林由于更频繁的高强度火灾而受到威胁。一些生态系统正在从混合针叶树的干燥森林转变为通常以入侵物种为主的草原或灌木丛。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-620bad847e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-620bad847e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-71f2d5a344.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-71f2d5a344.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-eab74a1c42.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-eab74a1c42.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-a72d976dea",
-    "topic": "大自然",
-    "title": "从森林到草原，尽管气候极端，大多数未受干扰的生态系统仍在吸收碳",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 57,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Phys.org Biology的最新分享，从森林到草原，尽管气候极端，大多数未受干扰的生态系统仍在吸收碳。随着地球大气中二氧化碳含量持续上升，研究人员正在寻找陆地生态系统的有效解决方案。俄克拉荷马大学和美国宇航局艾姆斯研究中心的研究人员进行的一项新研究表明，这些地区在几乎不受损害的情况下可以在几十年内吸收二氧化碳，这提供了可能影响生态系统保护工作的重要见解。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-a72d976dea.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-a72d976dea.mp3"
-    }
-  },
-  {
-    "id": "daily-20261214-78d1992f04",
-    "topic": "大自然",
-    "title": "在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
-    "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法”的新进展。具体是怎么回事呢？原来，2026 年 1 月，一台摄像机对准南非印度洋海岸线的一片红树林地面，拍摄到一只小螃蟹侧身穿过沼泽沉积物。Cranuca inversa 是一种在红海和西印度洋海岸线发现的招潮蟹，南非科学家尚未对其进行明确记录。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-78d1992f04.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-78d1992f04.mp3"
     }
   },
   {
