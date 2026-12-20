@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261220-66d11a73d3",
+    "topic": "科学",
+    "title": "科学史上的今天（1951年）：美国爱达荷州阿科附近的实验增殖反应堆一号（E…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1951年）：美国爱达荷州阿科附近的实验增殖反应堆一号（E…。一号实验增殖反应堆 (EBR-I) 是一座退役的研究堆，也是美国国家历史地标，位于爱达荷州阿科东南约 18 英里（29 公里）处的沙漠中。这是世界上第一个增殖反应堆。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-66d11a73d3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-66d11a73d3.mp3"
+    }
+  },
+  {
+    "id": "daily-20261220-9bf40b15d0",
+    "topic": "科学",
+    "title": "加拿大塑料禁令后，目标垃圾数量减少，但研究人员表示更大的问题仍然存在",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 40,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Phys.org Earth的最新分享，加拿大塑料禁令后，目标垃圾数量减少，但研究人员表示更大的问题仍然存在。加拿大于 2022 年实施法规，禁止六类一次性塑料，包括杂货袋、吸管、搅拌棒和餐具。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-9bf40b15d0.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-9bf40b15d0.mp3"
+    }
+  },
+  {
     "id": "daily-20261219-4349a8f51f",
     "topic": "科学",
     "title": "科学家发现一种奇怪的北极微生物，它像动物一样进食，像植物一样捕获碳",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261216-63a6190542",
-    "topic": "科学",
-    "title": "当海龟吃草休息时，海草草甸会反弹",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
+    "id": "daily-20261220-041997da85",
+    "topic": "航天",
+    "title": "随着 Booster 24 完成 39A 的首次油箱测试，Starship…",
+    "source": "Spaceflight News · NASASpaceflight",
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
     "lengthCategory": "short",
-    "durationSec": 36,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，当海龟吃草休息时，海草草甸会反弹。埃迪斯科文大学 (ECU) 的最新研究表明，当海龟不再吃草时，海草草甸具有显着的恢复潜力。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 39,
+    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据Spaceflight News · NASASpaceflight的最新分享，随着 Booster 24 完成 39A 的首次油箱测试，Starship…。SpaceX 在两个海岸的发射架上安装了两个超重型助推器，名为 Booster…com。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-63a6190542.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-63a6190542.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-ece8358e9f",
-    "topic": "科学",
-    "title": "这位青少年测量了月经垫中潜在有害的化学物质",
-    "source": "Science News Explores",
-    "url": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "short",
-    "durationSec": 55,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Science News Explores报道了一条关于“这位青少年测量了月经垫中潜在有害的化学物质”的新进展。具体是怎么回事呢？原来，她的实验显示，药店品牌的卫生巾比有机卫生巾含有更多干扰激素的邻苯二甲酸盐。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-ece8358e9f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-ece8358e9f.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-041997da85.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-041997da85.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261211-137c2cfeb5",
-    "topic": "航天",
-    "title": "国际空间站的多彩景色",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-    "date": "2026-12-11",
-    "publishedDate": "2026-12-11",
-    "lengthCategory": "medium",
-    "durationSec": 76,
-    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。今天我们要深入聊聊来自NASA Image of the Day的一篇特别报道：国际空间站的多彩景色。故事要从研究人员观察到的具体线索说起：东南亚渔船和城市的彩色灯光照亮了这张国际空间站在地球上空运行时拍摄的长曝光照片。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "id": "daily-20261220-256b76e9a4",
+    "topic": "太空",
+    "title": "天文学家意外发现了迄今为止化学性质最原始的星系",
+    "source": "ScienceDaily All",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 44,
+    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。根据ScienceDaily All的最新分享，天文学家意外发现了迄今为止化学性质最原始的星系。天文学家偶然发现了一个极其原始的星系，除了大爆炸产生的氢和氦之外几乎什么都没有。这一意外发现可能会解开最早恒星如何形成的秘密，并重塑我们对年轻宇宙的理解。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-137c2cfeb5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-137c2cfeb5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-256b76e9a4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-256b76e9a4.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261211-a828fe881e",
-    "topic": "太空",
-    "title": "土星冰冷的卫星可能使外星生命更容易被发现",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-    "date": "2026-12-11",
-    "publishedDate": "2026-12-11",
-    "lengthCategory": "medium",
-    "durationSec": 96,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。今天我们要深入聊聊来自ScienceDaily Plants & Animals的一篇特别报道：土星冰冷的卫星可能使外星生命更容易被发现。故事要从研究人员观察到的具体线索说起：土星的卫星土卫二可能有一种自然机制，可以使寻找外星生命变得更加容易。研究人员发现，来自隐藏海洋的水滴经历了冷冻和破碎过程，将化学化合物分离并浓缩成单个冰粒。如果月球冰壳下方存在生命，其分子特征可能集中在这些粒子的一小部分中。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "id": "daily-20261220-e5243a5be0",
+    "topic": "AI",
+    "title": "在人工智能的帮助下，数学最大的谜团似乎已解开",
+    "source": "Science News Explores",
+    "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Science News Explores报道了一条关于“在人工智能的帮助下，数学最大的谜团似乎已解开”的新进展。具体是怎么回事呢？原来，这个证明显然解决了数学中 167 年历史的黎曼假设，该假设与素数有关。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-a828fe881e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-a828fe881e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-e5243a5be0.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-e5243a5be0.mp3"
+    }
+  },
+  {
+    "id": "daily-20261220-f73c50d026",
+    "topic": "AI",
+    "title": "中国开始允许大学师生合规访问 Google 等网站",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86213",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 55,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，中国开始允许大学师生合规访问 Google 等网站。东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-f73c50d026.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-f73c50d026.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-cf1ff16686.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-cf1ff16686.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-d7b10f9c59",
-    "topic": "AI",
-    "title": "人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "short",
-    "durationSec": 69,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，TechXplore AI报道了一条关于“人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案”的新进展。具体是怎么回事呢？原来，填补我们对宇宙知识的空白——从宇宙的起源到将宇宙分开的神秘暗能量——不仅需要技术知识和数据，还需要创造力和创新思维。这是人工智能可以提供的东西，还是它受到训练数据的限制而无法根据对宇宙的新观察提出新的物理学。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-d7b10f9c59.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-d7b10f9c59.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-3b690f2d4b",
-    "topic": "AI",
-    "title": "韩国全民 AI 服务启用第一天故障频发",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86175",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，韩国全民 AI 服务启用第一天故障频发。韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-3b690f2d4b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-3b690f2d4b.mp3"
     }
   },
   {
@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261220-6c8a3d6f3a",
+    "topic": "金融",
+    "title": "当亚马逊是你的水族馆",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 66,
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Mongabay Wildlife报道了一条关于“当亚马逊是你的水族馆”的新进展。具体是怎么回事呢？原来，RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon.这些被称为“piabeiros”的渔民在全球水族馆行业中经常被忽视，而这个市场估计价值高达。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-6c8a3d6f3a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-6c8a3d6f3a.mp3"
+    }
+  },
+  {
     "id": "daily-20261217-4709e45969",
     "topic": "金融",
     "title": "气候损失和损害基金批准“历史性”第一笔付款",
@@ -827,19 +843,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261208-a499c1323f",
-    "topic": "金融",
-    "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86110",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
+    "id": "daily-20261220-cbf59369aa",
+    "topic": "地理",
+    "title": "生存并不意味着繁荣：对地球氧合的看法",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
     "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，韩国支付服务 PAYCO 570 万用户信息泄露。韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 68,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Biology报道了一条关于“生存并不意味着繁荣：对地球氧合的看法”的新进展。具体是怎么回事呢？原来，氧气对于当今地球上最复杂的生命至关重要。然而，我们星球的大气层并不总是富含氧气。数十亿年前，能够通过光合作用产生氧气的微生物出现在地球的海洋中。这些生物体，包括现代蓝细菌的祖先，最终帮助改变了地球的大气和表面环境。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-a499c1323f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-a499c1323f.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-cbf59369aa.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-cbf59369aa.mp3"
+    }
+  },
+  {
+    "id": "daily-20261220-f6aa6395ef",
+    "topic": "地理",
+    "title": "日本附近的强大力量如何帮助下加利福尼亚州脱离墨西哥",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 69,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，ScienceDaily Earth & Climate报道了一条关于“日本附近的强大力量如何帮助下加利福尼亚州脱离墨西哥”的新进展。具体是怎么回事呢？原来，近1200万年前，日本附近强大的构造力可能帮助下加利福尼亚州与墨西哥大陆分离。先进的计算机模拟显示，两个相互作用的俯冲带在广阔的太平洋上产生了额外的压力，有可能将加利福尼亚湾的形成加速 30 至 8000 万年。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-f6aa6395ef.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-f6aa6395ef.mp3"
     }
   },
   {
@@ -939,35 +971,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261215-aa0a6f1e0a",
-    "topic": "地理",
-    "title": "马加迪湖的多种色调",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 31,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据NASA Earth Observatory的最新分享，马加迪湖的多种色调。肯尼亚南部的高盐湖呈现出各种粉红色、绿色和红色。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261220-0003328207",
+    "topic": "发明",
+    "title": "意外发现导致使用空气传播信号进行流感测试",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "medium",
+    "durationSec": 91,
+    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：意外发现导致使用空气传播信号进行流感测试。故事要从研究人员观察到的具体线索说起：想象一下，一个小型设备（很像烟雾探测器）安装在天花板上，监视空气中的流感颗粒。该技术可以安装在教室、医院或牲畜棚中，以帮助防止不必要的传播，甚至可以在颗粒水平超过一定阈值时向您的手机发送通知。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？如果你在生活或学习中觉得某样东西用起来不够顺手，别急着抱怨，试着画张草图改一改——说不定下一个改变生活的发明就诞生在你的书桌上！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-aa0a6f1e0a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-aa0a6f1e0a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-0003328207.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-0003328207.mp3"
     }
   },
   {
-    "id": "daily-20261215-10413ddc38",
-    "topic": "地理",
-    "title": "旋风分离器沿相反方向旋转",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
+    "id": "daily-20261220-5e09d106f5",
+    "topic": "发明",
+    "title": "倾斜翼试验台测试 1 (TWTR1) 性能数据",
+    "source": "Spaceflight News · NASA",
+    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
     "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，NASA Image of the Day报道了一条关于“旋风分离器沿相反方向旋转”的新进展。具体是怎么回事呢？原来，这张图像是由 NOAA-20 卫星上的 VIIRS（可见红外成像辐射计套件）于 2026 年 12 月 10 日拍摄的，两个热带气旋在印度洋上空的赤道两侧盘旋。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "durationSec": 52,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Spaceflight News · NASA的最新分享，倾斜翼试验台测试 1 (TWTR1) 性能数据。倾斜翼试验台测试 1 (TWTR1) 性能数据 从许多角度来看，开发针对先进空中机动市场的新飞机机队都具有挑战性。这些挑战之一是，现有的设计工具尚未针对多旋翼垂直起降飞机，特别是倾斜翼和吹翼配置进行充分验证，因为。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-10413ddc38.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-10413ddc38.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-5e09d106f5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-5e09d106f5.mp3"
     }
   },
   {
@@ -1067,35 +1099,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261211-92bf39e678",
-    "topic": "发明",
-    "title": "《影之刃零》赢得 TGA 最佳动作游戏",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86140",
-    "date": "2026-12-11",
-    "publishedDate": "2026-12-11",
+    "id": "daily-20261220-a21f5a18c9",
+    "topic": "生物",
+    "title": "基因组揭示了挪威古代酿酒酵母的独特历史",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
     "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。根据Solidot 奇客科学的最新分享，《影之刃零》赢得 TGA 最佳动作游戏。《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 41,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。根据Phys.org Biology的最新分享，基因组揭示了挪威古代酿酒酵母的独特历史。几千年来，人们一直依靠酿酒酵母来制造食物和饮料。Kveik 是这种酵母的一个独特品种，在挪威西部世世代代都用来酿造啤酒。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-92bf39e678.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-92bf39e678.mp3"
-    }
-  },
-  {
-    "id": "daily-20261207-b46b873c8c",
-    "topic": "发明",
-    "title": "Wireshark 5.0 发布",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86102",
-    "date": "2026-12-07",
-    "publishedDate": "2026-12-07",
-    "lengthCategory": "medium",
-    "durationSec": 109,
-    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Wireshark 5.0 发布。故事要从研究人员观察到的具体线索说起：开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版本，它和 Wireshark 共享代码库。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261207-b46b873c8c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261207-b46b873c8c.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-a21f5a18c9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-a21f5a18c9.mp3"
     }
   },
   {
@@ -1211,19 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261216-152bf75898",
-    "topic": "生物",
-    "title": "研究揭示气温升高如何影响男性生育能力",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
+    "id": "daily-20261220-2bd746e8f3",
+    "topic": "大自然",
+    "title": "在我痛苦的一年里发现鸟鸣的秘密语言",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
     "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Phys.org Biology报道了一条关于“研究揭示气温升高如何影响男性生育能力”的新进展。具体是怎么回事呢？原来，新的研究表明，男性和女性生殖系统对气温升高的反应不同——女性能够更好地保护自己的DNA，而男性更容易受到与高温相关的基因损伤。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 56,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，BBC Science & Environment报道了一条关于“在我痛苦的一年里发现鸟鸣的秘密语言”的新进展。具体是怎么回事呢？原来，英国广播公司 (BBC) 的维多利亚·吉尔 (Victoria Gill) 反思了鸟鸣声如何为人类提供舒适感背后的科学依据。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-152bf75898.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-152bf75898.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-2bd746e8f3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-2bd746e8f3.mp3"
+    }
+  },
+  {
+    "id": "daily-20261220-575c19a732",
+    "topic": "大自然",
+    "title": "新的交互式地图显示厄尔尼诺现象如何重塑降雨和气温",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "medium",
+    "durationSec": 72,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Mongabay Wildlife报道了一条关于“新的交互式地图显示厄尔尼诺现象如何重塑降雨和气温”的新进展。具体是怎么回事呢？原来，一张新的在线地图显示了当前有记录以来最强的厄尔尼诺现象如何改变四大洲的降雨模式和温度。Mongabay Brasil 的 Amaitê Santos 报告称，该工具显示了截至 2027 年 6 月的每月情景预测，届时厄尔尼诺现象预计将消退。厄尔尼诺探索号，由法国-巴西公司建造。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-575c19a732.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-575c19a732.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-088d191b27.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-088d191b27.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-7d17032869",
-    "topic": "大自然",
-    "title": "美国宇航局肯尼迪的大白鹭",
-    "source": "Spaceflight News · NASA",
-    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Spaceflight News · NASA报道了一条关于“美国宇航局肯尼迪的大白鹭”的新进展。具体是怎么回事呢？原来，2026 年 11 月 24 日，一只大白鹭在梅里特岛野生动物保护区的湿地上空飞行。该避难所与美国宇航局位于佛罗里达州的肯尼迪航天中心接壤。大白鹭、雪鹭和苍鹭等常见涉水鸟类是 330 多种本地和候鸟中的一部分，25。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-7d17032869.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-7d17032869.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-eab74a1c42",
-    "topic": "大自然",
-    "title": "恢复英国失去的雨林可以将洪峰削减 40%",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据ScienceDaily Earth & Climate的最新分享，恢复英国失去的雨林可以将洪峰削减 40%。根据利兹大学的开创性研究，恢复温带雨林可以将下游洪峰削减高达 40%。它们茂盛的苔藓、蕨类植物和地衣层就像巨大的天然海绵，为抵御极端降雨提供了强大的防御能力。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-eab74a1c42.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-eab74a1c42.mp3"
     }
   },
   {
