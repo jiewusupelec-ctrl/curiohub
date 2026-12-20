@@ -731,6 +731,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261220-a6526008d5",
+    "topic": "金融",
+    "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86215",
+    "date": "2026-12-20",
+    "publishedDate": "2026-12-20",
+    "lengthCategory": "short",
+    "durationSec": 41,
+    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，伊朗以暴力和裸露为由禁售 GTA 6。伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-a6526008d5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-a6526008d5.mp3"
+    }
+  },
+  {
     "id": "daily-20261217-4709e45969",
     "topic": "金融",
     "title": "气候损失和损害基金批准“历史性”第一笔付款",
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-ef44f893a6.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-ef44f893a6.mp3"
-    }
-  },
-  {
-    "id": "daily-20261209-0bb4777192",
-    "topic": "金融",
-    "title": "因 AI 导致的芯片供应短缺新车价格将上涨",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86122",
-    "date": "2026-12-09",
-    "publishedDate": "2026-12-09",
-    "lengthCategory": "medium",
-    "durationSec": 90,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“因 AI 导致的芯片供应短缺新车价格将上涨”的新进展。具体是怎么回事呢？原来，在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261209-0bb4777192.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261209-0bb4777192.mp3"
     }
   },
   {

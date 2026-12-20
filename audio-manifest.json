@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T01:21:33.754363+00:00",
+  "builtAt": "2026-12-20T14:42:57.627334+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,27 +8,26 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261220-256b76e9a4",
-    "daily-20261220-f73c50d026",
-    "daily-20261213-d9435b160c",
-    "daily-20261220-6c8a3d6f3a",
-    "daily-20261220-cbf59369aa",
-    "daily-20261220-5e09d106f5",
-    "daily-20261220-a21f5a18c9",
-    "daily-20261220-575c19a732",
-    "daily-20261201-696306cad3",
-    "daily-20261220-9bf40b15d0",
-    "daily-20261220-041997da85",
-    "daily-20261213-6ea087800f",
-    "daily-20261216-3b690f2d4b",
-    "daily-20261212-4d60be4de7",
-    "daily-20261212-c73b94e27b",
-    "daily-20261216-c0c63f2ec6",
-    "daily-20261211-92bf39e678",
-    "daily-20261216-152bf75898",
-    "daily-20261217-ef14955d44",
-    "daily-20261208-be1f717dba",
-    "daily-20261215-b3c539a989"
+    "daily-20261217-0e9b86d886",
+    "daily-20261220-e5243a5be0",
+    "daily-20261207-4313e3354e",
+    "daily-20261220-a6526008d5",
+    "daily-20261220-f6aa6395ef",
+    "daily-20261220-0003328207",
+    "daily-20261216-78760fa9c9",
+    "daily-20261220-2bd746e8f3",
+    "daily-20261217-6cd5aca34a",
+    "daily-20261220-66d11a73d3",
+    "daily-20261214-3b4957163c",
+    "daily-20261205-a2084434e4",
+    "daily-20261214-dcd530839e",
+    "daily-20261210-0f9040efd3",
+    "daily-20261208-a499c1323f",
+    "daily-20261214-f921b75dc6",
+    "daily-20261204-a901dec419",
+    "daily-20261217-ae2ead4d76",
+    "daily-20261215-eab74a1c42",
+    "daily-20261202-ab99fea8e4"
   ],
   "stories": [
     {
@@ -282,6 +281,24 @@
         "male": "./audio/clips/male/daily-20261220-5e09d106f5.mp3"
       },
       "updatedAt": "2026-12-20T01:21:08.087490+00:00"
+    },
+    {
+      "id": "daily-20261220-a6526008d5",
+      "topic": "金融",
+      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86215",
+      "date": "2026-12-20",
+      "publishedDate": "2026-12-20",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，伊朗以暴力和裸露为由禁售 GTA 6。伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 41,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261220-a6526008d5.mp3",
+        "male": "./audio/clips/male/daily-20261220-a6526008d5.mp3"
+      },
+      "updatedAt": "2026-12-20T14:42:48.296443+00:00"
     },
     {
       "id": "daily-20261219-061464f50e",
@@ -2496,24 +2513,6 @@
         "male": "./audio/clips/male/daily-20261203-fbe51ce5be.mp3"
       },
       "updatedAt": "2026-12-03T22:01:02.240926+00:00"
-    },
-    {
-      "id": "daily-20261202-99e40e55a7",
-      "topic": "金融",
-      "title": "碳定价：船舶估值的新市场信号",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。最近，Phys.org Earth报道了一条关于“碳定价：船舶估值的新市场信号”的新进展。具体是怎么回事呢？原来，随着国际航运碳排放法规的收紧，节能船舶的经济价值重新引起人们的关注。减少碳排放的技术不仅可以帮助船东遵守环境法规：它们还可以提高船舶的市场价值。船舶需要大量资本投资并持续使用数十年，这使得船舶采购和新造船订单成为主要的长期承诺。生态船舶的购买成本通常比传统船舶更高，因此一个重要的问题是对清洁技术的投资是否不仅可以降低运营成本，而且可以提高转售价值。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
-      "durationSec": 81,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261202-99e40e55a7.mp3",
-        "male": "./audio/clips/male/daily-20261202-99e40e55a7.mp3"
-      },
-      "updatedAt": "2026-12-02T06:05:42.264834+00:00"
     },
     {
       "id": "daily-20261202-ab99fea8e4",
