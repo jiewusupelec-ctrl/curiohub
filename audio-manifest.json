@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T01:32:25.418120+00:00",
+  "builtAt": "2026-12-21T18:02:47.256620+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,24 +8,25 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261221-c387d1b4ea",
-    "daily-20261211-704283a02e",
-    "daily-20261216-a59cc1eebc",
-    "daily-20261214-e7d81818df",
-    "daily-20261130-8e8f08a153",
-    "daily-20261219-de4ebe2cc5",
-    "daily-20261218-a1d9ad3847",
-    "daily-20261128-0830969252",
-    "daily-20261214-15b37a160d",
-    "daily-20261215-e5880ad4a2",
-    "daily-20261216-521a276946",
-    "daily-20261217-567b94be27",
-    "daily-20261212-691fd36461",
-    "daily-20261211-ef44f893a6",
-    "daily-20261216-d5e370baf8",
-    "daily-20261216-5caf097736",
-    "daily-20261217-efa62bc53d",
-    "daily-20261216-7d17032869"
+    "daily-20261221-65d496d8c7",
+    "daily-20261221-eb90202683",
+    "daily-20261209-0bb4777192",
+    "daily-20261221-b0c8cb45f3",
+    "daily-20261221-4147fbfba0",
+    "daily-20261221-3b6ced3b9f",
+    "daily-20261221-8bb6055ff5",
+    "daily-20261221-f7cab7917f",
+    "daily-20261221-92a15eaca0",
+    "daily-20261221-e44334c13e",
+    "daily-20261221-ac9e7a3356",
+    "daily-20261215-bf71911d77",
+    "daily-20261213-d9435b160c",
+    "daily-20261213-41b5248342",
+    "daily-20261215-10413ddc38",
+    "daily-20261220-5e09d106f5",
+    "daily-20261215-b3f09f4bc2",
+    "daily-20261215-a72d976dea",
+    "daily-20261206-941a42245c"
   ],
   "stories": [
     {
@@ -63,6 +64,258 @@
         "male": "./audio/clips/male/daily-20261221-c387d1b4ea.mp3"
       },
       "updatedAt": "2026-12-21T01:31:47.054133+00:00"
+    },
+    {
+      "id": "daily-20261221-4a00a6feb3",
+      "topic": "生物",
+      "title": "Asx 如何将染色质修饰酶引导至发育基因",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-asx-chromatin-enzyme-developmental-genes.html",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：Asx 如何将染色质修饰酶引导至发育基因。故事要从研究人员观察到的具体线索说起：事实上我们体内的每个细胞都包含相同的基因组。然而，为了执行其特定功能，不同的细胞类型必须在正确的时间激活正确的基因，同时保持其他基因关闭。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+      "durationSec": 85,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-4a00a6feb3.mp3",
+        "male": "./audio/clips/male/daily-20261221-4a00a6feb3.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:12.715794+00:00"
+    },
+    {
+      "id": "daily-20261221-92a15eaca0",
+      "topic": "科学",
+      "title": "科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍",
+      "source": "ScienceDaily Plants & Animals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Plants & Animals报道了一条关于“科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍”的新进展。具体是怎么回事呢？原来，研究人员发现，补充花粉中缺失的营养物质使蜂群能够将发育中的幼蜂数量提高到蛹期的 15 倍。最近对相关饲料进行的现场试验使冬季蜂群损失几乎减少了一半，揭示了改善蜜蜂营养的巨大潜力。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+      "durationSec": 68,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-92a15eaca0.mp3",
+        "male": "./audio/clips/male/daily-20261221-92a15eaca0.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:12.853001+00:00"
+    },
+    {
+      "id": "daily-20261221-8bb6055ff5",
+      "topic": "大自然",
+      "title": "我们现在知道侏罗纪时代听起来是什么样子了",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“我们现在知道侏罗纪时代听起来是什么样子了”的新进展。具体是怎么回事呢？原来，科学家利用中国内蒙古发现的昆虫化石重现了侏罗纪时代森林的声音。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+      "durationSec": 52,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-8bb6055ff5.mp3",
+        "male": "./audio/clips/male/daily-20261221-8bb6055ff5.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:13.819005+00:00"
+    },
+    {
+      "id": "daily-20261221-36ad2babf5",
+      "topic": "大自然",
+      "title": "由于冬季风暴威胁圣诞节旅行，美国西北部数千人断电",
+      "source": "BBC Science & Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据BBC Science & Environment的最新分享，由于冬季风暴威胁圣诞节旅行，美国西北部数千人断电。随着数百万人出行过圣诞节，本周美国将迎来更多雨、雪和强风。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 36,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-36ad2babf5.mp3",
+        "male": "./audio/clips/male/daily-20261221-36ad2babf5.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:13.920706+00:00"
+    },
+    {
+      "id": "daily-20261221-83f03ba3fb",
+      "topic": "科学",
+      "title": "研究发现办公室空气质量可能影响员工情绪",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-air-quality-offices-affect-employees.html",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Phys.org Earth报道了一条关于“研究发现办公室空气质量可能影响员工情绪”的新进展。具体是怎么回事呢？原来，在世界各地的开放式办公室中，员工一天中的大部分时间都在同样的灯光、同样的空气中度过。众所周知，灯光、温度和噪音对健康有影响，但一些不太明显的因素也可能是其中的一个因素：臭氧和房间里的人之间的化学反应。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+      "durationSec": 67,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-83f03ba3fb.mp3",
+        "male": "./audio/clips/male/daily-20261221-83f03ba3fb.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:14.907926+00:00"
+    },
+    {
+      "id": "daily-20261221-018a55fb9f",
+      "topic": "地理",
+      "title": "南极洲上空形成近50年来最大的臭氧空洞之一",
+      "source": "ScienceDaily Earth & Climate",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，ScienceDaily Earth & Climate报道了一条关于“南极洲上空形成近50年来最大的臭氧空洞之一”的新进展。具体是怎么回事呢？原来，在异常强大且持续的极地涡旋的推动下，南极洲的臭氧空洞已扩大到近半个世纪以来最大的面积之一。然而卫星观测揭示了令人欣慰的消息：臭氧层的长期恢复仍在正常进行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+      "durationSec": 62,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-018a55fb9f.mp3",
+        "male": "./audio/clips/male/daily-20261221-018a55fb9f.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:15.015943+00:00"
+    },
+    {
+      "id": "daily-20261221-e44334c13e",
+      "topic": "航天",
+      "title": "科学史上的今天（1968年）：阿波罗8号从佛罗里达州肯尼迪航天中心发射升空…",
+      "source": "维基百科 · 科学史上的今天",
+      "url": "https://en.wikipedia.org/wiki/Apollo_8",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1968年）：阿波罗8号从佛罗里达州肯尼迪航天中心发射升空…。阿波罗 8 号是第一艘离开地球引力影响范围的载人航天器，也是人类首次抵达月球的太空飞行。宇航员绕月球十圈没有着陆，然后返回地球。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 47,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-e44334c13e.mp3",
+        "male": "./audio/clips/male/daily-20261221-e44334c13e.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:16.385873+00:00"
+    },
+    {
+      "id": "daily-20261221-3b6ced3b9f",
+      "topic": "生物",
+      "title": "神经细胞中的一种蛋白质打破了捆绑规则",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，神经细胞中的一种蛋白质打破了捆绑规则。你知道这个老把戏——一根树枝折断，但一捆树枝却很坚固。事实证明，我们的神经细胞也使用类似的想法，但有一个巧妙的转变。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 40,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-3b6ced3b9f.mp3",
+        "male": "./audio/clips/male/daily-20261221-3b6ced3b9f.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:17.638702+00:00"
+    },
+    {
+      "id": "daily-20261221-b0c8cb45f3",
+      "topic": "地理",
+      "title": "随着磷虾渔业的转变，南极海冰的消失重塑了海洋生态系统",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“随着磷虾渔业的转变，南极海冰的消失重塑了海洋生态系统”的新进展。具体是怎么回事呢？原来，尽管南极洲地处偏远，但由于其对气候和养分流的全球影响，这片冰冷的大陆及其生态系统的发生与日常生活密切相关。它巨大的冰盖和周围的南大洋调节着整个地球的温度，其营养丰富的水域为浮游生物和其他微小生物提供了食物，这些生物构成了全球海洋食物网的基础。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+      "durationSec": 72,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-b0c8cb45f3.mp3",
+        "male": "./audio/clips/male/daily-20261221-b0c8cb45f3.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:17.739568+00:00"
+    },
+    {
+      "id": "daily-20261221-ac9e7a3356",
+      "topic": "太空",
+      "title": "APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系",
+      "source": "Spaceflight News · NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Spaceflight News · NASA报道了一条关于“APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系”的新进展。具体是怎么回事呢？原来，APOD 科学 APOD APOD：2026 年 12 月 21 日 – NGC… 今天的 APOD 存档提交索引 搜索日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。NGC 1365：。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+      "durationSec": 75,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-ac9e7a3356.mp3",
+        "male": "./audio/clips/male/daily-20261221-ac9e7a3356.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:18.026280+00:00"
+    },
+    {
+      "id": "daily-20261221-4147fbfba0",
+      "topic": "发明",
+      "title": "一项已有 72 年历史的发明可以解锁更强大的量子计算机",
+      "source": "ScienceDaily AI & Math",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。根据ScienceDaily AI & Math的最新分享，一项已有 72 年历史的发明可以解锁更强大的量子计算机。在激光出现之前发明的一项几乎被遗忘的技术可以帮助克服量子计算的最大挑战之一。科学家们开发出了一种基于金刚石的微波放大器，可以将微弱信号增强 1000 倍以上，同时增加的噪音却非常少。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-4147fbfba0.mp3",
+        "male": "./audio/clips/male/daily-20261221-4147fbfba0.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:19.712008+00:00"
+    },
+    {
+      "id": "daily-20261221-60a7c2cba1",
+      "topic": "简单政治",
+      "title": "悼念：94位献身于自然的生命",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，Mongabay Wildlife报道了一条关于“悼念：94位献身于自然的生命”的新进展。具体是怎么回事呢？原来，2026 年又是保护损失显着的一年。他们包括 Raoni Metuktire、Birutė Galdikas、Peter Raven 和 Ted Turner 等世界知名人士，以及 Justin Claude Rakotoarisoa、Marcilene Liana Guajajara、Mona Khalil 和 Filip Damen 等不太知名的人士。莉迪亚·莫克林霍夫 (Lydia Möcklinghoff) 和阿列克辛·科罗格利安 (Alexine Keuroghlian) 等人花了数十年时间主要研究一个单一的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
+      "durationSec": 76,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-60a7c2cba1.mp3",
+        "male": "./audio/clips/male/daily-20261221-60a7c2cba1.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:20.981206+00:00"
+    },
+    {
+      "id": "daily-20261221-f7cab7917f",
+      "topic": "简单政治",
+      "title": "城市垃圾可以解释为什么库马西的城市玉米田磷含量更高",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-city-kumasi-urban-maize-fields.html",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Phys.org Earth的最新分享，城市垃圾可以解释为什么库马西的城市玉米田磷含量更高。在快速发展的西非城市中，城市耕作的土壤正在被城市自身的废物所富集，这或许是无意的。哥廷根大学的一个研究小组发现，加纳库马西玉米田表土的磷含量是城市化影响最强的地区的两倍多，磷是农作物的主要养分。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 52,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-f7cab7917f.mp3",
+        "male": "./audio/clips/male/daily-20261221-f7cab7917f.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:21.082317+00:00"
+    },
+    {
+      "id": "daily-20261221-eb90202683",
+      "topic": "科技",
+      "title": "科学家发现了地球上生命可能起源的微小火花背后的秘密",
+      "source": "ScienceDaily Matter & Energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。根据ScienceDaily Matter & Energy的最新分享，科学家发现了地球上生命可能起源的微小火花背后的秘密。物理学家发现，环境碳基分子的极薄涂层可以控制碰撞粒子之间的电荷流动方式，从而解决了一个长期存在的科学谜团。这一突破可能有助于解释微小的电火花，这些火花可能启动了地球上的生命并促进了行星的形成。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 49,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261221-eb90202683.mp3",
+        "male": "./audio/clips/male/daily-20261221-eb90202683.mp3"
+      },
+      "updatedAt": "2026-12-21T18:02:21.185090+00:00"
     },
     {
       "id": "daily-20261220-cbf59369aa",
@@ -1487,24 +1740,6 @@
       "updatedAt": "2026-12-15T05:24:43.555200+00:00"
     },
     {
-      "id": "daily-20261215-b3c539a989",
-      "topic": "科学",
-      "title": "钻石不可能永远保持八倍音速",
-      "source": "ScienceDaily Matter & Energy",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "date": "2026-12-15",
-      "publishedDate": "2026-12-15",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily Matter & Energy的最新分享，钻石不可能永远保持八倍音速。科学家们用时速约 6,500 英里的铝弹丸轰击金刚石复合材料，发现了惊人的转变。在几微秒内，部分钻石转化为石墨，这有助于吸收和消散冲击能量。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261215-b3c539a989.mp3",
-        "male": "./audio/clips/male/daily-20261215-b3c539a989.mp3"
-      },
-      "updatedAt": "2026-12-15T05:24:45.150844+00:00"
-    },
-    {
       "id": "daily-20261215-a72d976dea",
       "topic": "大自然",
       "title": "从森林到草原，尽管气候极端，大多数未受干扰的生态系统仍在吸收碳",
@@ -1559,78 +1794,6 @@
       "updatedAt": "2026-12-14T10:09:36.619296+00:00"
     },
     {
-      "id": "daily-20261214-8221e6c908",
-      "topic": "生物",
-      "title": "呕吐物化石揭示了侏罗纪海怪的秘密生活",
-      "source": "ScienceDaily Plants & Animals",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“呕吐物化石揭示了侏罗纪海怪的秘密生活”的新进展。具体是怎么回事呢？原来，呕吐物化石显示，蛇颈龙很可能在深水中捕猎，然后游到海岸附近，排出难以消化的食物残渣。这一发现让我们得以一睹这些史前海洋爬行动物的秘密生活。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-      "durationSec": 61,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-8221e6c908.mp3",
-        "male": "./audio/clips/male/daily-20261214-8221e6c908.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:36.787232+00:00"
-    },
-    {
-      "id": "daily-20261214-78d1992f04",
-      "topic": "大自然",
-      "title": "在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“在南非，失踪已久的螃蟹的出现凸显了评估红树林恢复的新方法”的新进展。具体是怎么回事呢？原来，2026 年 1 月，一台摄像机对准南非印度洋海岸线的一片红树林地面，拍摄到一只小螃蟹侧身穿过沼泽沉积物。Cranuca inversa 是一种在红海和西印度洋海岸线发现的招潮蟹，南非科学家尚未对其进行明确记录。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-      "durationSec": 68,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-78d1992f04.mp3",
-        "male": "./audio/clips/male/daily-20261214-78d1992f04.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:37.763131+00:00"
-    },
-    {
-      "id": "daily-20261214-15b37a160d",
-      "topic": "科学",
-      "title": "加州沿海水域创纪录高温",
-      "source": "NASA Earth Observatory",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。今天我们要深入聊聊来自NASA Earth Observatory的一篇特别报道：加州沿海水域创纪录高温。故事要从研究人员观察到的具体线索说起：厄尔尼诺现象在持续的海洋热浪之后到来，导致海面温度创下历史新高。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-      "durationSec": 76,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-15b37a160d.mp3",
-        "male": "./audio/clips/male/daily-20261214-15b37a160d.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:37.931827+00:00"
-    },
-    {
-      "id": "daily-20261214-43e45db7ab",
-      "topic": "大自然",
-      "title": "威胁某些珊瑚礁的海洋热浪可以提前数年预测",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：威胁某些珊瑚礁的海洋热浪可以提前数年预测。故事要从研究人员观察到的具体线索说起：来自釜山国立大学和韩国 IBS 气候物理中心 (ICCP) 的国际科学家团队在《自然通讯》上发表的一项研究表明，可以提前数月至数年预测威胁珊瑚礁的海洋热浪。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-      "durationSec": 82,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-43e45db7ab.mp3",
-        "male": "./audio/clips/male/daily-20261214-43e45db7ab.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:38.089305+00:00"
-    },
-    {
       "id": "daily-20261214-37770fac6e",
       "topic": "太空",
       "title": "科学史上的今天（1972年）：在完成阿波罗17号的第三次舱外活动后，美国宇…",
@@ -1649,24 +1812,6 @@
       "updatedAt": "2026-12-14T10:09:40.005224+00:00"
     },
     {
-      "id": "daily-20261214-df7fcfe016",
-      "topic": "生物",
-      "title": "分身青蛙揭示了不同的进化起源",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，分身青蛙揭示了不同的进化起源。夏威夷大学马诺阿生命科学学院的研究人员发现了一个新的树蛙属（密切相关物种的分类群）。这一发现揭示了进化史上一个以前未被认识的分支，并表明当不同的动物群体看起来几乎相同时，生物多样性可能会被忽视。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 48,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-df7fcfe016.mp3",
-        "male": "./audio/clips/male/daily-20261214-df7fcfe016.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:40.159646+00:00"
-    },
-    {
       "id": "daily-20261214-3b4957163c",
       "topic": "航天",
       "title": "一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境",
@@ -1683,42 +1828,6 @@
         "male": "./audio/clips/male/daily-20261214-3b4957163c.mp3"
       },
       "updatedAt": "2026-12-14T10:09:42.001029+00:00"
-    },
-    {
-      "id": "daily-20261214-e7d81818df",
-      "topic": "地理",
-      "title": "科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
-      "date": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1911年）：挪威探险家罗尔德·阿蒙森和他的团队成为第一批…。罗尔德·恩格尔布雷特·格拉夫宁·阿蒙森是一位挪威极地探险家。他是南极探险英雄时代的关键人物。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261214-e7d81818df.mp3",
-        "male": "./audio/clips/male/daily-20261214-e7d81818df.mp3"
-      },
-      "updatedAt": "2026-12-14T10:09:43.379957+00:00"
-    },
-    {
-      "id": "daily-20261213-763a340d50",
-      "topic": "地理",
-      "title": "鼠兔本世纪可能会从落基山国家公园消失",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
-      "date": "2026-12-13",
-      "publishedDate": "2026-12-13",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Phys.org Biology的最新分享，鼠兔本世纪可能会从落基山国家公园消失。在科罗拉多落基山脉的高处，一群美国鼠兔的衰老速度似乎比美国人口的衰老速度还要快。在科罗拉多州博尔德县尼沃特岭的一项长期研究中，从 1981 年到 2020 年的短短 40 年里，幼年鼠兔与成年鼠兔的比例从近 3 比 1 下降到不到 1 比 2。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 52,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261213-763a340d50.mp3",
-        "male": "./audio/clips/male/daily-20261213-763a340d50.mp3"
-      },
-      "updatedAt": "2026-12-13T00:20:02.238453+00:00"
     },
     {
       "id": "daily-20261213-6ea087800f",
@@ -2351,24 +2460,6 @@
       "updatedAt": "2026-12-04T11:12:47.087676+00:00"
     },
     {
-      "id": "daily-20261204-ca94874816",
-      "topic": "科技",
-      "title": "牛津大学科学家发现了一种打破太阳能基本规则的材料",
-      "source": "ScienceDaily Matter & Energy",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-      "date": "2026-12-04",
-      "publishedDate": "2026-12-04",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。根据ScienceDaily Matter & Energy的最新分享，牛津大学科学家发现了一种打破太阳能基本规则的材料。科学家们发现了一种不寻常的半导体，它能强烈吸收阳光，同时与具有类似光吸收能力的传统材料相比，电荷损失率降低约 75%。这一突破挑战了太阳能的根本限制，并可能解锁新一代更高效的太阳能电池板。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 49,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261204-ca94874816.mp3",
-        "male": "./audio/clips/male/daily-20261204-ca94874816.mp3"
-      },
-      "updatedAt": "2026-12-04T11:12:48.925786+00:00"
-    },
-    {
       "id": "daily-20261204-11cb51e6d9",
       "topic": "航天",
       "title": "宇航员安装 IROSA",
@@ -2441,24 +2532,6 @@
       "updatedAt": "2026-12-04T11:12:54.239958+00:00"
     },
     {
-      "id": "daily-20261204-104d939b4e",
-      "topic": "太空",
-      "title": "韦伯揭示了超新星遗迹的新细节",
-      "source": "NASA Image of the Day",
-      "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
-      "date": "2026-12-04",
-      "publishedDate": "2026-12-04",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自NASA Image of the Day的一篇特别报道：韦伯揭示了超新星遗迹的新细节。故事要从研究人员观察到的具体线索说起：美国宇航局的詹姆斯·韦伯太空望远镜揭示了构成仙后座 A 的炽热尘埃。其尘埃的成分为了解仙后座 A 的原始恒星结构提供了线索。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
-      "durationSec": 82,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261204-104d939b4e.mp3",
-        "male": "./audio/clips/male/daily-20261204-104d939b4e.mp3"
-      },
-      "updatedAt": "2026-12-04T11:12:59.949716+00:00"
-    },
-    {
       "id": "daily-20261203-56d3ee5814",
       "topic": "金融",
       "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
@@ -2495,24 +2568,6 @@
       "updatedAt": "2026-12-03T10:26:05.934551+00:00"
     },
     {
-      "id": "daily-20261203-fbe51ce5be",
-      "topic": "航天",
-      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86068",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据Solidot 奇客科学的最新分享，亚马逊与 Blue Origin 签订 120 次发射合同。Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 56,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261203-fbe51ce5be.mp3",
-        "male": "./audio/clips/male/daily-20261203-fbe51ce5be.mp3"
-      },
-      "updatedAt": "2026-12-03T22:01:02.240926+00:00"
-    },
-    {
       "id": "daily-20261202-ab99fea8e4",
       "topic": "简单政治",
       "title": "新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录",
@@ -2547,60 +2602,6 @@
         "male": "./audio/clips/male/daily-20261201-4893106bbd.mp3"
       },
       "updatedAt": "2026-12-01T11:08:32.570184+00:00"
-    },
-    {
-      "id": "daily-20261201-696306cad3",
-      "topic": "简单政治",
-      "title": "黑洞碰撞可能遵循一个令人惊讶的简单自然法则",
-      "source": "ScienceDaily Matter & Energy",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据ScienceDaily Matter & Energy的最新分享，黑洞碰撞可能遵循一个令人惊讶的简单自然法则。物理学家可能发现了一个令人惊讶的简单规则，它控制着宇宙中最剧烈的现象之一：黑洞碰撞。研究人员发现，熵最大化原理可以非常准确地预测由此产生的黑洞的质量和自旋，而不是依赖极其复杂的计算。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 51,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-696306cad3.mp3",
-        "male": "./audio/clips/male/daily-20261201-696306cad3.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:35.227306+00:00"
-    },
-    {
-      "id": "daily-20261130-8e8f08a153",
-      "topic": "发明",
-      "title": "微软将弃用其 Telnet 应用",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86028",
-      "date": "2026-11-30",
-      "publishedDate": "2026-11-30",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，微软将弃用其 Telnet 应用。微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 37,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261130-8e8f08a153.mp3",
-        "male": "./audio/clips/male/daily-20261130-8e8f08a153.mp3"
-      },
-      "updatedAt": "2026-11-30T21:33:59.765927+00:00"
-    },
-    {
-      "id": "daily-20261128-0830969252",
-      "topic": "简单政治",
-      "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86018",
-      "date": "2026-11-28",
-      "publishedDate": "2026-11-28",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。根据Solidot 奇客科学的最新分享，能在PC上启动的 Lisp machine 仅 7KB 还带个打方块。Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 57,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261128-0830969252.mp3",
-        "male": "./audio/clips/male/daily-20261128-0830969252.mp3"
-      },
-      "updatedAt": "2026-11-28T17:02:31.939206+00:00"
     }
   ],
   "verifiedClipCount": 286
