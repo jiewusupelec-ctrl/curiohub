@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261222-53371d2f07",
+    "topic": "科学",
+    "title": "darktable 5.8.0 释出",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86226",
+    "date": "2026-12-22",
+    "publishedDate": "2026-12-22",
+    "lengthCategory": "medium",
+    "durationSec": 73,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，darktable 5.8.0 释出。照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-53371d2f07.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-53371d2f07.mp3"
+    }
+  },
+  {
+    "id": "daily-20261222-9a70c90235",
+    "topic": "科学",
+    "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将…",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86221",
+    "date": "2026-12-22",
+    "publishedDate": "2026-12-22",
+    "lengthCategory": "medium",
+    "durationSec": 115,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将…。故事要从研究人员观察到的具体线索说起：密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-9a70c90235.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-9a70c90235.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-92a15eaca0",
     "topic": "科学",
     "title": "科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-ef52fd8e58.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-ef52fd8e58.mp3"
-    }
-  },
-  {
-    "id": "daily-20261218-b86f5f5e0b",
-    "topic": "科学",
-    "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86198",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "short",
-    "durationSec": 58,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，中国团队在高压下观测到 270 K 及以上的超导转变。吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-b86f5f5e0b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-b86f5f5e0b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261218-05f7a2d1fb",
-    "topic": "科学",
-    "title": "Adobe 为其应用加入生成式 AI 关闭开关",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86197",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，Solidot 奇客科学报道了一条关于“Adobe 为其应用加入生成式 AI 关闭开关”的新进展。具体是怎么回事呢？原来，面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 Photoshop 2027。生成式 AI 开关已提供给 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。Illustrator 和 InDesign 以及 Premiere 和 After Effects 也将在未来几个月提供该选项。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-05f7a2d1fb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-05f7a2d1fb.mp3"
     }
   },
   {
@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261222-9156ebb30d",
+    "topic": "AI",
+    "title": "日本智能手机竞争法生效一年之后佣金下降",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86225",
+    "date": "2026-12-22",
+    "publishedDate": "2026-12-22",
+    "lengthCategory": "medium",
+    "durationSec": 90,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“日本智能手机竞争法生效一年之后佣金下降”的新进展。具体是怎么回事呢？原来，日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-9156ebb30d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-9156ebb30d.mp3"
+    }
+  },
+  {
+    "id": "daily-20261222-70c18cbd15",
+    "topic": "AI",
+    "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86224",
+    "date": "2026-12-22",
+    "publishedDate": "2026-12-22",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，AI 辅助论文中的引用错误在 2026 年显著减少。AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-70c18cbd15.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-70c18cbd15.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-65d496d8c7",
     "topic": "AI",
     "title": "大部分 985 高校研究生新生人数超过本科",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-bb05b56bdc.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-bb05b56bdc.mp3"
-    }
-  },
-  {
-    "id": "daily-20261218-3cadacb0f0",
-    "topic": "AI",
-    "title": "Google 将允许美国学校退出 AI Mode",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86191",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "short",
-    "durationSec": 61,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，Google 将允许美国学校退出 AI Mode。一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overviews，家长同时也将有权禁用其 AI 聊天机器人 Gemini。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-3cadacb0f0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-3cadacb0f0.mp3"
-    }
-  },
-  {
-    "id": "daily-20261218-cc49f013b1",
-    "topic": "AI",
-    "title": "英国手语新增 100 个 AI 相关词汇",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86201",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“英国手语新增 100 个 AI 相关词汇”的新进展。具体是怎么回事呢？原来，英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-cc49f013b1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-cc49f013b1.mp3"
     }
   },
   {
