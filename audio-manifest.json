@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T03:29:42.415653+00:00",
+  "builtAt": "2026-12-22T16:01:13.967742+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,22 +8,23 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261206-f5bc81d090",
-    "daily-20261220-6c8a3d6f3a",
-    "daily-20261220-cbf59369aa",
-    "daily-20261207-d540a6be3b",
-    "daily-20261219-8972ab85fb",
-    "daily-20261220-2bd746e8f3",
-    "daily-20261215-90566a2c61",
-    "daily-20261222-9a70c90235",
-    "daily-20261217-4f14de5527",
-    "daily-20261209-1d160a6bac",
-    "daily-20261222-9156ebb30d",
-    "daily-20261209-9bf090e5ca",
-    "daily-20261203-56d3ee5814",
-    "daily-20261219-52e1dde8fb",
-    "daily-20261215-0b8cdfecbc",
-    "daily-20261220-a21f5a18c9"
+    "daily-20261210-0f9040efd3",
+    "daily-20261208-a499c1323f",
+    "daily-20261220-f6aa6395ef",
+    "daily-20261207-b46b873c8c",
+    "daily-20261218-11d20d653a",
+    "daily-20261221-36ad2babf5",
+    "daily-20261222-9a96a97ee2",
+    "daily-20261222-53371d2f07",
+    "daily-20261212-62f63e97aa",
+    "daily-20261211-a828fe881e",
+    "daily-20261222-70c18cbd15",
+    "daily-20261218-95d3dbadb9",
+    "daily-20261217-4709e45969",
+    "daily-20261217-f6bcb48726",
+    "daily-20261216-5caf097736",
+    "daily-20261217-ae2ead4d76",
+    "daily-20261217-a7b5d129bc"
   ],
   "stories": [
     {
@@ -97,6 +98,24 @@
         "male": "./audio/clips/male/daily-20261222-9a70c90235.mp3"
       },
       "updatedAt": "2026-12-22T03:29:17.048666+00:00"
+    },
+    {
+      "id": "daily-20261222-9a96a97ee2",
+      "topic": "简单政治",
+      "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86231",
+      "date": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Solidot 奇客科学的最新分享，EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容。EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 54,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261222-9a96a97ee2.mp3",
+        "male": "./audio/clips/male/daily-20261222-9a96a97ee2.mp3"
+      },
+      "updatedAt": "2026-12-22T16:00:31.961555+00:00"
     },
     {
       "id": "daily-20261221-65d496d8c7",
@@ -2581,24 +2600,6 @@
         "male": "./audio/clips/male/daily-20261202-ab99fea8e4.mp3"
       },
       "updatedAt": "2026-12-02T06:05:44.037747+00:00"
-    },
-    {
-      "id": "daily-20261201-4893106bbd",
-      "topic": "简单政治",
-      "title": "新拨款支持南部非洲六个主要保护区的当地管理",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
-      "date": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，Mongabay Wildlife报道了一条关于“新拨款支持南部非洲六个主要保护区的当地管理”的新进展。具体是怎么回事呢？原来，和平公园基金会是一家致力于保护南部非洲自然保护区的非营利组织，已获得 2920 万美元的赠款，用于加强该地区六个重要保护区的当地管理。这笔资金来自美国罗伯·沃尔顿基金会（Rob Walton Foundation）——由沃尔玛前董事长、美国零售商创始人的儿子建立——。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-      "durationSec": 70,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261201-4893106bbd.mp3",
-        "male": "./audio/clips/male/daily-20261201-4893106bbd.mp3"
-      },
-      "updatedAt": "2026-12-01T11:08:32.570184+00:00"
     }
   ],
   "verifiedClipCount": 286

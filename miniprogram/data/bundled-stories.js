@@ -1355,6 +1355,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261222-9a96a97ee2",
+    "topic": "简单政治",
+    "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86231",
+    "date": "2026-12-22",
+    "publishedDate": "2026-12-22",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Solidot 奇客科学的最新分享，EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容。EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-9a96a97ee2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-9a96a97ee2.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-60a7c2cba1",
     "topic": "简单政治",
     "title": "悼念：94位献身于自然的生命",
@@ -1464,22 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-16e96128aa.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-16e96128aa.mp3"
-    }
-  },
-  {
-    "id": "daily-20261208-be1f717dba",
-    "topic": "简单政治",
-    "title": "研究认为冲浪保护法需要五项指导原则",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-surf-law-principles.html",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "lengthCategory": "medium",
-    "durationSec": 83,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：研究认为冲浪保护法需要五项指导原则。故事要从研究人员观察到的具体线索说起：《海岸管理》杂志最近发表的一篇论文将杰西·赖布利希 (Jesse Reiblich) 在冲浪保护和法律方面的专业知识集中在冲浪线上。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261208-be1f717dba.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261208-be1f717dba.mp3"
     }
   }
 ];
