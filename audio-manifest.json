@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:50:13.309490+00:00",
+  "builtAt": "2026-12-23T15:54:44.959997+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,23 +8,23 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261209-0bb4777192",
-    "daily-20261219-d67b3067e2",
-    "daily-20261213-be79873367",
-    "daily-20261216-152bf75898",
-    "daily-20261220-575c19a732",
-    "daily-20261208-be1f717dba",
-    "daily-20261223-f40f472d73",
-    "daily-20261213-0bc5b8133e",
-    "daily-20261215-44556536f3",
-    "daily-20261223-de229d5938",
-    "daily-20261211-f7428314b5",
-    "daily-20261212-c73b94e27b",
-    "daily-20261215-aa0a6f1e0a",
-    "daily-20261211-92bf39e678",
-    "daily-20261217-efa62bc53d",
-    "daily-20261221-8bb6055ff5",
-    "daily-20261217-e5b8d11592"
+    "daily-20261223-d4ec59d1db",
+    "daily-20261221-b0c8cb45f3",
+    "daily-20261223-7c9b6df50f",
+    "daily-20261219-8972ab85fb",
+    "daily-20261217-ef14955d44",
+    "daily-20261215-16e96128aa",
+    "daily-20261223-3155f11d17",
+    "daily-20261223-c0ca51f7e1",
+    "daily-20261219-80795a4d96",
+    "daily-20261223-ff4aac79c7",
+    "daily-20261212-691fd36461",
+    "daily-20261203-56d3ee5814",
+    "daily-20261221-018a55fb9f",
+    "daily-20261207-d540a6be3b",
+    "daily-20261221-4a00a6feb3",
+    "daily-20261218-a1d9ad3847",
+    "daily-20261204-b7820f687b"
   ],
   "stories": [
     {
@@ -98,6 +98,60 @@
         "male": "./audio/clips/male/daily-20261223-ff4aac79c7.mp3"
       },
       "updatedAt": "2026-12-23T02:49:50.059582+00:00"
+    },
+    {
+      "id": "daily-20261223-d4ec59d1db",
+      "topic": "金融",
+      "title": "法官裁决索尼无需向 PS5 买家退还关税",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86239",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，法官裁决索尼无需向 PS5 买家退还关税。索尼将获得 5 亿美元的关税退款，法官裁定，索尼无需将这笔钱分给多掏了数百美元购买 PS5 游戏机的消费者。去年美国在全球大规模征收关税，索尼等公司据此提高了相关产品的售价。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 48,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-d4ec59d1db.mp3",
+        "male": "./audio/clips/male/daily-20261223-d4ec59d1db.mp3"
+      },
+      "updatedAt": "2026-12-23T15:54:09.368319+00:00"
+    },
+    {
+      "id": "daily-20261223-c0ca51f7e1",
+      "topic": "航天",
+      "title": "国际空间站冷却泵故障，将执行紧急太空行走更换",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86237",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据Solidot 奇客科学的最新分享，国际空间站冷却泵故障，将执行紧急太空行走更换。国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 43,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-c0ca51f7e1.mp3",
+        "male": "./audio/clips/male/daily-20261223-c0ca51f7e1.mp3"
+      },
+      "updatedAt": "2026-12-23T15:54:17.270949+00:00"
+    },
+    {
+      "id": "daily-20261223-7c9b6df50f",
+      "topic": "发明",
+      "title": "任天堂发布《塞尔达传说》真人版的首支预告片",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86236",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。最近，Solidot 奇客科学报道了一条关于“任天堂发布《塞尔达传说》真人版的首支预告片”的新进展。具体是怎么回事呢？原来，任天堂发布了与索尼影业合作制作《塞尔达传说》真人版电影的首支预告片。电影制作人为任天堂的传奇设计师宫本茂以及漫威工作室创始人 Avi Arad，导演为执导过《移动迷宫》三部曲的 Wes Ball，编剧为《侏罗纪世界》三部曲的 Derek Connolly。电影主角塞尔达公主由 Bo Bragason 饰演，林克由 Benjamin Evan Ainsworth 饰演，预告片公布了其他多名角色的扮演者——Uli Latukefu 饰演 Ganondorf，Dichen Lachman 饰演 Impa，Sam Neill 饰演 King Rhoam ，Simon Helberg 饰演 Beedle。预告片展现了《塞尔达传说》故事发生地海拉鲁，相关场景取材自多部《塞尔达传说》游戏，包含了《时之笛》、《旷野之息》、《王国之泪》等作品的元素。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
+      "durationSec": 95,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-7c9b6df50f.mp3",
+        "male": "./audio/clips/male/daily-20261223-7c9b6df50f.mp3"
+      },
+      "updatedAt": "2026-12-23T15:54:19.594092+00:00"
     },
     {
       "id": "daily-20261222-53371d2f07",
@@ -2476,24 +2530,6 @@
       "updatedAt": "2026-12-04T11:12:47.087676+00:00"
     },
     {
-      "id": "daily-20261204-11cb51e6d9",
-      "topic": "航天",
-      "title": "宇航员安装 IROSA",
-      "source": "NASA Image of the Day",
-      "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-      "date": "2026-12-04",
-      "publishedDate": "2026-12-04",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“宇航员安装 IROSA”的新进展。具体是怎么回事呢？原来，2026 年，另外部署了两个国际空间站滚出式太阳能电池阵列 (IROSA)，将研究和运营所需的电力增加了 160 千瓦以上。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
-      "durationSec": 53,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261204-11cb51e6d9.mp3",
-        "male": "./audio/clips/male/daily-20261204-11cb51e6d9.mp3"
-      },
-      "updatedAt": "2026-12-04T11:12:50.205576+00:00"
-    },
-    {
       "id": "daily-20261204-099f2eeb11",
       "topic": "金融",
       "title": "拯救猎豹需要转变保护思维和继任计划（分析）",
@@ -2530,24 +2566,6 @@
       "updatedAt": "2026-12-04T11:12:54.239520+00:00"
     },
     {
-      "id": "daily-20261204-a901dec419",
-      "topic": "发明",
-      "title": "Mastodon 5.0 释出",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86076",
-      "date": "2026-12-04",
-      "publishedDate": "2026-12-04",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，Mastodon 5.0 释出。去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 57,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261204-a901dec419.mp3",
-        "male": "./audio/clips/male/daily-20261204-a901dec419.mp3"
-      },
-      "updatedAt": "2026-12-04T11:12:54.239958+00:00"
-    },
-    {
       "id": "daily-20261203-56d3ee5814",
       "topic": "金融",
       "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
@@ -2564,24 +2582,6 @@
         "male": "./audio/clips/male/daily-20261203-56d3ee5814.mp3"
       },
       "updatedAt": "2026-12-03T10:25:52.076747+00:00"
-    },
-    {
-      "id": "daily-20261203-67b41f5db7",
-      "topic": "金融",
-      "title": "玩家在 Steam 上减少原价购买游戏",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86058",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，玩家在 Steam 上减少原价购买游戏。对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 52,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261203-67b41f5db7.mp3",
-        "male": "./audio/clips/male/daily-20261203-67b41f5db7.mp3"
-      },
-      "updatedAt": "2026-12-03T10:26:05.934551+00:00"
     },
     {
       "id": "daily-20261202-ab99fea8e4",
