@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T16:01:13.967742+00:00",
+  "builtAt": "2026-12-23T02:50:13.309490+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,25 +8,97 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261210-0f9040efd3",
-    "daily-20261208-a499c1323f",
-    "daily-20261220-f6aa6395ef",
-    "daily-20261207-b46b873c8c",
-    "daily-20261218-11d20d653a",
-    "daily-20261221-36ad2babf5",
-    "daily-20261222-9a96a97ee2",
-    "daily-20261222-53371d2f07",
-    "daily-20261212-62f63e97aa",
-    "daily-20261211-a828fe881e",
-    "daily-20261222-70c18cbd15",
-    "daily-20261218-95d3dbadb9",
-    "daily-20261217-4709e45969",
-    "daily-20261217-f6bcb48726",
-    "daily-20261216-5caf097736",
-    "daily-20261217-ae2ead4d76",
-    "daily-20261217-a7b5d129bc"
+    "daily-20261209-0bb4777192",
+    "daily-20261219-d67b3067e2",
+    "daily-20261213-be79873367",
+    "daily-20261216-152bf75898",
+    "daily-20261220-575c19a732",
+    "daily-20261208-be1f717dba",
+    "daily-20261223-f40f472d73",
+    "daily-20261213-0bc5b8133e",
+    "daily-20261215-44556536f3",
+    "daily-20261223-de229d5938",
+    "daily-20261211-f7428314b5",
+    "daily-20261212-c73b94e27b",
+    "daily-20261215-aa0a6f1e0a",
+    "daily-20261211-92bf39e678",
+    "daily-20261217-efa62bc53d",
+    "daily-20261221-8bb6055ff5",
+    "daily-20261217-e5b8d11592"
   ],
   "stories": [
+    {
+      "id": "daily-20261223-3155f11d17",
+      "topic": "科学",
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86234",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，化学家将空气中的二氧化碳转变为可回收塑料。塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 41,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-3155f11d17.mp3",
+        "male": "./audio/clips/male/daily-20261223-3155f11d17.mp3"
+      },
+      "updatedAt": "2026-12-23T02:49:23.121575+00:00"
+    },
+    {
+      "id": "daily-20261223-de229d5938",
+      "topic": "AI",
+      "title": "研究人员开发出最节能的大模型",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86233",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“研究人员开发出最节能的大模型”的新进展。具体是怎么回事呢？原来，加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 82,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-de229d5938.mp3",
+        "male": "./audio/clips/male/daily-20261223-de229d5938.mp3"
+      },
+      "updatedAt": "2026-12-23T02:49:32.297193+00:00"
+    },
+    {
+      "id": "daily-20261223-f40f472d73",
+      "topic": "科学",
+      "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86230",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，Meta 被控上传了 82 TiB 安娜的档案盗版书库。根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 57,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-f40f472d73.mp3",
+        "male": "./audio/clips/male/daily-20261223-f40f472d73.mp3"
+      },
+      "updatedAt": "2026-12-23T02:49:46.595088+00:00"
+    },
+    {
+      "id": "daily-20261223-ff4aac79c7",
+      "topic": "AI",
+      "title": "Anthropic 对模型的安全限制引发广泛争议",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86229",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“Anthropic 对模型的安全限制引发广泛争议”的新进展。具体是怎么回事呢？原来，Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+      "durationSec": 71,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261223-ff4aac79c7.mp3",
+        "male": "./audio/clips/male/daily-20261223-ff4aac79c7.mp3"
+      },
+      "updatedAt": "2026-12-23T02:49:50.059582+00:00"
+    },
     {
       "id": "daily-20261222-53371d2f07",
       "topic": "科学",
@@ -35,7 +107,7 @@
       "url": "https://www.solidot.org/story?sid=86226",
       "date": "2026-12-22",
       "publishedDate": "2026-12-22",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，darktable 5.8.0 释出。照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 73,
@@ -53,7 +125,7 @@
       "url": "https://www.solidot.org/story?sid=86225",
       "date": "2026-12-22",
       "publishedDate": "2026-12-22",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“日本智能手机竞争法生效一年之后佣金下降”的新进展。具体是怎么回事呢？原来，日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
       "durationSec": 90,
@@ -71,7 +143,7 @@
       "url": "https://www.solidot.org/story?sid=86224",
       "date": "2026-12-22",
       "publishedDate": "2026-12-22",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，AI 辅助论文中的引用错误在 2026 年显著减少。AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 54,
@@ -89,7 +161,7 @@
       "url": "https://www.solidot.org/story?sid=86221",
       "date": "2026-12-22",
       "publishedDate": "2026-12-22",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将…。故事要从研究人员观察到的具体线索说起：密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
       "durationSec": 115,
@@ -107,7 +179,7 @@
       "url": "https://www.solidot.org/story?sid=86231",
       "date": "2026-12-22",
       "publishedDate": "2026-12-22",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Solidot 奇客科学的最新分享，EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容。EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 54,
@@ -1144,24 +1216,6 @@
       "updatedAt": "2026-12-17T02:44:34.190683+00:00"
     },
     {
-      "id": "daily-20261217-3194a670ef",
-      "topic": "科学",
-      "title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86179",
-      "date": "2026-12-17",
-      "publishedDate": "2026-12-17",
-      "isToday": false,
-      "lengthCategory": "long",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：趋势科技成为正在进行的 IIS 漏洞攻击的受害者。故事要从研究人员观察到的具体线索说起：安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始利用自动化工具攻击未及时打上补丁的 IIS 服务器。而安全公司趋势科技的 IIS 服务器在这一波攻击中遭到入侵，导致用户信息泄露。趋势科技日本公司周二发表声明，一台面向日本市场的资源服务器遭到入侵，逾 5 万项资产可能受到影响。泄露的数据涉及公司的合作伙伴门户，具体包括姓名、公司名称、电子邮件地址、用户名以及合作伙伴门户的登录密码。合作伙伴门户旨在为业务合作伙伴提供销售工具、培训资源、许可信息以及潜在客户开发活动等。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
-      "durationSec": 130,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261217-3194a670ef.mp3",
-        "male": "./audio/clips/male/daily-20261217-3194a670ef.mp3"
-      },
-      "updatedAt": "2026-12-17T02:44:46.433094+00:00"
-    },
-    {
       "id": "daily-20261217-ef14955d44",
       "topic": "大自然",
       "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
@@ -1342,24 +1396,6 @@
       "updatedAt": "2026-12-17T15:15:45.172467+00:00"
     },
     {
-      "id": "daily-20261217-cf1ff16686",
-      "topic": "AI",
-      "title": "英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html",
-      "date": "2026-12-17",
-      "publishedDate": "2026-12-17",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据TechXplore AI的最新分享，英国命令 Meta 让竞争对手的人工智能代理使用 WhatsApp。英国竞争监管机构表示，Meta 必须允许竞争对手的人工智能代理使用其消息平台 WhatsApp，因为它正在调查这家美国科技巨头是否滥用其主导地位。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 42,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261217-cf1ff16686.mp3",
-        "male": "./audio/clips/male/daily-20261217-cf1ff16686.mp3"
-      },
-      "updatedAt": "2026-12-17T15:15:45.512865+00:00"
-    },
-    {
       "id": "daily-20261217-96ab414674",
       "topic": "金融",
       "title": "中国碳排放预计十年来首次下降",
@@ -1376,24 +1412,6 @@
         "male": "./audio/clips/male/daily-20261217-96ab414674.mp3"
       },
       "updatedAt": "2026-12-17T15:15:45.514189+00:00"
-    },
-    {
-      "id": "daily-20261216-63a6190542",
-      "topic": "科学",
-      "title": "当海龟吃草休息时，海草草甸会反弹",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
-      "date": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Phys.org Biology的最新分享，当海龟吃草休息时，海草草甸会反弹。埃迪斯科文大学 (ECU) 的最新研究表明，当海龟不再吃草时，海草草甸具有显着的恢复潜力。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 36,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261216-63a6190542.mp3",
-        "male": "./audio/clips/male/daily-20261216-63a6190542.mp3"
-      },
-      "updatedAt": "2026-12-16T03:49:50.138759+00:00"
     },
     {
       "id": "daily-20261216-78760fa9c9",
@@ -1466,24 +1484,6 @@
         "male": "./audio/clips/male/daily-20261216-5b27956bf3.mp3"
       },
       "updatedAt": "2026-12-16T03:49:53.210895+00:00"
-    },
-    {
-      "id": "daily-20261216-d7b10f9c59",
-      "topic": "AI",
-      "title": "人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案",
-      "source": "TechXplore AI",
-      "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
-      "date": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，TechXplore AI报道了一条关于“人工智能模型可以创造性地思考吗？科学家们给他们喂了假宇宙来找出答案”的新进展。具体是怎么回事呢？原来，填补我们对宇宙知识的空白——从宇宙的起源到将宇宙分开的神秘暗能量——不仅需要技术知识和数据，还需要创造力和创新思维。这是人工智能可以提供的东西，还是它受到训练数据的限制而无法根据对宇宙的新观察提出新的物理学。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-      "durationSec": 69,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261216-d7b10f9c59.mp3",
-        "male": "./audio/clips/male/daily-20261216-d7b10f9c59.mp3"
-      },
-      "updatedAt": "2026-12-16T03:49:55.595319+00:00"
     },
     {
       "id": "daily-20261216-152bf75898",

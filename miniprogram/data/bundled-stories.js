@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261223-3155f11d17",
+    "topic": "科学",
+    "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86234",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-23",
+    "lengthCategory": "short",
+    "durationSec": 41,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，化学家将空气中的二氧化碳转变为可回收塑料。塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-3155f11d17.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-3155f11d17.mp3"
+    }
+  },
+  {
+    "id": "daily-20261223-f40f472d73",
+    "topic": "科学",
+    "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86230",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-23",
+    "lengthCategory": "short",
+    "durationSec": 57,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，Meta 被控上传了 82 TiB 安娜的档案盗版书库。根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-f40f472d73.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-f40f472d73.mp3"
+    }
+  },
+  {
     "id": "daily-20261222-53371d2f07",
     "topic": "科学",
     "title": "darktable 5.8.0 释出",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-9bf40b15d0.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-9bf40b15d0.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-4349a8f51f",
-    "topic": "科学",
-    "title": "科学家发现一种奇怪的北极微生物，它像动物一样进食，像植物一样捕获碳",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily Earth & Climate的最新分享，科学家发现一种奇怪的北极微生物，它像动物一样进食，像植物一样捕获碳。一种新发现的北极细菌似乎具有非凡的生存策略，结合了植物和动物的特征。遗传证据表明，它利用丙酮将二氧化碳纳入新陈代谢，同时从阳光中获取能量。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-4349a8f51f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-4349a8f51f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-ef52fd8e58",
-    "topic": "科学",
-    "title": "工程师创造了革命性的新声音技术，可以改变音乐",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily Matter & Energy报道了一条关于“工程师创造了革命性的新声音技术，可以改变音乐”的新进展。具体是怎么回事呢？原来，研究人员开发了一种革命性的扬声器技术，可以操纵空气中的声波，产生丰富、身临其境的音频效果，而无需移动部件。这项创新可以开辟音乐制作和表演的全新领域。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-ef52fd8e58.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-ef52fd8e58.mp3"
     }
   },
   {
@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261223-de229d5938",
+    "topic": "AI",
+    "title": "研究人员开发出最节能的大模型",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86233",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-23",
+    "lengthCategory": "medium",
+    "durationSec": 82,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“研究人员开发出最节能的大模型”的新进展。具体是怎么回事呢？原来，加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-de229d5938.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-de229d5938.mp3"
+    }
+  },
+  {
+    "id": "daily-20261223-ff4aac79c7",
+    "topic": "AI",
+    "title": "Anthropic 对模型的安全限制引发广泛争议",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86229",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-23",
+    "lengthCategory": "medium",
+    "durationSec": 71,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“Anthropic 对模型的安全限制引发广泛争议”的新进展。具体是怎么回事呢？原来，Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-ff4aac79c7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-ff4aac79c7.mp3"
+    }
+  },
+  {
     "id": "daily-20261222-9156ebb30d",
     "topic": "AI",
     "title": "日本智能手机竞争法生效一年之后佣金下降",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-f73c50d026.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-f73c50d026.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-061464f50e",
-    "topic": "AI",
-    "title": "全球最节能的十亿参数法学硕士采用类脑芯片",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "medium",
-    "durationSec": 93,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：全球最节能的十亿参数法学硕士采用类脑芯片。故事要从研究人员观察到的具体线索说起：随着人工智能的使用变得越来越广泛，加州大学圣克鲁斯分校的工程师正在寻找减少这些工具能源消耗的方法。电气与计算机工程助理教授 Jason Eshraghian 领导了一个研究团队，据他们所知，创建了现有同类规模中最节能的大型语言模型。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-061464f50e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-061464f50e.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-bb05b56bdc",
-    "topic": "AI",
-    "title": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能可以在一分钟内发现阿尔茨海默病的早期迹象”的新进展。具体是怎么回事呢？原来，科学家们正在开发一种人工智能驱动的筛查工具，只需分析人们的说话方式即可发现痴呆症和阿尔茨海默病的隐藏迹象。该技术可以在一分钟内检测出微妙的认知变化，可能比传统筛查方法早几年。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-bb05b56bdc.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-bb05b56bdc.mp3"
     }
   },
   {
