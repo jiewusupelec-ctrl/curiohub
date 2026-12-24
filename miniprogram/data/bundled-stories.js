@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261224-b009c0700c",
+    "topic": "科学",
+    "title": "循环神经网络又要回来了",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86241",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 67,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“循环神经网络又要回来了”的新进展。具体是怎么回事呢？原来，2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-b009c0700c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-b009c0700c.mp3"
+    }
+  },
+  {
+    "id": "daily-20261224-2f62aacf3f",
+    "topic": "科学",
+    "title": "子宫内并非漆黑一片",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86240",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 45,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，子宫内并非漆黑一片。根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-2f62aacf3f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-2f62aacf3f.mp3"
+    }
+  },
+  {
     "id": "daily-20261223-3155f11d17",
     "topic": "科学",
     "title": "化学家将空气中的二氧化碳转变为可回收塑料",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261220-66d11a73d3",
-    "topic": "科学",
-    "title": "科学史上的今天（1951年）：美国爱达荷州阿科附近的实验增殖反应堆一号（E…",
-    "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
-    "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1951年）：美国爱达荷州阿科附近的实验增殖反应堆一号（E…。一号实验增殖反应堆 (EBR-I) 是一座退役的研究堆，也是美国国家历史地标，位于爱达荷州阿科东南约 18 英里（29 公里）处的沙漠中。这是世界上第一个增殖反应堆。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261224-c9a35f6dce",
+    "topic": "航天",
+    "title": "SpaceX 首次成功回收 Starship 的两级",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86235",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "medium",
+    "durationSec": 97,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Solidot 奇客科学报道了一条关于“SpaceX 首次成功回收 Starship 的两级”的新进展。具体是怎么回事呢？原来，SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进入大气层，之后它会调整方向飞往 Starbase，靠近目标之后会切换到垂直姿态，缓慢飞行到发射塔机械臂之间。Ship 43 悬停于空中时，机械臂会合拢将其接住，随后彻底关闭系统。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-66d11a73d3.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-66d11a73d3.mp3"
-    }
-  },
-  {
-    "id": "daily-20261220-9bf40b15d0",
-    "topic": "科学",
-    "title": "加拿大塑料禁令后，目标垃圾数量减少，但研究人员表示更大的问题仍然存在",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
-    "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Phys.org Earth的最新分享，加拿大塑料禁令后，目标垃圾数量减少，但研究人员表示更大的问题仍然存在。加拿大于 2022 年实施法规，禁止六类一次性塑料，包括杂货袋、吸管、搅拌棒和餐具。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-9bf40b15d0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-9bf40b15d0.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-c9a35f6dce.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-c9a35f6dce.mp3"
     }
   },
   {
@@ -312,22 +328,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-e5880ad4a2.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-e5880ad4a2.mp3"
-    }
-  },
-  {
-    "id": "daily-20261214-3b4957163c",
-    "topic": "航天",
-    "title": "一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
-    "lengthCategory": "short",
-    "durationSec": 38,
-    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。根据BBC Science & Environment的最新分享，一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境。一些欧洲人的梦想是不依赖美国来实现梦想——但这需要付出代价。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-3b4957163c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-3b4957163c.mp3"
     }
   },
   {
@@ -459,6 +459,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261224-40f2820da5",
+    "topic": "AI",
+    "title": "我们开始像 AI 聊天机器人那样说话？",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86242",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "long",
+    "durationSec": 128,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：我们开始像 AI 聊天机器人那样说话？。故事要从研究人员观察到的具体线索说起：马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。当 delve 一词成为 AI 生成文本流行的标志性特征后，聊天机器人经过调整减少了该词的使用频率。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-40f2820da5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-40f2820da5.mp3"
+    }
+  },
+  {
     "id": "daily-20261223-de229d5938",
     "topic": "AI",
     "title": "研究人员开发出最节能的大模型",
@@ -568,22 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-e5243a5be0.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-e5243a5be0.mp3"
-    }
-  },
-  {
-    "id": "daily-20261220-f73c50d026",
-    "topic": "AI",
-    "title": "中国开始允许大学师生合规访问 Google 等网站",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86213",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
-    "lengthCategory": "short",
-    "durationSec": 55,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，中国开始允许大学师生合规访问 Google 等网站。东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-f73c50d026.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-f73c50d026.mp3"
     }
   },
   {
