@@ -331,6 +331,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261224-75231b8e24",
+    "topic": "太空",
+    "title": "我们开始服用他汀类药物是否太晚了？一项针对近 20,000 名年轻人的研究…",
+    "source": "ScienceDaily All",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "medium",
+    "durationSec": 86,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：我们开始服用他汀类药物是否太晚了？一项针对近 20,000 名年轻人的研究…。故事要从研究人员观察到的具体线索说起：一项针对近 20,000 名 40 岁以下高危成年人的研究表明，五年内定期使用他汀类药物可降低主要心血管事件的风险。研究结果表明，尽早开始降胆固醇治疗可以提供有意义的心脏保护。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-75231b8e24.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-75231b8e24.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-ac9e7a3356",
     "topic": "太空",
     "title": "APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系",
@@ -443,22 +459,6 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261213-6ea087800f",
-    "topic": "太空",
-    "title": "钱德拉确认了闭合黑洞对",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 39,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，钱德拉确认了闭合黑洞对。根据周三发表的新研究，天文学家利用美国宇航局钱德拉 X 射线天文台发现了年轻宇宙中最紧密轨道超大质量黑洞对的直接证据。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-6ea087800f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-6ea087800f.mp3"
-    }
-  },
-  {
     "id": "daily-20261224-40f2820da5",
     "topic": "AI",
     "title": "我们开始像 AI 聊天机器人那样说话？",
@@ -472,6 +472,22 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-40f2820da5.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-40f2820da5.mp3"
+    }
+  },
+  {
+    "id": "daily-20261224-e5e3c29f79",
+    "topic": "AI",
+    "title": "尽管存在安全问题，人工智能玩具仍赢得中国消费者的喜爱",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-toys-hearts-china-safety.html",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "medium",
+    "durationSec": 82,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：尽管存在安全问题，人工智能玩具仍赢得中国消费者的喜爱。故事要从研究人员观察到的具体线索说起：中国妈妈叶安给她 5 岁的儿子买了一个毛茸茸的绿色人工智能玩具，希望它能为他无穷无尽的问题提供有用的答案。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-e5e3c29f79.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-e5e3c29f79.mp3"
     }
   },
   {
@@ -571,19 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261220-e5243a5be0",
-    "topic": "AI",
-    "title": "在人工智能的帮助下，数学最大的谜团似乎已解开",
-    "source": "Science News Explores",
-    "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
+    "id": "daily-20261224-3139b81164",
+    "topic": "科技",
+    "title": "美国宇航局数十年来学会了如何仅用一箱燃料驾驶航天器",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
     "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Science News Explores报道了一条关于“在人工智能的帮助下，数学最大的谜团似乎已解开”的新进展。具体是怎么回事呢？原来，这个证明显然解决了数学中 167 年历史的黎曼假设，该假设与素数有关。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "durationSec": 55,
+    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，NASA Earth Observatory报道了一条关于“美国宇航局数十年来学会了如何仅用一箱燃料驾驶航天器”的新进展。具体是怎么回事呢？原来，LRO实际上不再需要启动推进器来执行关键的机动，而此前该机动占据了航天器大部分燃料的使用。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-e5243a5be0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-e5243a5be0.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-3139b81164.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-3139b81164.mp3"
     }
   },
   {
@@ -696,22 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-f7428314b5.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-f7428314b5.mp3"
-    }
-  },
-  {
-    "id": "daily-20261211-704283a02e",
-    "topic": "科技",
-    "title": "拉伸钻石释放隐藏的量子力量",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-    "date": "2026-12-11",
-    "publishedDate": "2026-12-11",
-    "lengthCategory": "short",
-    "durationSec": 60,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，ScienceDaily Matter & Energy报道了一条关于“拉伸钻石释放隐藏的量子力量”的新进展。具体是怎么回事呢？原来，钻石中的微小缺陷可能成为新一代超灵敏量子传感器的基础。研究人员发现，拉伸或压缩钻石可以预见地改变这些缺陷发出的光，从而有效地将它们变成微观测量仪器。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-704283a02e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-704283a02e.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261224-954bcfa721",
+    "topic": "地理",
+    "title": "追踪消失的海洋如何在地幔中留下印记",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "medium",
+    "durationSec": 87,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：追踪消失的海洋如何在地幔中留下印记。故事要从研究人员观察到的具体线索说起：古代海洋可能在地球深处留下了持久的印记，塑造了岩浆的产生和矿藏。在一篇新的综述中，中国科学院地质与地球物理研究所（IGGCAS）的万波教授及其同事通过现已消失的特提斯海洋追踪了这种联系。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-954bcfa721.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-954bcfa721.mp3"
+    }
+  },
+  {
+    "id": "daily-20261224-54444c6ff5",
+    "topic": "地理",
+    "title": "一次火山喷发可能使地球陷入几个世纪的寒冷",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 64,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，ScienceDaily Earth & Climate报道了一条关于“一次火山喷发可能使地球陷入几个世纪的寒冷”的新进展。具体是怎么回事呢？原来，科学家发现，强大的火山喷发可能引发一系列连锁气候破坏，从而引发地球长达数百年的神秘寒冷期。这些发现揭示了一次喷发可能如何改变洋流、扩大冰川，并使地球部分地区世代寒冷。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-54444c6ff5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-54444c6ff5.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-018a55fb9f",
     "topic": "地理",
     "title": "南极洲上空形成近50年来最大的臭氧空洞之一",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-d67b3067e2.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-d67b3067e2.mp3"
-    }
-  },
-  {
-    "id": "daily-20261217-f6bcb48726",
-    "topic": "地理",
-    "title": "泰拉的离别镜头",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
-    "lengthCategory": "short",
-    "durationSec": 35,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据NASA Earth Observatory的最新分享，泰拉的离别镜头。NASA 卫星最后一次拍摄了密西西比河三角洲的图像，结束了近 27 年对地球陆地、海洋和大气的观测。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-f6bcb48726.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-f6bcb48726.mp3"
-    }
-  },
-  {
-    "id": "daily-20261217-f623db9266",
-    "topic": "地理",
-    "title": "曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-seconds-manhattan-beach-quake-soft.html",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
-    "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“曼哈顿海滩地震的前 90 秒显示了松软的地面如何改变震动方向”的新进展。具体是怎么回事呢？原来，上个月末，许多洛杉矶地区的居民在吃完感恩节的剩菜时，被加利福尼亚州曼哈顿海滩附近发生的 5.0 级地震吓了一跳。最初的地震发生在 11 月 28 日上午 9 点 30 分，随后发生了 200 多次余震，其中一些震级相似。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-f623db9266.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-f623db9266.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261224-4f6d016d22",
+    "topic": "生物",
+    "title": "人类大脑的可塑性和成熟度有何独特之处？",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 64,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“人类大脑的可塑性和成熟度有何独特之处？”的新进展。具体是怎么回事呢？原来，哈佛医学院和波士顿儿童医院的研究人员领导的一项研究为我们的大脑提供了新的见解，使我们能够以其他物种（甚至是我们的近亲黑猩猩）无法思考、学习和记忆的方式进行思考、学习和记忆。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-4f6d016d22.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-4f6d016d22.mp3"
+    }
+  },
+  {
+    "id": "daily-20261224-ff33cbc4ff",
+    "topic": "生物",
+    "title": "一种奇怪的传染性癌症正在鱼与鱼之间传播",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 48,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，一种奇怪的传染性癌症正在鱼与鱼之间传播。科学家发现了一种非常不寻常的癌症，可以在鲶鱼之间直接传播，活肿瘤细胞的行为就像传染性寄生虫一样。这种疾病可能已经存在了几个世纪，这表明传染性癌症在自然界中的传播范围可能比之前想象的更为广泛。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-ff33cbc4ff.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-ff33cbc4ff.mp3"
+    }
+  },
+  {
     "id": "daily-20261221-4a00a6feb3",
     "topic": "生物",
     "title": "Asx 如何将染色质修饰酶引导至发育基因",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261218-11d20d653a",
-    "topic": "生物",
-    "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86206",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "long",
-    "durationSec": 129,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想。故事要从研究人员观察到的具体线索说起：Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20261224-604800cb3f",
+    "topic": "大自然",
+    "title": "斯里兰卡的缉获凸显了未受保护的昆虫和无脊椎动物贸易的增长",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "short",
+    "durationSec": 53,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，斯里兰卡的缉获凸显了未受保护的昆虫和无脊椎动物贸易的增长。美国生物多样性中心野生动物贸易专家克里斯·谢泼德表示，最近从斯里兰卡辛哈拉加森林保护区贩运数百种动植物的企图凸显了全球外来昆虫和无脊椎动物不受监管的贸易激增。乌达瓦拉维国家公园帕纳哈杜瓦山脉办公室的野生动物官员。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-11d20d653a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-11d20d653a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-604800cb3f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-604800cb3f.mp3"
     }
   },
   {
-    "id": "daily-20261217-efa62bc53d",
-    "topic": "生物",
-    "title": "DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
-    "lengthCategory": "short",
-    "durationSec": 61,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“DNA 拭子暗示雨林秃鹫的饮食确实多种多样，从微小的负鼠到抹香鲸”的新进展。具体是怎么回事呢？原来，确定热带森林中的食腐鸟类吃什么可能是一项艰巨的任务。这主要是由于茂密的森林植被，这使得观察鸟类进食特别具有挑战性。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "id": "daily-20261224-3ad1057cf2",
+    "topic": "大自然",
+    "title": "美国宇航局在节日前夕分享“圣诞树”星团的图像",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-24",
+    "publishedDate": "2026-12-24",
+    "lengthCategory": "medium",
+    "durationSec": 78,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：美国宇航局在节日前夕分享“圣诞树”星团的图像。故事要从研究人员观察到的具体线索说起：钱德拉天文台通过气体和尘埃云探测到这些星星，就像彩色的、闪烁的装饰品。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-efa62bc53d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-efa62bc53d.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-3ad1057cf2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-3ad1057cf2.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-71f2d5a344.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-71f2d5a344.mp3"
-    }
-  },
-  {
-    "id": "daily-20261218-a1d9ad3847",
-    "topic": "大自然",
-    "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86205",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Solidot 奇客科学的最新分享，Windows 11 KB5135566 问题可能需要用户重新安装操作系统。大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-a1d9ad3847.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-a1d9ad3847.mp3"
-    }
-  },
-  {
-    "id": "daily-20261217-ef14955d44",
-    "topic": "大自然",
-    "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86178",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
-    "lengthCategory": "medium",
-    "durationSec": 107,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Windows 将只支持 UEFI 固件不再支持旧的 BIOS。故事要从研究人员观察到的具体线索说起：微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 BIOS 固件——其中包括第一代 Hyper-V 虚拟机——设备将不会收到新版本的推送，而新版本也将无法在这些设备上启动。微软此前已声明将停止支持 BIOS，Windows Server 2028 也将不支持 BIOS。从 BIOS 到 UEFI 的过渡已经持续了二十多年，微软现在认为完全停止支持 BIOS 的时机已经成熟。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-ef14955d44.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-ef14955d44.mp3"
     }
   },
   {
