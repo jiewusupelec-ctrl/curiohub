@@ -1,5 +1,221 @@
 [
   {
+    "id": "daily-20261225-f3ffe53575",
+    "topic": "AI",
+    "title": "AI 只需 5 分钟就改变了近三分之一的人的想法",
+    "source": "ScienceDaily AI & Math",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自ScienceDaily AI & Math的一篇特别报道：AI 只需 5 分钟就改变了近三分之一的人的想法。故事要从研究人员观察到的具体线索说起：与人工智能聊天机器人进行的五分钟对话说服了近三分之一的参与者放弃了错误的信念。令人惊讶的是，当人们认为自己正在与人类专家交谈时，聊天机器人最具说服力。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "durationSec": 85,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-f3ffe53575.mp3",
+      "male": "./audio/clips/male/daily-20261225-f3ffe53575.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:39.956991+00:00"
+  },
+  {
+    "id": "daily-20261225-f0c87c8b7a",
+    "topic": "生物",
+    "title": "寄生虫如何改写蛋白质生产规则",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“寄生虫如何改写蛋白质生产规则”的新进展。具体是怎么回事呢？原来，细胞用来制造蛋白质的分子机制在生物体中非常相似。然而怀特黑德研究所的研究人员发现，单细胞寄生虫调节蛋白质产生的方式与人类细胞完全不同，揭示了生物体控制基因表达的一种以前未被认识的方式。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 65,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-f0c87c8b7a.mp3",
+      "male": "./audio/clips/male/daily-20261225-f0c87c8b7a.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:40.970391+00:00"
+  },
+  {
+    "id": "daily-20261225-e2e21cfde8",
+    "topic": "大自然",
+    "title": "野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存”的新进展。具体是怎么回事呢？原来，科伦坡——在斯里兰卡各地，栅栏很少能阻止饥饿的大象。然而，巡逻这些边界的人们通常知道大象接下来会吃什么。将护林员日志视为严格的生态证据，为野生动物机构​​提供了一种更便宜的方法，可以在村庄失去一个季节的收入之前发现热点。对于那些追踪人象共存的人。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "durationSec": 74,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-e2e21cfde8.mp3",
+      "male": "./audio/clips/male/daily-20261225-e2e21cfde8.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:42.293007+00:00"
+  },
+  {
+    "id": "daily-20261225-2859af77e7",
+    "topic": "科学",
+    "title": "模型比全物理模拟更快地筛选二氧化碳储存场景",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：模型比全物理模拟更快地筛选二氧化碳储存场景。故事要从研究人员观察到的具体线索说起：长期地质二氧化碳封存取决于了解注入的碳有多少保持流动，有多少溶解、残留捕获或矿化。全物理油藏模拟可以提供这些信息，但它们的计算成本很高，并且难以在许多场景中进行快速筛选。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "durationSec": 91,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-2859af77e7.mp3",
+      "male": "./audio/clips/male/daily-20261225-2859af77e7.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:43.290731+00:00"
+  },
+  {
+    "id": "daily-20261225-56a29d0576",
+    "topic": "科学",
+    "title": "普通木材转变为可与铝媲美的透明、柔韧的超级材料",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Matter & Energy报道了一条关于“普通木材转变为可与铝媲美的透明、柔韧的超级材料”的新进展。具体是怎么回事呢？原来，瑞典科学家将轻质木材转变为一种非常坚固、透明且柔韧的材料，其强度重量比可与铝相媲美。这一突破可能会催生出能够取代某些传统塑料的新一代可持续材料。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "durationSec": 64,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-56a29d0576.mp3",
+      "male": "./audio/clips/male/daily-20261225-56a29d0576.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:43.501793+00:00"
+  },
+  {
+    "id": "daily-20261225-8ce6807d7f",
+    "topic": "航天",
+    "title": "近地轨道的圣诞节",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“近地轨道的圣诞节”的新进展。具体是怎么回事呢？原来，NASA 宇航员阿尼尔·梅农 (Anil Menon) 于 2026 年 12 月 17 日在 X 上发布了这张图片，标题是“近地轨道开始看起来很像圣诞节......”。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
+    "durationSec": 56,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-8ce6807d7f.mp3",
+      "male": "./audio/clips/male/daily-20261225-8ce6807d7f.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:44.152470+00:00"
+  },
+  {
+    "id": "daily-20261225-d4393d24ff",
+    "topic": "简单政治",
+    "title": "科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Longford",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…”的新进展。具体是怎么回事呢？原来，朗福德（Longford）是爱尔兰朗福德郡的县城。2022 年人口普查时人口为 10,952 人。它是该县最大的城镇，约占该县三分之一的人口。朗福德位于爱尔兰 N4 和 N5 公路的交汇处，这意味着都柏林和梅奥郡或北部罗斯康芒郡之间的交通会绕过该镇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
+    "durationSec": 75,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-d4393d24ff.mp3",
+      "male": "./audio/clips/male/daily-20261225-d4393d24ff.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:45.750702+00:00"
+  },
+  {
+    "id": "daily-20261225-d33d244be1",
+    "topic": "AI",
+    "title": "工程师利用人工智能减少绿色氢气生产中的磨损",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。根据TechXplore AI的最新分享，工程师利用人工智能减少绿色氢气生产中的磨损。由清洁电力制成的氢气可以帮助交通、炼钢和化肥生产等高排放行业脱碳。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 35,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-d33d244be1.mp3",
+      "male": "./audio/clips/male/daily-20261225-d33d244be1.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:48.007849+00:00"
+  },
+  {
+    "id": "daily-20261225-11298c564f",
+    "topic": "生物",
+    "title": "为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释”的新进展。具体是怎么回事呢？原来，我们可能不得不重新思考为什么一些哺乳动物有垂直瞳孔的想法。几十年来，科学家们一直认为它们有助于保护夜行动物敏感的视网膜免受强光的影响。一些人还提出，垂直瞳孔有助于伏击掠食者（例如家猫）判断与猎物的距离。然而，一项针对 700 多种哺乳动物的新研究发现几乎没有证据支持这两种解释，研究人员有另一个想法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 79,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-11298c564f.mp3",
+      "male": "./audio/clips/male/daily-20261225-11298c564f.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:49.323995+00:00"
+  },
+  {
+    "id": "daily-20261225-6fe5f4d82b",
+    "topic": "大自然",
+    "title": "洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "medium",
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性。故事要从研究人员观察到的具体线索说起：植物学家在坦桑尼亚发现了一种新的兰花品种，这种兰花具有洋红色的花朵和单片宽叶，生长在乌宗瓦山脉南部两个山谷的湍急水流喷射区内。没有其他兰花种群，估计总共有大约 1,000 株兰花生长在一些孤立的区域中。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "durationSec": 88,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-6fe5f4d82b.mp3",
+      "male": "./audio/clips/male/daily-20261225-6fe5f4d82b.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:50.829033+00:00"
+  },
+  {
+    "id": "daily-20261225-4e0405e7b4",
+    "topic": "太空",
+    "title": "大麦哲伦星云中的太空",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/lmc-bar/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，大麦哲伦星云中的太空。由美国宇航局南希·格雷斯·罗马太空望远镜拍摄的大麦哲伦星云是我们银河系的一个卫星星系。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 36,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-4e0405e7b4.mp3",
+      "male": "./audio/clips/male/daily-20261225-4e0405e7b4.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:52.189311+00:00"
+  },
+  {
+    "id": "daily-20261225-0c4d583cda",
+    "topic": "简单政治",
+    "title": "夫妇被告知搬走停在被洪水毁坏的家门外的大篷车",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "isToday": true,
+    "lengthCategory": "short",
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，BBC Science & Environment报道了一条关于“夫妇被告知搬走停在被洪水毁坏的家门外的大篷车”的新进展。具体是怎么回事呢？原来，采石场爆炸引发洪水后，迈克·道林和林赛·詹金斯搬进了大篷车。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
+    "durationSec": 56,
+    "audio": {
+      "female": "./audio/clips/female/daily-20261225-0c4d583cda.mp3",
+      "male": "./audio/clips/male/daily-20261225-0c4d583cda.mp3"
+    },
+    "updatedAt": "2026-12-25T02:44:52.377362+00:00"
+  },
+  {
     "id": "daily-20261224-40f2820da5",
     "topic": "AI",
     "title": "我们开始像 AI 聊天机器人那样说话？",
@@ -7,7 +223,7 @@
     "url": "https://www.solidot.org/story?sid=86242",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "long",
     "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：我们开始像 AI 聊天机器人那样说话？。故事要从研究人员观察到的具体线索说起：马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。当 delve 一词成为 AI 生成文本流行的标志性特征后，聊天机器人经过调整减少了该词的使用频率。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "durationSec": 128,
@@ -25,7 +241,7 @@
     "url": "https://www.solidot.org/story?sid=86241",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“循环神经网络又要回来了”的新进展。具体是怎么回事呢？原来，2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
     "durationSec": 67,
@@ -43,7 +259,7 @@
     "url": "https://www.solidot.org/story?sid=86240",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，子宫内并非漆黑一片。根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 45,
@@ -61,7 +277,7 @@
     "url": "https://www.solidot.org/story?sid=86235",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Solidot 奇客科学报道了一条关于“SpaceX 首次成功回收 Starship 的两级”的新进展。具体是怎么回事呢？原来，SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进入大气层，之后它会调整方向飞往 Starbase，靠近目标之后会切换到垂直姿态，缓慢飞行到发射塔机械臂之间。Ship 43 悬停于空中时，机械臂会合拢将其接住，随后彻底关闭系统。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "durationSec": 97,
@@ -79,7 +295,7 @@
     "url": "https://techxplore.com/news/2026-12-ai-toys-hearts-china-safety.html",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：尽管存在安全问题，人工智能玩具仍赢得中国消费者的喜爱。故事要从研究人员观察到的具体线索说起：中国妈妈叶安给她 5 岁的儿子买了一个毛茸茸的绿色人工智能玩具，希望它能为他无穷无尽的问题提供有用的答案。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
     "durationSec": 82,
@@ -97,7 +313,7 @@
     "url": "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“人类大脑的可塑性和成熟度有何独特之处？”的新进展。具体是怎么回事呢？原来，哈佛医学院和波士顿儿童医院的研究人员领导的一项研究为我们的大脑提供了新的见解，使我们能够以其他物种（甚至是我们的近亲黑猩猩）无法思考、学习和记忆的方式进行思考、学习和记忆。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
     "durationSec": 64,
@@ -115,7 +331,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。根据ScienceDaily Plants & Animals的最新分享，一种奇怪的传染性癌症正在鱼与鱼之间传播。科学家发现了一种非常不寻常的癌症，可以在鲶鱼之间直接传播，活肿瘤细胞的行为就像传染性寄生虫一样。这种疾病可能已经存在了几个世纪，这表明传染性癌症在自然界中的传播范围可能比之前想象的更为广泛。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 48,
@@ -133,7 +349,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，斯里兰卡的缉获凸显了未受保护的昆虫和无脊椎动物贸易的增长。美国生物多样性中心野生动物贸易专家克里斯·谢泼德表示，最近从斯里兰卡辛哈拉加森林保护区贩运数百种动植物的企图凸显了全球外来昆虫和无脊椎动物不受监管的贸易激增。乌达瓦拉维国家公园帕纳哈杜瓦山脉办公室的野生动物官员。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "durationSec": 53,
@@ -151,7 +367,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：美国宇航局在节日前夕分享“圣诞树”星团的图像。故事要从研究人员观察到的具体线索说起：钱德拉天文台通过气体和尘埃云探测到这些星星，就像彩色的、闪烁的装饰品。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "durationSec": 78,
@@ -169,7 +385,7 @@
     "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，NASA Earth Observatory报道了一条关于“美国宇航局数十年来学会了如何仅用一箱燃料驾驶航天器”的新进展。具体是怎么回事呢？原来，LRO实际上不再需要启动推进器来执行关键的机动，而此前该机动占据了航天器大部分燃料的使用。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
     "durationSec": 55,
@@ -187,7 +403,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自ScienceDaily All的一篇特别报道：我们开始服用他汀类药物是否太晚了？一项针对近 20,000 名年轻人的研究…。故事要从研究人员观察到的具体线索说起：一项针对近 20,000 名 40 岁以下高危成年人的研究表明，五年内定期使用他汀类药物可降低主要心血管事件的风险。研究结果表明，尽早开始降胆固醇治疗可以提供有意义的心脏保护。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
     "durationSec": 86,
@@ -205,7 +421,7 @@
     "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "medium",
     "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：追踪消失的海洋如何在地幔中留下印记。故事要从研究人员观察到的具体线索说起：古代海洋可能在地球深处留下了持久的印记，塑造了岩浆的产生和矿藏。在一篇新的综述中，中国科学院地质与地球物理研究所（IGGCAS）的万波教授及其同事通过现已消失的特提斯海洋追踪了这种联系。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "durationSec": 87,
@@ -223,7 +439,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
     "date": "2026-12-24",
     "publishedDate": "2026-12-24",
-    "isToday": true,
+    "isToday": false,
     "lengthCategory": "short",
     "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，ScienceDaily Earth & Climate报道了一条关于“一次火山喷发可能使地球陷入几个世纪的寒冷”的新进展。具体是怎么回事呢？原来，科学家发现，强大的火山喷发可能引发一系列连锁气候破坏，从而引发地球长达数百年的神秘寒冷期。这些发现揭示了一次喷发可能如何改变洋流、扩大冰川，并使地球部分地区世代寒冷。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "durationSec": 64,
@@ -1026,24 +1242,6 @@
     "updatedAt": "2026-12-19T01:33:46.249517+00:00"
   },
   {
-    "id": "daily-20261219-bb05b56bdc",
-    "topic": "AI",
-    "title": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象",
-    "source": "ScienceDaily AI & Math",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，ScienceDaily AI & Math报道了一条关于“人工智能可以在一分钟内发现阿尔茨海默病的早期迹象”的新进展。具体是怎么回事呢？原来，科学家们正在开发一种人工智能驱动的筛查工具，只需分析人们的说话方式即可发现痴呆症和阿尔茨海默病的隐藏迹象。该技术可以在一分钟内检测出微妙的认知变化，可能比传统筛查方法早几年。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "durationSec": 65,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261219-bb05b56bdc.mp3",
-      "male": "./audio/clips/male/daily-20261219-bb05b56bdc.mp3"
-    },
-    "updatedAt": "2026-12-19T01:33:46.330610+00:00"
-  },
-  {
     "id": "daily-20261219-8972ab85fb",
     "topic": "生物",
     "title": "细菌马达如何在膜易位过程中捕获蛋白质",
@@ -1114,24 +1312,6 @@
       "male": "./audio/clips/male/daily-20261219-4349a8f51f.mp3"
     },
     "updatedAt": "2026-12-19T01:33:47.050091+00:00"
-  },
-  {
-    "id": "daily-20261219-ef52fd8e58",
-    "topic": "科学",
-    "title": "工程师创造了革命性的新声音技术，可以改变音乐",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。最近，ScienceDaily Matter & Energy报道了一条关于“工程师创造了革命性的新声音技术，可以改变音乐”的新进展。具体是怎么回事呢？原来，研究人员开发了一种革命性的扬声器技术，可以操纵空气中的声波，产生丰富、身临其境的音频效果，而无需移动部件。这项创新可以开辟音乐制作和表演的全新领域。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "durationSec": 62,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261219-ef52fd8e58.mp3",
-      "male": "./audio/clips/male/daily-20261219-ef52fd8e58.mp3"
-    },
-    "updatedAt": "2026-12-19T01:33:47.188728+00:00"
   },
   {
     "id": "daily-20261219-efb79c180f",
@@ -1260,24 +1440,6 @@
     "updatedAt": "2026-12-19T01:33:49.090963+00:00"
   },
   {
-    "id": "daily-20261218-b86f5f5e0b",
-    "topic": "科学",
-    "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86198",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，中国团队在高压下观测到 270 K 及以上的超导转变。吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 58,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261218-b86f5f5e0b.mp3",
-      "male": "./audio/clips/male/daily-20261218-b86f5f5e0b.mp3"
-    },
-    "updatedAt": "2026-12-18T01:40:56.476555+00:00"
-  },
-  {
     "id": "daily-20261218-3ffdd0b6f5",
     "topic": "简单政治",
     "title": "几乎没多少人吃了足够的水果",
@@ -1312,24 +1474,6 @@
       "male": "./audio/clips/male/daily-20261218-2790a3480d.mp3"
     },
     "updatedAt": "2026-12-18T01:41:17.365740+00:00"
-  },
-  {
-    "id": "daily-20261218-3cadacb0f0",
-    "topic": "AI",
-    "title": "Google 将允许美国学校退出 AI Mode",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86191",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，Google 将允许美国学校退出 AI Mode。一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overviews，家长同时也将有权禁用其 AI 聊天机器人 Gemini。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 61,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261218-3cadacb0f0.mp3",
-      "male": "./audio/clips/male/daily-20261218-3cadacb0f0.mp3"
-    },
-    "updatedAt": "2026-12-18T01:41:30.118440+00:00"
   },
   {
     "id": "daily-20261218-11d20d653a",
@@ -1602,24 +1746,6 @@
     "updatedAt": "2026-12-17T15:15:45.514189+00:00"
   },
   {
-    "id": "daily-20261216-78760fa9c9",
-    "topic": "生物",
-    "title": "在树木出现之前，一只咖啡桌大小的蝎子就在地球上漫游",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "isToday": false,
-    "lengthCategory": "medium",
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“在树木出现之前，一只咖啡桌大小的蝎子就在地球上漫游”的新进展。具体是怎么回事呢？原来，科学家们证实，一米长的史前掠食者是迄今为止已知存在的最大的蝎子，解开了持续 150 多年的化石之谜。这种巨大的生物生活在 4.15 亿年前，甚至在树木进化之前。化石证据表明它可能在水和陆地之间移动。它的巨大尺寸挑战了长期以来关于史前生物为何成为巨人的假设。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-    "durationSec": 75,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261216-78760fa9c9.mp3",
-      "male": "./audio/clips/male/daily-20261216-78760fa9c9.mp3"
-    },
-    "updatedAt": "2026-12-16T03:49:50.342180+00:00"
-  },
-  {
     "id": "daily-20261216-c0c63f2ec6",
     "topic": "地理",
     "title": "机器学习模型揭秘云的微观物理",
@@ -1672,60 +1798,6 @@
       "male": "./audio/clips/male/daily-20261216-5b27956bf3.mp3"
     },
     "updatedAt": "2026-12-16T03:49:53.210895+00:00"
-  },
-  {
-    "id": "daily-20261216-152bf75898",
-    "topic": "生物",
-    "title": "研究揭示气温升高如何影响男性生育能力",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Phys.org Biology报道了一条关于“研究揭示气温升高如何影响男性生育能力”的新进展。具体是怎么回事呢？原来，新的研究表明，男性和女性生殖系统对气温升高的反应不同——女性能够更好地保护自己的DNA，而男性更容易受到与高温相关的基因损伤。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-    "durationSec": 59,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261216-152bf75898.mp3",
-      "male": "./audio/clips/male/daily-20261216-152bf75898.mp3"
-    },
-    "updatedAt": "2026-12-16T03:49:56.596521+00:00"
-  },
-  {
-    "id": "daily-20261216-088d191b27",
-    "topic": "大自然",
-    "title": "狨猴像人类一样轮流交流",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "isToday": false,
-    "lengthCategory": "medium",
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：狨猴像人类一样轮流交流。故事要从研究人员观察到的具体线索说起：在巴西东部的一棵分叉的阿尔加罗巴树的裂缝中，在柔和的黎明光线下，狨猴从它们的拥挤中醒来，叽叽喳喳地说话。随着这一天的开始，猴子们会以一种听起来异常熟悉的方式来回叫唤。狨猴（Callithrix jacchus）和人类最后有一个共同的祖先。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-    "durationSec": 89,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261216-088d191b27.mp3",
-      "male": "./audio/clips/male/daily-20261216-088d191b27.mp3"
-    },
-    "updatedAt": "2026-12-16T03:49:58.599728+00:00"
-  },
-  {
-    "id": "daily-20261216-7d17032869",
-    "topic": "大自然",
-    "title": "美国宇航局肯尼迪的大白鹭",
-    "source": "Spaceflight News · NASA",
-    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Spaceflight News · NASA报道了一条关于“美国宇航局肯尼迪的大白鹭”的新进展。具体是怎么回事呢？原来，2026 年 11 月 24 日，一只大白鹭在梅里特岛野生动物保护区的湿地上空飞行。该避难所与美国宇航局位于佛罗里达州的肯尼迪航天中心接壤。大白鹭、雪鹭和苍鹭等常见涉水鸟类是 330 多种本地和候鸟中的一部分，25。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "durationSec": 67,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261216-7d17032869.mp3",
-      "male": "./audio/clips/male/daily-20261216-7d17032869.mp3"
-    },
-    "updatedAt": "2026-12-16T03:49:59.072433+00:00"
   },
   {
     "id": "daily-20261216-521a276946",
@@ -2322,24 +2394,6 @@
     "updatedAt": "2026-12-09T23:35:34.380466+00:00"
   },
   {
-    "id": "daily-20261208-a8c65a72fb",
-    "topic": "太空",
-    "title": "美国宇航局罗马太空望远镜首张图像揭晓",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。最近，NASA Image of the Day报道了一条关于“美国宇航局罗马太空望远镜首张图像揭晓”的新进展。具体是怎么回事呢？原来，美国宇航局 (NASA) 在加利福尼亚州旧金山莫斯康中心举行的美国地球物理联盟 (AGU) 2026 年年会上公布了南希·格雷斯·罗马太空望远镜的第一批图像，该年会是重要的地球和空间科学会议。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
-    "durationSec": 62,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261208-a8c65a72fb.mp3",
-      "male": "./audio/clips/male/daily-20261208-a8c65a72fb.mp3"
-    },
-    "updatedAt": "2026-12-08T07:50:56.383973+00:00"
-  },
-  {
     "id": "daily-20261208-20dd245dec",
     "topic": "科技",
     "title": "一种奇怪金属中的微小缺陷解开了一个世纪之久的量子之谜",
@@ -2356,24 +2410,6 @@
       "male": "./audio/clips/male/daily-20261208-20dd245dec.mp3"
     },
     "updatedAt": "2026-12-08T07:51:00.660013+00:00"
-  },
-  {
-    "id": "daily-20261208-a33b8eb2f0",
-    "topic": "航天",
-    "title": "接近非洲之上",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
-    "date": "2026-12-08",
-    "publishedDate": "2026-12-08",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据NASA Image of the Day的最新分享，接近非洲之上。11 月 26 日，进步 97 号货运飞船接近国际空间站。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 31,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261208-a33b8eb2f0.mp3",
-      "male": "./audio/clips/male/daily-20261208-a33b8eb2f0.mp3"
-    },
-    "updatedAt": "2026-12-08T07:51:01.436755+00:00"
   },
   {
     "id": "daily-20261208-be1f717dba",
@@ -2520,24 +2556,6 @@
     "updatedAt": "2026-12-04T11:12:53.038745+00:00"
   },
   {
-    "id": "daily-20261204-c87da565e9",
-    "topic": "简单政治",
-    "title": "随着主要项目法案的推进，卡尼放弃了 2030 年气候目标",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04",
-    "publishedDate": "2026-12-04",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据BBC Science & Environment的最新分享，随着主要项目法案的推进，卡尼放弃了 2030 年气候目标。卡尼表示，之前的气候目标无法应对加拿大当前面临的挑战，而加速重大项目审批的 C-39 法案则通过了下议院的一项关键投票。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "durationSec": 45,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261204-c87da565e9.mp3",
-      "male": "./audio/clips/male/daily-20261204-c87da565e9.mp3"
-    },
-    "updatedAt": "2026-12-04T11:12:54.239520+00:00"
-  },
-  {
     "id": "daily-20261203-56d3ee5814",
     "topic": "金融",
     "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
@@ -2554,23 +2572,5 @@
       "male": "./audio/clips/male/daily-20261203-56d3ee5814.mp3"
     },
     "updatedAt": "2026-12-03T10:25:52.076747+00:00"
-  },
-  {
-    "id": "daily-20261202-ab99fea8e4",
-    "topic": "简单政治",
-    "title": "新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-eu-environmental-footprint-hotel.html",
-    "date": "2026-12-02",
-    "publishedDate": "2026-12-02",
-    "isToday": false,
-    "lengthCategory": "short",
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，Phys.org Earth报道了一条关于“新计算器证明欧盟的环境足迹规则可以应用于任何酒店已经保存的记录”的新进展。具体是怎么回事呢？原来，根据萨里大学和 Therme Group 的同行评审研究，欧盟委员会针对酒店住宿服务提出的产品环境足迹类别规则可适用于酒店已经保存的记录，并且在整个行业中都是可行的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-    "durationSec": 65,
-    "audio": {
-      "female": "./audio/clips/female/daily-20261202-ab99fea8e4.mp3",
-      "male": "./audio/clips/male/daily-20261202-ab99fea8e4.mp3"
-    },
-    "updatedAt": "2026-12-02T06:05:44.037747+00:00"
   }
 ]

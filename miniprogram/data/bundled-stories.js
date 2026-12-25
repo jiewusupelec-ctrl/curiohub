@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261225-2859af77e7",
+    "topic": "科学",
+    "title": "模型比全物理模拟更快地筛选二氧化碳储存场景",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "medium",
+    "durationSec": 91,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：模型比全物理模拟更快地筛选二氧化碳储存场景。故事要从研究人员观察到的具体线索说起：长期地质二氧化碳封存取决于了解注入的碳有多少保持流动，有多少溶解、残留捕获或矿化。全物理油藏模拟可以提供这些信息，但它们的计算成本很高，并且难以在许多场景中进行快速筛选。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-2859af77e7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-2859af77e7.mp3"
+    }
+  },
+  {
+    "id": "daily-20261225-56a29d0576",
+    "topic": "科学",
+    "title": "普通木材转变为可与铝媲美的透明、柔韧的超级材料",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "short",
+    "durationSec": 64,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Matter & Energy报道了一条关于“普通木材转变为可与铝媲美的透明、柔韧的超级材料”的新进展。具体是怎么回事呢？原来，瑞典科学家将轻质木材转变为一种非常坚固、透明且柔韧的材料，其强度重量比可与铝相媲美。这一突破可能会催生出能够取代某些传统塑料的新一代可持续材料。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-56a29d0576.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-56a29d0576.mp3"
+    }
+  },
+  {
     "id": "daily-20261224-b009c0700c",
     "topic": "科学",
     "title": "循环神经网络又要回来了",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261221-92a15eaca0",
-    "topic": "科学",
-    "title": "科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
+    "id": "daily-20261225-8ce6807d7f",
+    "topic": "航天",
+    "title": "近地轨道的圣诞节",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "short",
-    "durationSec": 68,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Plants & Animals报道了一条关于“科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍”的新进展。具体是怎么回事呢？原来，研究人员发现，补充花粉中缺失的营养物质使蜂群能够将发育中的幼蜂数量提高到蛹期的 15 倍。最近对相关饲料进行的现场试验使冬季蜂群损失几乎减少了一半，揭示了改善蜜蜂营养的巨大潜力。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "durationSec": 56,
+    "script": "抬头望向星空，人类派出的航天器正在轨道和深空里执行新的任务。最近，NASA Image of the Day报道了一条关于“近地轨道的圣诞节”的新进展。具体是怎么回事呢？原来，NASA 宇航员阿尼尔·梅农 (Anil Menon) 于 2026 年 12 月 17 日在 X 上发布了这张图片，标题是“近地轨道开始看起来很像圣诞节......”。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-92a15eaca0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-92a15eaca0.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-83f03ba3fb",
-    "topic": "科学",
-    "title": "研究发现办公室空气质量可能影响员工情绪",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-air-quality-offices-affect-employees.html",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Phys.org Earth报道了一条关于“研究发现办公室空气质量可能影响员工情绪”的新进展。具体是怎么回事呢？原来，在世界各地的开放式办公室中，员工一天中的大部分时间都在同样的灯光、同样的空气中度过。众所周知，灯光、温度和噪音对健康有影响，但一些不太明显的因素也可能是其中的一个因素：臭氧和房间里的人之间的化学反应。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-83f03ba3fb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-83f03ba3fb.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-8ce6807d7f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-8ce6807d7f.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261215-e5880ad4a2",
-    "topic": "航天",
-    "title": "哈萨克斯坦加入阿耳忒弥斯协议",
-    "source": "Spaceflight News · SpacePolicyOnline.com",
-    "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
+    "id": "daily-20261225-4e0405e7b4",
+    "topic": "太空",
+    "title": "大麦哲伦星云中的太空",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/lmc-bar/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "short",
-    "durationSec": 59,
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Spaceflight News · SpacePolicyOnline.com报道了一条关于“哈萨克斯坦加入阿耳忒弥斯协议”的新进展。具体是怎么回事呢？原来，哈萨克斯坦昨天在二十国集团峰会期间在迈阿密加入了《阿耳忒弥斯协议》。历史悠久的拜科努尔航天发射场所在地，尤里·加加林在此成为第一个进入轨道的人类。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
+    "durationSec": 36,
+    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，大麦哲伦星云中的太空。由美国宇航局南希·格雷斯·罗马太空望远镜拍摄的大麦哲伦星云是我们银河系的一个卫星星系。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-e5880ad4a2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-e5880ad4a2.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-4e0405e7b4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-4e0405e7b4.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261214-37770fac6e",
-    "topic": "太空",
-    "title": "科学史上的今天（1972年）：在完成阿波罗17号的第三次舱外活动后，美国宇…",
-    "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/Extravehicular_activity",
-    "date": "2026-12-14",
-    "publishedDate": "2026-12-14",
+    "id": "daily-20261225-f3ffe53575",
+    "topic": "AI",
+    "title": "AI 只需 5 分钟就改变了近三分之一的人的想法",
+    "source": "ScienceDaily AI & Math",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "medium",
-    "durationSec": 112,
-    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（1972年）：在完成阿波罗17号的第三次舱外活动后，美国宇…。故事要从研究人员观察到的具体线索说起：舱外活动（EVA）是宇航员在航天器外的外层空间进行的任何活动。这包括太空行走、月球或行星表面探索以及站立式舱外活动 (SEVA)，其中宇航员站在打开的舱口内，而无需完全离开航天器。苏联/俄罗斯、美国和中国进行了舱外活动，加拿大、日本、阿拉伯联合酋长国和欧洲航天局的宇航员也参加了这些国家进行的舱外活动。由于太空中没有大气层，宇航员完全依赖宇航服来获得环境支持。把这条线索放到整个太空的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "durationSec": 85,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自ScienceDaily AI & Math的一篇特别报道：AI 只需 5 分钟就改变了近三分之一的人的想法。故事要从研究人员观察到的具体线索说起：与人工智能聊天机器人进行的五分钟对话说服了近三分之一的参与者放弃了错误的信念。令人惊讶的是，当人们认为自己正在与人类专家交谈时，聊天机器人最具说服力。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261214-37770fac6e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261214-37770fac6e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-f3ffe53575.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-f3ffe53575.mp3"
+    }
+  },
+  {
+    "id": "daily-20261225-d33d244be1",
+    "topic": "AI",
+    "title": "工程师利用人工智能减少绿色氢气生产中的磨损",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "short",
+    "durationSec": 35,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。根据TechXplore AI的最新分享，工程师利用人工智能减少绿色氢气生产中的磨损。由清洁电力制成的氢气可以帮助交通、炼钢和化肥生产等高排放行业脱碳。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-d33d244be1.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-d33d244be1.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-70c18cbd15.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-70c18cbd15.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-65d496d8c7",
-    "topic": "AI",
-    "title": "大部分 985 高校研究生新生人数超过本科",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86214",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "long",
-    "durationSec": 142,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：大部分 985 高校研究生新生人数超过本科。故事要从研究人员观察到的具体线索说起：中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模的综合大学。山东大学、吉林大学、四川大学、武汉大学等一向以本科规模见长的综合性大学，今年研究生新生集体超过本科生。高等教育管理数据研究机构麦可思指出，对部分学科而言，读研不只是个人对更高学历的追求，而是已成为职业发展的现实需要。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-65d496d8c7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-65d496d8c7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-c387d1b4ea",
-    "topic": "AI",
-    "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86212",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走”的新进展。具体是怎么回事呢？原来，美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-c387d1b4ea.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-c387d1b4ea.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261225-f0c87c8b7a",
+    "topic": "生物",
+    "title": "寄生虫如何改写蛋白质生产规则",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“寄生虫如何改写蛋白质生产规则”的新进展。具体是怎么回事呢？原来，细胞用来制造蛋白质的分子机制在生物体中非常相似。然而怀特黑德研究所的研究人员发现，单细胞寄生虫调节蛋白质产生的方式与人类细胞完全不同，揭示了生物体控制基因表达的一种以前未被认识的方式。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-f0c87c8b7a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-f0c87c8b7a.mp3"
+    }
+  },
+  {
+    "id": "daily-20261225-11298c564f",
+    "topic": "生物",
+    "title": "为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "medium",
+    "durationSec": 79,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释”的新进展。具体是怎么回事呢？原来，我们可能不得不重新思考为什么一些哺乳动物有垂直瞳孔的想法。几十年来，科学家们一直认为它们有助于保护夜行动物敏感的视网膜免受强光的影响。一些人还提出，垂直瞳孔有助于伏击掠食者（例如家猫）判断与猎物的距离。然而，一项针对 700 多种哺乳动物的新研究发现几乎没有证据支持这两种解释，研究人员有另一个想法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-11298c564f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-11298c564f.mp3"
+    }
+  },
+  {
     "id": "daily-20261224-4f6d016d22",
     "topic": "生物",
     "title": "人类大脑的可塑性和成熟度有何独特之处？",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261219-de4ebe2cc5",
-    "topic": "生物",
-    "title": "蝙蝠翅膀在飞行中具有双重作用，产生升力和调节热量损失",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
+    "id": "daily-20261225-e2e21cfde8",
+    "topic": "大自然",
+    "title": "野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“蝙蝠翅膀在飞行中具有双重作用，产生升力和调节热量损失”的新进展。具体是怎么回事呢？原来，任何在寒冷天气中进行过训练的运动员都知道，气温下降会导致灵活性和整体表现下降。虽然人类可以使用多层衣服来保持身体热量，但动物运动员却依赖脂肪、羽毛和皮毛等生物绝缘体。但在动物王国中，有一种动物在表现出色的运动壮举时面临着独特的体温调节挑战：蝙蝠。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 74,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存”的新进展。具体是怎么回事呢？原来，科伦坡——在斯里兰卡各地，栅栏很少能阻止饥饿的大象。然而，巡逻这些边界的人们通常知道大象接下来会吃什么。将护林员日志视为严格的生态证据，为野生动物机构​​提供了一种更便宜的方法，可以在村庄失去一个季节的收入之前发现热点。对于那些追踪人象共存的人。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-de4ebe2cc5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-de4ebe2cc5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-e2e21cfde8.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-e2e21cfde8.mp3"
     }
   },
   {
-    "id": "daily-20261218-2790a3480d",
-    "topic": "生物",
-    "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86194",
-    "date": "2026-12-18",
-    "publishedDate": "2026-12-18",
+    "id": "daily-20261225-6fe5f4d82b",
+    "topic": "大自然",
+    "title": "洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Solidot 奇客科学报道了一条关于“2.3 万年前埋在法国的女性携带了西伯利亚的 DNA”的新进展。具体是怎么回事呢？原来，研究人员测序了在法国发掘出的六具古代人类遗骸的基因组，意外发现其中一位女性有西伯利亚的血统。这位女性生活在 2.3 万年前的法国 Cuzoul de Vers。一位生活在 2.4 万年前、西伯利亚贝加尔湖附近 Mal’ta 遗址发现的人类遗骸携带有相似的西伯利亚血统。两地相距 6900 公里。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "durationSec": 88,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性。故事要从研究人员观察到的具体线索说起：植物学家在坦桑尼亚发现了一种新的兰花品种，这种兰花具有洋红色的花朵和单片宽叶，生长在乌宗瓦山脉南部两个山谷的湍急水流喷射区内。没有其他兰花种群，估计总共有大约 1,000 株兰花生长在一些孤立的区域中。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-2790a3480d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-2790a3480d.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-6fe5f4d82b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-6fe5f4d82b.mp3"
     }
   },
   {
@@ -1323,35 +1355,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261219-fddc35b526",
-    "topic": "大自然",
-    "title": "布拉格购物者从捷克森林抢购“不完美”圣诞树",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，布拉格购物者从捷克森林抢购“不完美”圣诞树。布拉格（美联社）——长期以来，完美对称的针叶树似乎一直是捷克共和国圣诞节不可或缺的一部分。但布拉格的圣诞树购物者现在除了农场种植的那些风景如画的圣诞树之外，还有另一种选择。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261225-d4393d24ff",
+    "topic": "简单政治",
+    "title": "科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Longford",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "medium",
+    "durationSec": 75,
+    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…”的新进展。具体是怎么回事呢？原来，朗福德（Longford）是爱尔兰朗福德郡的县城。2022 年人口普查时人口为 10,952 人。它是该县最大的城镇，约占该县三分之一的人口。朗福德位于爱尔兰 N4 和 N5 公路的交汇处，这意味着都柏林和梅奥郡或北部罗斯康芒郡之间的交通会绕过该镇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-fddc35b526.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-fddc35b526.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-d4393d24ff.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-d4393d24ff.mp3"
     }
   },
   {
-    "id": "daily-20261219-71f2d5a344",
-    "topic": "大自然",
-    "title": "美国和欧洲的荒地管理者如何适应不断变化的气候",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-wildland-europe-climate.html",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "medium",
-    "durationSec": 84,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：美国和欧洲的荒地管理者如何适应不断变化的气候。故事要从研究人员观察到的具体线索说起：在美国西部，长期适应周期性野火的黄松林由于更频繁的高强度火灾而受到威胁。一些生态系统正在从混合针叶树的干燥森林转变为通常以入侵物种为主的草原或灌木丛。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "id": "daily-20261225-0c4d583cda",
+    "topic": "简单政治",
+    "title": "夫妇被告知搬走停在被洪水毁坏的家门外的大篷车",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "short",
+    "durationSec": 56,
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，BBC Science & Environment报道了一条关于“夫妇被告知搬走停在被洪水毁坏的家门外的大篷车”的新进展。具体是怎么回事呢？原来，采石场爆炸引发洪水后，迈克·道林和林赛·詹金斯搬进了大篷车。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-71f2d5a344.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-71f2d5a344.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-0c4d583cda.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-0c4d583cda.mp3"
     }
   },
   {
@@ -1448,38 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-6cd5aca34a.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-6cd5aca34a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-90566a2c61",
-    "topic": "简单政治",
-    "title": "尼泊尔特别工作组希望新的资金来支付猴子伤害索赔",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "medium",
-    "durationSec": 94,
-    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：尼泊尔特别工作组希望新的资金来支付猴子伤害索赔。故事要从研究人员观察到的具体线索说起：加德满都——2026 年 5 月，尼泊尔东部拉利古兰市宣布公共假期，以便居民可以将猴子赶出田地。在同一地区的 Kuruletenupa 村，近 300 个家庭因为无法与动物一起生活而放弃了他们的定居点。在尼泊尔西部的巴格隆和萨利安，农民已经完全停止耕作。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-90566a2c61.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-90566a2c61.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-16e96128aa",
-    "topic": "简单政治",
-    "title": "2025 年山火后，洛杉矶房屋和土壤中永远含有丰富的化学物质",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-chemicals-abundant-la-homes-soil.html",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Phys.org Earth的最新分享，2025 年山火后，洛杉矶房屋和土壤中永远含有丰富的化学物质。哈佛大学 T.H.陈公共卫生学院和哈佛大学约翰·A·保尔森工程与应用科学学院（哈佛大学 SEAS）。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-16e96128aa.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-16e96128aa.mp3"
     }
   }
 ];
