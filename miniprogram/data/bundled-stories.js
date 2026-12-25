@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261225-069bdaaf65",
+    "topic": "金融",
+    "title": "招商银行否认客户信息泄漏",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86256",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
+    "lengthCategory": "short",
+    "durationSec": 52,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，招商银行否认客户信息泄漏。财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-069bdaaf65.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-069bdaaf65.mp3"
+    }
+  },
+  {
     "id": "daily-20261223-d4ec59d1db",
     "topic": "金融",
     "title": "法官裁决索尼无需向 PS5 买家退还关税",
@@ -827,19 +843,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261212-c73b94e27b",
-    "topic": "金融",
-    "title": "密码学能跟上人工智能的步伐吗？",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-cryptography-pace-ai.html",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
+    "id": "daily-20261225-8bd18a8d71",
+    "topic": "地理",
+    "title": "16,000头鲸鱼在北极发现了意想不到的觅食天堂",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+    "date": "2026-12-25",
+    "publishedDate": "2026-12-25",
     "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。根据TechXplore AI的最新分享，密码学能跟上人工智能的步伐吗？。每次我们在线支付、发送消息或登录银行帐户时，我们都会依靠加密技术来保护我们的信息并验证我们正在与谁通信。其中许多方法都是基于极难解决的数学问题。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 44,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Earth & Climate的最新分享，16,000头鲸鱼在北极发现了意想不到的觅食天堂。海洋温度上升和海冰消失使东格陵兰岛意外地成为成千上万须鲸的觅食天堂。虽然这些巨大的新来者受益于鱼类丰富度的变化，但它们的到来可能会极大地重塑北极的食物网。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-c73b94e27b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-c73b94e27b.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-8bd18a8d71.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-8bd18a8d71.mp3"
     }
   },
   {
@@ -952,22 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-52e1dde8fb.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-52e1dde8fb.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-d67b3067e2",
-    "topic": "地理",
-    "title": "几十年后，最大的海洋鱼类之一返回英国水域——专家解释了原因",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Phys.org Biology的最新分享，几十年后，最大的海洋鱼类之一返回英国水域——专家解释了原因。蓝鳍金枪鱼曾经是英国部分水域常见的景象，但在 20 世纪 60 年代基本上从英国和更广阔的东北大西洋消失。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-d67b3067e2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-d67b3067e2.mp3"
     }
   },
   {
