@@ -971,6 +971,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261226-6f96fc4058",
+    "topic": "发明",
+    "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86264",
+    "date": "2026-12-26",
+    "publishedDate": "2026-12-26",
+    "lengthCategory": "short",
+    "durationSec": 70,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，仓颉输入法发明人朱邦复去世，享年 89 岁。中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261226-6f96fc4058.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261226-6f96fc4058.mp3"
+    }
+  },
+  {
     "id": "daily-20261223-7c9b6df50f",
     "topic": "发明",
     "title": "任天堂发布《塞尔达传说》真人版的首支预告片",
@@ -1080,22 +1096,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-5caf097736.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-5caf097736.mp3"
-    }
-  },
-  {
-    "id": "daily-20261215-0b8cdfecbc",
-    "topic": "发明",
-    "title": "针对微软 IIS 漏洞的攻击在扩大",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86170",
-    "date": "2026-12-15",
-    "publishedDate": "2026-12-15",
-    "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "今天我们要认识一项聪明又好玩的发明，看看它背后的灵感是从哪儿来的。根据Solidot 奇客科学的最新分享，针对微软 IIS 漏洞的攻击在扩大。微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261215-0b8cdfecbc.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261215-0b8cdfecbc.mp3"
     }
   },
   {
