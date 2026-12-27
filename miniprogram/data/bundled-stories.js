@@ -1227,6 +1227,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261227-0100c7130a",
+    "topic": "大自然",
+    "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86266",
+    "date": "2026-12-27",
+    "publishedDate": "2026-12-27",
+    "lengthCategory": "medium",
+    "durationSec": 76,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Solidot 奇客科学报道了一条关于“EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序”的新进展。具体是怎么回事呢？原来，流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-0100c7130a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-0100c7130a.mp3"
+    }
+  },
+  {
     "id": "daily-20261226-95a6ef9380",
     "topic": "大自然",
     "title": "美国风暴导致数千人断电，圣诞节当天出行中断",
@@ -1336,22 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-8bb6055ff5.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-8bb6055ff5.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-36ad2babf5",
-    "topic": "大自然",
-    "title": "由于冬季风暴威胁圣诞节旅行，美国西北部数千人断电",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "short",
-    "durationSec": 36,
-    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据BBC Science & Environment的最新分享，由于冬季风暴威胁圣诞节旅行，美国西北部数千人断电。随着数百万人出行过圣诞节，本周美国将迎来更多雨、雪和强风。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-36ad2babf5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-36ad2babf5.mp3"
     }
   },
   {
