@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261227-23617d7484",
+    "topic": "科学",
+    "title": "科学家发现幽门螺杆菌天然抗体",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86263",
+    "date": "2026-12-27",
+    "publishedDate": "2026-12-27",
+    "lengthCategory": "short",
+    "durationSec": 40,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现幽门螺杆菌天然抗体。胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-23617d7484.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-23617d7484.mp3"
+    }
+  },
+  {
+    "id": "daily-20261227-523ede396d",
+    "topic": "科学",
+    "title": "Freenet 1.0 释出",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86260",
+    "date": "2026-12-27",
+    "publishedDate": "2026-12-27",
+    "lengthCategory": "medium",
+    "durationSec": 74,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“Freenet 1.0 释出”的新进展。具体是怎么回事呢？原来，诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-523ede396d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-523ede396d.mp3"
+    }
+  },
+  {
     "id": "daily-20261226-7358792f2c",
     "topic": "科学",
     "title": "赞比亚最近发生的采矿废物泄漏事件引发了对环境监管的担忧",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-2f62aacf3f.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-2f62aacf3f.mp3"
-    }
-  },
-  {
-    "id": "daily-20261223-3155f11d17",
-    "topic": "科学",
-    "title": "化学家将空气中的二氧化碳转变为可回收塑料",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86234",
-    "date": "2026-12-23",
-    "publishedDate": "2026-12-23",
-    "lengthCategory": "short",
-    "durationSec": 41,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，化学家将空气中的二氧化碳转变为可回收塑料。塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-3155f11d17.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-3155f11d17.mp3"
-    }
-  },
-  {
-    "id": "daily-20261223-f40f472d73",
-    "topic": "科学",
-    "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86230",
-    "date": "2026-12-23",
-    "publishedDate": "2026-12-23",
-    "lengthCategory": "short",
-    "durationSec": 57,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，Meta 被控上传了 82 TiB 安娜的档案盗版书库。根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-f40f472d73.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-f40f472d73.mp3"
     }
   },
   {
@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261227-4e71c51fef",
+    "topic": "AI",
+    "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86257",
+    "date": "2026-12-27",
+    "publishedDate": "2026-12-27",
+    "lengthCategory": "short",
+    "durationSec": 56,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，Solaris 11.4 将成为甲骨文唯一支持的版本。甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-4e71c51fef.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-4e71c51fef.mp3"
+    }
+  },
+  {
+    "id": "daily-20261227-1450f636c5",
+    "topic": "AI",
+    "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86255",
+    "date": "2026-12-27",
+    "publishedDate": "2026-12-27",
+    "lengthCategory": "medium",
+    "durationSec": 85,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“2026 年日本网络攻击受害数两倍多于 2025 年”的新进展。具体是怎么回事呢？原来，安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-1450f636c5.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-1450f636c5.mp3"
+    }
+  },
+  {
     "id": "daily-20261226-ab814d6e2d",
     "topic": "AI",
     "title": "只需三种简单的食物交换即可让您的膳食更健康且便宜高达 34%",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-e5e3c29f79.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-e5e3c29f79.mp3"
-    }
-  },
-  {
-    "id": "daily-20261223-de229d5938",
-    "topic": "AI",
-    "title": "研究人员开发出最节能的大模型",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86233",
-    "date": "2026-12-23",
-    "publishedDate": "2026-12-23",
-    "lengthCategory": "medium",
-    "durationSec": 82,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“研究人员开发出最节能的大模型”的新进展。具体是怎么回事呢？原来，加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-de229d5938.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-de229d5938.mp3"
-    }
-  },
-  {
-    "id": "daily-20261223-ff4aac79c7",
-    "topic": "AI",
-    "title": "Anthropic 对模型的安全限制引发广泛争议",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86229",
-    "date": "2026-12-23",
-    "publishedDate": "2026-12-23",
-    "lengthCategory": "medium",
-    "durationSec": 71,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“Anthropic 对模型的安全限制引发广泛争议”的新进展。具体是怎么回事呢？原来，Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-ff4aac79c7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-ff4aac79c7.mp3"
     }
   },
   {
