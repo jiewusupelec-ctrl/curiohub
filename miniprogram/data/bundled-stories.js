@@ -459,6 +459,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261228-ecbfac47af",
+    "topic": "AI",
+    "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86270",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "long",
+    "durationSec": 122,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：SHA-512 的 37 和 38 轮迭代可实现碰撞攻击。故事要从研究人员观察到的具体线索说起：SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-ecbfac47af.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-ecbfac47af.mp3"
+    }
+  },
+  {
+    "id": "daily-20261228-e4b594f5ef",
+    "topic": "AI",
+    "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86269",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "medium",
+    "durationSec": 91,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“三省堂年度词是被 AI 超越的 Gyurareru”的新进展。具体是怎么回事呢？原来，日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-e4b594f5ef.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-e4b594f5ef.mp3"
+    }
+  },
+  {
     "id": "daily-20261227-4e71c51fef",
     "topic": "AI",
     "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-d33d244be1.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-d33d244be1.mp3"
-    }
-  },
-  {
-    "id": "daily-20261224-40f2820da5",
-    "topic": "AI",
-    "title": "我们开始像 AI 聊天机器人那样说话？",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86242",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "long",
-    "durationSec": 128,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：我们开始像 AI 聊天机器人那样说话？。故事要从研究人员观察到的具体线索说起：马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。当 delve 一词成为 AI 生成文本流行的标志性特征后，聊天机器人经过调整减少了该词的使用频率。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-40f2820da5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-40f2820da5.mp3"
-    }
-  },
-  {
-    "id": "daily-20261224-e5e3c29f79",
-    "topic": "AI",
-    "title": "尽管存在安全问题，人工智能玩具仍赢得中国消费者的喜爱",
-    "source": "TechXplore AI",
-    "url": "https://techxplore.com/news/2026-12-ai-toys-hearts-china-safety.html",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "medium",
-    "durationSec": 82,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：尽管存在安全问题，人工智能玩具仍赢得中国消费者的喜爱。故事要从研究人员观察到的具体线索说起：中国妈妈叶安给她 5 岁的儿子买了一个毛茸茸的绿色人工智能玩具，希望它能为他无穷无尽的问题提供有用的答案。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-e5e3c29f79.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-e5e3c29f79.mp3"
     }
   },
   {
