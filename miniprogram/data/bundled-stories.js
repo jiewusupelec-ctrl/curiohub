@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261228-84f0407770",
+    "topic": "科学",
+    "title": "科学家识别蜜蜂食物中缺少的营养",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86279",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "short",
+    "durationSec": 46,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，科学家识别蜜蜂食物中缺少的营养。气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-84f0407770.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-84f0407770.mp3"
+    }
+  },
+  {
+    "id": "daily-20261228-2c014fd1e7",
+    "topic": "科学",
+    "title": "巴黎如何减少汽车使用量",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86275",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "short",
+    "durationSec": 35,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，巴黎如何减少汽车使用量。法国巴黎如今是一座自行车城市。2014 年巴黎有 430 英里的自行车道，很多是与汽车共享车道。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-2c014fd1e7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-2c014fd1e7.mp3"
+    }
+  },
+  {
     "id": "daily-20261227-23617d7484",
     "topic": "科学",
     "title": "科学家发现幽门螺杆菌天然抗体",
@@ -168,38 +200,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-56a29d0576.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-56a29d0576.mp3"
-    }
-  },
-  {
-    "id": "daily-20261224-b009c0700c",
-    "topic": "科学",
-    "title": "循环神经网络又要回来了",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86241",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "short",
-    "durationSec": 67,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Solidot 奇客科学报道了一条关于“循环神经网络又要回来了”的新进展。具体是怎么回事呢？原来，2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-b009c0700c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-b009c0700c.mp3"
-    }
-  },
-  {
-    "id": "daily-20261224-2f62aacf3f",
-    "topic": "科学",
-    "title": "子宫内并非漆黑一片",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86240",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，子宫内并非漆黑一片。根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-2f62aacf3f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-2f62aacf3f.mp3"
     }
   },
   {
@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261228-ab9f4f4df9",
+    "topic": "金融",
+    "title": "人工钻石颠覆全球钻石行业",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86276",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "medium",
+    "durationSec": 78,
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“人工钻石颠覆全球钻石行业”的新进展。具体是怎么回事呢？原来，中国的人工培育钻石正在颠覆全球钻石行业。行业分析师 Paul Zimnisky 称，人工钻石价格比天然钻石便宜 90% -95%，而 10 年前仅便宜 10%。中国的人工培育钻石毛坯产能已占到全球总产能的约 63%。矿业巨头 Anglo American 正寻求出售旗下有 138 年历史的钻石生产商 De Beers——该公司通过营销让钻石成为永恒爱情和奢华的代名词。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-ab9f4f4df9.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-ab9f4f4df9.mp3"
+    }
+  },
+  {
     "id": "daily-20261225-069bdaaf65",
     "topic": "金融",
     "title": "招商银行否认客户信息泄漏",
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-a59cc1eebc.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-a59cc1eebc.mp3"
-    }
-  },
-  {
-    "id": "daily-20261213-41b5248342",
-    "topic": "金融",
-    "title": "科学家破解了拯救生命的抗癌药物的大自然秘密配方",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
-    "lengthCategory": "short",
-    "durationSec": 49,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据ScienceDaily Plants & Animals的最新分享，科学家破解了拯救生命的抗癌药物的大自然秘密配方。科学家们已经解开了生产强效抗癌药物的完整生物配方，并成功改造了烟草植物来生产这种药物。这一突破可能会改变紫杉醇的生产方式，从而有可能降低成本并扩大获得挽救生命的癌症治疗的机会。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-41b5248342.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-41b5248342.mp3"
     }
   },
   {
@@ -1099,6 +1099,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261228-cbbaaff6a4",
+    "topic": "生物",
+    "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86273",
+    "date": "2026-12-28",
+    "publishedDate": "2026-12-28",
+    "lengthCategory": "medium",
+    "durationSec": 72,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Solidot 奇客科学报道了一条关于“阻断一种蛋白质能显著增强免疫系统抗癌能力”的新进展。具体是怎么回事呢？原来，科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-cbbaaff6a4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-cbbaaff6a4.mp3"
+    }
+  },
+  {
     "id": "daily-20261226-5b236d5999",
     "topic": "生物",
     "title": "斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象",
@@ -1208,22 +1224,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-4a00a6feb3.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-4a00a6feb3.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-3b6ced3b9f",
-    "topic": "生物",
-    "title": "神经细胞中的一种蛋白质打破了捆绑规则",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，神经细胞中的一种蛋白质打破了捆绑规则。你知道这个老把戏——一根树枝折断，但一捆树枝却很坚固。事实证明，我们的神经细胞也使用类似的想法，但有一个巧妙的转变。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-3b6ced3b9f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-3b6ced3b9f.mp3"
     }
   },
   {
