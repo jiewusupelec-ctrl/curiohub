@@ -587,6 +587,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261229-8d18d00aac",
+    "topic": "科技",
+    "title": "一个简单的技巧可以克服量子互联网的最大障碍之一",
+    "source": "ScienceDaily AI & Math",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+    "date": "2026-12-29",
+    "publishedDate": "2026-12-29",
+    "lengthCategory": "short",
+    "durationSec": 45,
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。根据ScienceDaily AI & Math的最新分享，一个简单的技巧可以克服量子互联网的最大障碍之一。研究人员已经证明，在量子信号传输过程中增强量子信号可以使传输更加成功，而不会降低信号质量。这一突破可能有助于克服构建快速、长距离量子互联网的最大障碍之一。为什么这件事值得我们留意呢？因为它展示了科技领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-8d18d00aac.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-8d18d00aac.mp3"
+    }
+  },
+  {
+    "id": "daily-20261229-d30d2dde58",
+    "topic": "科技",
+    "title": "拒绝退休的 NetBSD",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86288",
+    "date": "2026-12-29",
+    "publishedDate": "2026-12-29",
+    "lengthCategory": "medium",
+    "durationSec": 96,
+    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。最近，Solidot 奇客科学报道了一条关于“拒绝退休的 NetBSD”的新进展。具体是怎么回事呢？原来，NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-d30d2dde58.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-d30d2dde58.mp3"
+    }
+  },
+  {
     "id": "daily-20261224-3139b81164",
     "topic": "科技",
     "title": "美国宇航局数十年来学会了如何仅用一箱燃料驾驶航天器",
@@ -680,38 +712,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-4d60be4de7.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-4d60be4de7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261212-691fd36461",
-    "topic": "科技",
-    "title": "调查发现剑桥溪流中的氨、磷酸盐和硝酸盐含量很高",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
-    "date": "2026-12-12",
-    "publishedDate": "2026-12-12",
-    "lengthCategory": "medium",
-    "durationSec": 95,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：调查发现剑桥溪流中的氨、磷酸盐和硝酸盐含量很高。故事要从研究人员观察到的具体线索说起：今年秋天，剑桥珍贵的白垩溪流中检测到氨、磷酸盐和硝酸盐含量达到惊人水平。安格利亚鲁斯金大学 (ARU) 的分析发现，剑桥一处地点的氨水平达到白垩溪建议阈值的 40 倍以上，而当地其他地点的硝酸盐和磷酸盐浓度则超过建议水平 10 倍以上。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261212-691fd36461.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261212-691fd36461.mp3"
-    }
-  },
-  {
-    "id": "daily-20261211-f7428314b5",
-    "topic": "科技",
-    "title": "麻省理工学院的物理学家将一个大得惊人的物体推向了量子世界的边缘",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-    "date": "2026-12-11",
-    "publishedDate": "2026-12-11",
-    "lengthCategory": "medium",
-    "durationSec": 96,
-    "script": "一项好的工程与科技，能把实验室里的物理原理变成守护生活的超级工具。今天我们要深入聊聊来自ScienceDaily Matter & Energy的一篇特别报道：麻省理工学院的物理学家将一个大得惊人的物体推向了量子世界的边缘。故事要从研究人员观察到的具体线索说起：麻省理工学院的物理学家仅通过测量一个令人惊讶的大物体的运动就将其带到了量子世界的边缘。研究人员利用激光和复杂的数据过滤，去除了大约人类头发宽度的机械光束中的大部分普通振动噪声。这一成就突破了量子物理学的界限，可以帮助科学家最终确定引力是否遵守量子规则。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？真正优秀的科技，不一定要看起来炫酷复杂，而是能稳稳当当地解决问题，让人们的生活更安全、更环保、更方便。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261211-f7428314b5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261211-f7428314b5.mp3"
     }
   },
   {
@@ -971,6 +971,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261229-937de6a01e",
+    "topic": "发明",
+    "title": "LinkedIn 变成约会平台",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86287",
+    "date": "2026-12-29",
+    "publishedDate": "2026-12-29",
+    "lengthCategory": "short",
+    "durationSec": 44,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，LinkedIn 变成约会平台。职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-937de6a01e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-937de6a01e.mp3"
+    }
+  },
+  {
     "id": "daily-20261226-6f96fc4058",
     "topic": "发明",
     "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1080,22 +1096,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-b29793bf0b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-b29793bf0b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-5caf097736",
-    "topic": "发明",
-    "title": "尼安德特人曾用赭石处理兽皮",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86186",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "short",
-    "durationSec": 50,
-    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，尼安德特人曾用赭石处理兽皮。考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-5caf097736.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-5caf097736.mp3"
     }
   },
   {
@@ -1371,6 +1371,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261229-f463e53b1b",
+    "topic": "简单政治",
+    "title": "美国公司的铜矿雄心让赞比亚农民走上了修建大型新矿的道路",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
+    "date": "2026-12-29",
+    "publishedDate": "2026-12-29",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据Mongabay Wildlife的最新分享，美国公司的铜矿雄心让赞比亚农民走上了修建大型新矿的道路。赞比亚明戈巴 — 卡苏姆巴莱萨是赞比亚与刚果民主共和国边境的一个小镇，是非洲最繁忙、最具经济战略意义的过境点之一。威廉·劳埃德 (William Lloyd) 在距离镇上繁华的市场几百米的地方，在占地 8 公顷（20 英亩）、采用自然灌溉的肥沃农田上种植了农作物。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-f463e53b1b.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-f463e53b1b.mp3"
+    }
+  },
+  {
     "id": "daily-20261225-d4393d24ff",
     "topic": "简单政治",
     "title": "科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…",
@@ -1464,22 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261218-3ffdd0b6f5.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261218-3ffdd0b6f5.mp3"
-    }
-  },
-  {
-    "id": "daily-20261217-e5b8d11592",
-    "topic": "简单政治",
-    "title": "为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
-    "lengthCategory": "medium",
-    "durationSec": 92,
-    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：为什么一些原住民投票支持厄瓜多尔亚苏尼保持石油供应。故事要从研究人员观察到的具体线索说起：Geoforum 最近发表的一篇论文发现，一些原住民社区对厄瓜多尔亚苏尼国家公园石油开采的接受程度取决于环境压力、未满足的需求以及根据石油项目的距离对成本和效益进行的计算分析。这些社区是投票维持该政策的社区之一。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-e5b8d11592.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-e5b8d11592.mp3"
     }
   }
 ];
