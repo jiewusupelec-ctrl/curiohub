@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261230-99ff2ead11",
+    "topic": "金融",
+    "title": "手机平板冰箱电视等 2027 年不再有补贴",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86293",
+    "date": "2026-12-30",
+    "publishedDate": "2026-12-30",
+    "lengthCategory": "medium",
+    "durationSec": 78,
+    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“手机平板冰箱电视等 2027 年不再有补贴”的新进展。具体是怎么回事呢？原来，中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261230-99ff2ead11.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261230-99ff2ead11.mp3"
+    }
+  },
+  {
     "id": "daily-20261228-ab9f4f4df9",
     "topic": "金融",
     "title": "人工钻石颠覆全球钻石行业",
@@ -824,22 +840,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-96ab414674.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-96ab414674.mp3"
-    }
-  },
-  {
-    "id": "daily-20261216-a59cc1eebc",
-    "topic": "金融",
-    "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86185",
-    "date": "2026-12-16",
-    "publishedDate": "2026-12-16",
-    "lengthCategory": "medium",
-    "durationSec": 94,
-    "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元”的新进展。具体是怎么回事呢？原来，2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交易所币安在今年 10 月被盗走 63.6 亿美元——其中半数被追回。朝鲜黑客盗取的加密货币份额一直在稳步上升：从 2020 年的 7% 增长至 2025 年的 63%，今年进一步达到了 83%。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261216-a59cc1eebc.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261216-a59cc1eebc.mp3"
     }
   },
   {
@@ -971,6 +971,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20261230-441830dbf3",
+    "topic": "发明",
+    "title": "原昌宏从围棋中获得 QR 码的灵感",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86296",
+    "date": "2026-12-30",
+    "publishedDate": "2026-12-30",
+    "lengthCategory": "short",
+    "durationSec": 39,
+    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，原昌宏从围棋中获得 QR 码的灵感。日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261230-441830dbf3.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261230-441830dbf3.mp3"
+    }
+  },
+  {
     "id": "daily-20261229-937de6a01e",
     "topic": "发明",
     "title": "LinkedIn 变成约会平台",
@@ -1080,22 +1096,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-6683156344.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-6683156344.mp3"
-    }
-  },
-  {
-    "id": "daily-20261219-b29793bf0b",
-    "topic": "发明",
-    "title": "研究表明，传统的斯里兰卡盐罐可能蕴藏着减少微塑料的线索",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Mongabay Wildlife的最新分享，研究表明，传统的斯里兰卡盐罐可能蕴藏着减少微塑料的线索。科伦坡——斯里兰卡家庭世世代代依赖传统的lunu polkatta，一种用椰子壳制成的盐容器。在玻璃或塑料制成的容器进入当地厨房之前，盐罐是一种常见物品。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-b29793bf0b.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-b29793bf0b.mp3"
     }
   },
   {

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T02:58:33.084050+00:00",
+  "builtAt": "2026-12-30T17:16:20.486418+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,24 +8,26 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261230-e58606f240",
-    "daily-20261230-04c35f8375",
-    "daily-20261230-46487da0d2",
-    "daily-20261230-6e224ccaf1",
-    "daily-20261220-6c8a3d6f3a",
-    "daily-20261230-6300fce4ee",
-    "daily-20261219-b29793bf0b",
-    "daily-20261230-c4bed470bb",
-    "daily-20261230-6d406494d1",
-    "daily-20261230-cfd07ba2a4",
-    "daily-20261230-108793dfa3",
-    "daily-20261223-c0ca51f7e1",
-    "daily-20261214-37770fac6e",
-    "daily-20261227-1450f636c5",
-    "daily-20261224-3139b81164",
-    "daily-20261225-069bdaaf65",
-    "daily-20261219-52e1dde8fb",
-    "daily-20261211-92bf39e678"
+    "daily-20261214-3b4957163c",
+    "daily-20261225-4e0405e7b4",
+    "daily-20261230-eb7e259c0b",
+    "daily-20261230-79f53fa444",
+    "daily-20261230-99ff2ead11",
+    "daily-20261230-2f36694fd8",
+    "daily-20261230-441830dbf3",
+    "daily-20261230-61a932a5bb",
+    "daily-20261230-595448dd49",
+    "daily-20261230-6f637a0e5f",
+    "daily-20261230-9dbf9ecb5c",
+    "daily-20261219-efb79c180f",
+    "daily-20261226-78e04fb76f",
+    "daily-20261228-e4b594f5ef",
+    "daily-20261213-d9435b160c",
+    "daily-20261216-a59cc1eebc",
+    "daily-20261221-b0c8cb45f3",
+    "daily-20261221-4147fbfba0",
+    "daily-20261221-3b6ced3b9f",
+    "daily-20261229-69a5c8dd06"
   ],
   "stories": [
     {
@@ -315,6 +317,42 @@
         "male": "./audio/clips/male/daily-20261230-6e224ccaf1.mp3"
       },
       "updatedAt": "2026-12-30T02:57:50.165462+00:00"
+    },
+    {
+      "id": "daily-20261230-441830dbf3",
+      "topic": "发明",
+      "title": "原昌宏从围棋中获得 QR 码的灵感",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86296",
+      "date": "2026-12-30",
+      "publishedDate": "2026-12-30",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "许多改变世界的伟大发明，最初都来自一次不经意的观察，或者对大自然本领的模仿。根据Solidot 奇客科学的最新分享，原昌宏从围棋中获得 QR 码的灵感。日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 39,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261230-441830dbf3.mp3",
+        "male": "./audio/clips/male/daily-20261230-441830dbf3.mp3"
+      },
+      "updatedAt": "2026-12-30T17:16:05.403654+00:00"
+    },
+    {
+      "id": "daily-20261230-99ff2ead11",
+      "topic": "金融",
+      "title": "手机平板冰箱电视等 2027 年不再有补贴",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86293",
+      "date": "2026-12-30",
+      "publishedDate": "2026-12-30",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "钱和交易是怎么让全世界的人们互相合作的？今天我们来看一个有趣的金融故事。最近，Solidot 奇客科学报道了一条关于“手机平板冰箱电视等 2027 年不再有补贴”的新进展。具体是怎么回事呢？原来，中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？无论是古代的纸币还是现代的消费选择，守信用、看长远、不盲目跟风，都是跨越几百年依然管用的生活智慧。",
+      "durationSec": 78,
+      "audio": {
+        "female": "./audio/clips/female/daily-20261230-99ff2ead11.mp3",
+        "male": "./audio/clips/male/daily-20261230-99ff2ead11.mp3"
+      },
+      "updatedAt": "2026-12-30T17:16:05.405531+00:00"
     },
     {
       "id": "daily-20261229-ec166945e0",
@@ -2549,24 +2587,6 @@
       "updatedAt": "2026-12-11T01:44:38.721551+00:00"
     },
     {
-      "id": "daily-20261211-92bf39e678",
-      "topic": "发明",
-      "title": "《影之刃零》赢得 TGA 最佳动作游戏",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86140",
-      "date": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。根据Solidot 奇客科学的最新分享，《影之刃零》赢得 TGA 最佳动作游戏。《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。为什么这件事值得我们留意呢？因为它展示了发明领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 54,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261211-92bf39e678.mp3",
-        "male": "./audio/clips/male/daily-20261211-92bf39e678.mp3"
-      },
-      "updatedAt": "2026-12-11T11:44:25.415737+00:00"
-    },
-    {
       "id": "daily-20261209-0bb4777192",
       "topic": "金融",
       "title": "因 AI 导致的芯片供应短缺新车价格将上涨",
@@ -2583,24 +2603,6 @@
         "male": "./audio/clips/male/daily-20261209-0bb4777192.mp3"
       },
       "updatedAt": "2026-12-09T23:35:27.254815+00:00"
-    },
-    {
-      "id": "daily-20261208-a499c1323f",
-      "topic": "金融",
-      "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86110",
-      "date": "2026-12-08",
-      "publishedDate": "2026-12-08",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Solidot 奇客科学的最新分享，韩国支付服务 PAYCO 570 万用户信息泄露。韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 43,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261208-a499c1323f.mp3",
-        "male": "./audio/clips/male/daily-20261208-a499c1323f.mp3"
-      },
-      "updatedAt": "2026-12-08T20:39:33.861651+00:00"
     }
   ],
   "verifiedClipCount": 286
