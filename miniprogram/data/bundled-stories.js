@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20261231-ca3ad27f19",
+    "topic": "科学",
+    "title": "火星上的生命可能隐藏在地表以下几毫米处",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Plants & Animals报道了一条关于“火星上的生命可能隐藏在地表以下几毫米处”的新进展。具体是怎么回事呢？原来，火星上的生命可能隐藏在地表以下几毫米处，从空气中吸取水分，并在几乎整个火星年中保持休眠状态。科学家们概述了五种非凡的生存策略，可以帮助指导寻找活的火星微生物。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？科学最迷人的地方，就是不把任何现象当成理所当然。下次在厨房、操场或雨后的路边看到奇怪的现象，不妨先提出一个猜想，再像科学家一样找证据验证它。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-ca3ad27f19.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-ca3ad27f19.mp3"
+    }
+  },
+  {
+    "id": "daily-20261231-a43d9ad39f",
+    "topic": "科学",
+    "title": "新年决心真的有效吗？科学家给出了令人惊讶的答案",
+    "source": "ScienceDaily All",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "short",
+    "durationSec": 48,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据ScienceDaily All的最新分享，新年决心真的有效吗？科学家给出了令人惊讶的答案。在一项为期一年的研究中，近十分之六的人仍然坚持他们的新年决心，挑战了大多数人不可避免地会失败的普遍看法。令人惊讶的是，传统的目标设定建议几乎没有什么作用，这表明更灵活、更长期的方法可能值得考虑。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-a43d9ad39f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-a43d9ad39f.mp3"
+    }
+  },
+  {
     "id": "daily-20261230-108793dfa3",
     "topic": "科学",
     "title": "研究人员开发4D偏振全息术，重新定义纳米塑料的生态风险评估",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261227-23617d7484",
-    "topic": "科学",
-    "title": "科学家发现幽门螺杆菌天然抗体",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86263",
-    "date": "2026-12-27",
-    "publishedDate": "2026-12-27",
-    "lengthCategory": "short",
-    "durationSec": 40,
-    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Solidot 奇客科学的最新分享，科学家发现幽门螺杆菌天然抗体。胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-23617d7484.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-23617d7484.mp3"
-    }
-  },
-  {
-    "id": "daily-20261227-523ede396d",
-    "topic": "科学",
-    "title": "Freenet 1.0 释出",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86260",
-    "date": "2026-12-27",
-    "publishedDate": "2026-12-27",
+    "id": "daily-20261231-434efb255f",
+    "topic": "航天",
+    "title": "APOD：2026 年 12 月 30 日——双子座流星雨即将迎来新年",
+    "source": "Spaceflight News · NASA",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "medium",
-    "durationSec": 74,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“Freenet 1.0 释出”的新进展。具体是怎么回事呢？原来，诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "durationSec": 97,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。今天我们要深入聊聊来自Spaceflight News · NASA的一篇特别报道：APOD：2026 年 12 月 30 日——双子座流星雨即将迎来新年。故事要从研究人员观察到的具体线索说起：APOD 科学 APOD APOD：2026 年 12 月 30 日 –… 今天的 APOD 存档提交内容 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。双子座流星雨上方。把这条线索放到整个航天的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-523ede396d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-523ede396d.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-434efb255f.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-434efb255f.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261220-041997da85",
-    "topic": "航天",
-    "title": "随着 Booster 24 完成 39A 的首次油箱测试，Starship…",
-    "source": "Spaceflight News · NASASpaceflight",
-    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
+    "id": "daily-20261231-72badd7729",
+    "topic": "太空",
+    "title": "SpaceX 计划建造月球通信网络",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86300",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 39,
-    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据Spaceflight News · NASASpaceflight的最新分享，随着 Booster 24 完成 39A 的首次油箱测试，Starship…。SpaceX 在两个海岸的发射架上安装了两个超重型助推器，名为 Booster…com。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 40,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据Solidot 奇客科学的最新分享，SpaceX 计划建造月球通信网络。SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-041997da85.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-041997da85.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-72badd7729.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-72badd7729.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261219-80795a4d96",
-    "topic": "太空",
-    "title": "北部煤袋星云",
-    "source": "NASA Image of the Day",
-    "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 37,
-    "script": "在距离地球几亿公里甚至几光年外的宇宙深处，天文学家又捕捉到了新的线索。根据NASA Image of the Day的最新分享，北部煤袋星云。欧空局/哈勃 2026 年最终月图片已发布，其中展示了哈勃太空望远镜图像中首次发现的罕见恒星形成地点。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20261231-8a117c62e8",
+    "topic": "AI",
+    "title": "人工智能如何将日常事故录像转化为伤害研究数据",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-everyday-accident-footage-injury.html",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "medium",
+    "durationSec": 83,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自TechXplore AI的一篇特别报道：人工智能如何将日常事故录像转化为伤害研究数据。故事要从研究人员观察到的具体线索说起：新的研究提出了一种可能性，即现有的事故、运动碰撞和跌倒的镜头有朝一日可以帮助科学家了解伤害是如何发生的以及如何预防。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-80795a4d96.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-80795a4d96.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-8a117c62e8.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-8a117c62e8.mp3"
+    }
+  },
+  {
+    "id": "daily-20261231-7972de2a12",
+    "topic": "AI",
+    "title": "人工智能将情绪分组并捕捉细微的差异，就像人类一样",
+    "source": "TechXplore AI",
+    "url": "https://techxplore.com/news/2026-12-ai-emotions-groups-captures-subtle.html",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据TechXplore AI的最新分享，人工智能将情绪分组并捕捉细微的差异，就像人类一样。人类可以体验许多不同的情绪，从有趣、兴奋、惊讶到恐惧、悲伤和愤怒。虽然一些心理学理论将情绪描述为不同的类别，但其他理论将情绪描述为跨越连续的维度，例如从愉快到不愉快的范围。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-7972de2a12.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-7972de2a12.mp3"
     }
   },
   {
@@ -555,35 +587,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261227-4e71c51fef",
-    "topic": "AI",
-    "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86257",
-    "date": "2026-12-27",
-    "publishedDate": "2026-12-27",
-    "lengthCategory": "short",
-    "durationSec": 56,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，Solaris 11.4 将成为甲骨文唯一支持的版本。甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-4e71c51fef.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-4e71c51fef.mp3"
-    }
-  },
-  {
-    "id": "daily-20261227-1450f636c5",
-    "topic": "AI",
-    "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86255",
-    "date": "2026-12-27",
-    "publishedDate": "2026-12-27",
+    "id": "daily-20261231-8cbeb30fe2",
+    "topic": "科技",
+    "title": "微小的磁旋风揭示了量子设备中隐藏的缺陷",
+    "source": "ScienceDaily Matter & Energy",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "medium",
-    "durationSec": 85,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“2026 年日本网络攻击受害数两倍多于 2025 年”的新进展。具体是怎么回事呢？原来，安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
+    "durationSec": 87,
+    "script": "在我们的城市、海洋与天空背后，许多看不见的硬核科技正在安静运转。今天我们要深入聊聊来自ScienceDaily Matter & Energy的一篇特别报道：微小的磁旋风揭示了量子设备中隐藏的缺陷。故事要从研究人员观察到的具体线索说起：物理学家发现，微小的磁旋风可以暴露量子设备内部隐藏的缺陷，而无需将其拆开。这一意外发现可能会带来更好的计算机内存和更强大的传感器，而成本只是传统检查方法的一小部分。把这条线索放到整个科技的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-1450f636c5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-1450f636c5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-8cbeb30fe2.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-8cbeb30fe2.mp3"
     }
   },
   {
@@ -699,19 +715,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261213-aed6a4f2b2",
-    "topic": "科技",
-    "title": "双子座流星雨将在一夜之间达到顶峰，成为今年最活跃的流星雨之一",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-13",
-    "publishedDate": "2026-12-13",
+    "id": "daily-20261231-dd067fc883",
+    "topic": "金融",
+    "title": "科学史上的今天（1998年）：欧洲汇率机制冻结了欧元区传统货币的汇率，确立…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "今天的科技故事，带大家拆开现代工程里的一个巧妙设计。最近，BBC Science & Environment报道了一条关于“双子座流星雨将在一夜之间达到顶峰，成为今年最活跃的流星雨之一”的新进展。具体是怎么回事呢？原来，双子座流星雨即将达到顶峰，那么您有什么机会一睹双子座流星雨的风采呢。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一项大国工程和日常科技背后，都凝结着物理、材料和数学的智慧。留心观察身边的桥梁、列车和屏幕，你会发现科学就在脚下。",
+    "durationSec": 51,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1998年）：欧洲汇率机制冻结了欧元区传统货币的汇率，确立…。欧洲汇率机制（ERM II）是欧洲经济共同体于 1999 年 1 月 1 日推出的一项制度，同时引入单一货币欧元，作为欧洲货币体系（EMS）的一部分，以减少汇率波动并实现欧洲货币稳定。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261213-aed6a4f2b2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261213-aed6a4f2b2.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-dd067fc883.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-dd067fc883.mp3"
+    }
+  },
+  {
+    "id": "daily-20261231-ec423322cd",
+    "topic": "金融",
+    "title": "科学史上的今天（1960年）：法新（如图所示）是一种13世纪在英国首次铸造…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_British_farthing",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "short",
+    "durationSec": 65,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1960年）：法新（如图所示）是一种13世纪在英国首次铸造…”的新进展。具体是怎么回事呢？原来，这个一便士是一枚英国硬币，价值四分之一便士。这大约相当于 1⁄10 新便士。1956年后停止铸造，并于1960年12月31日后废止。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-ec423322cd.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-ec423322cd.mp3"
     }
   },
   {
@@ -811,35 +843,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261217-4709e45969",
-    "topic": "金融",
-    "title": "气候损失和损害基金批准“历史性”第一笔付款",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
+    "id": "daily-20261231-f50d4f962d",
+    "topic": "地理",
+    "title": "2027 年倒计时：二",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 42,
-    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。根据Phys.org Earth的最新分享，气候损失和损害基金批准“历史性”第一笔付款。一家帮助脆弱国家应对气候灾难的国际基金周四宣布，已批准第一笔近 8400 万美元的付款，此举被誉为象征性的，但远远满足不了需要。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 50,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，NASA Earth Observatory报道了一条关于“2027 年倒计时：二”的新进展。具体是怎么回事呢？原来，在巴尔干半岛的斯卡达尔湖中，一股沉积物漩涡成数字“2”的形状。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-4709e45969.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-4709e45969.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-f50d4f962d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-f50d4f962d.mp3"
     }
   },
   {
-    "id": "daily-20261217-96ab414674",
-    "topic": "金融",
-    "title": "中国碳排放预计十年来首次下降",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86193",
-    "date": "2026-12-17",
-    "publishedDate": "2026-12-17",
+    "id": "daily-20261231-dba347fa5e",
+    "topic": "地理",
+    "title": "白雪皑皑的芝加哥",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，中国碳排放预计十年来首次下降。全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 37,
+    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据NASA Image of the Day的最新分享，白雪皑皑的芝加哥。这张照片是从距地球 259 英里的国际空间站拍摄的，沿密歇根湖南岸，伊利诺伊州芝加哥周围是一片寒冷的风景。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261217-96ab414674.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261217-96ab414674.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-dba347fa5e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-dba347fa5e.mp3"
     }
   },
   {
@@ -939,35 +971,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261224-54444c6ff5",
-    "topic": "地理",
-    "title": "一次火山喷发可能使地球陷入几个世纪的寒冷",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "short",
-    "durationSec": 64,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，ScienceDaily Earth & Climate报道了一条关于“一次火山喷发可能使地球陷入几个世纪的寒冷”的新进展。具体是怎么回事呢？原来，科学家发现，强大的火山喷发可能引发一系列连锁气候破坏，从而引发地球长达数百年的神秘寒冷期。这些发现揭示了一次喷发可能如何改变洋流、扩大冰川，并使地球部分地区世代寒冷。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
+    "id": "daily-20261231-a2a2f2b4d7",
+    "topic": "发明",
+    "title": "科学史上的今天（1759年）：亚瑟·吉尼斯 (Arthur Guinnes…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Guinness",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "medium",
+    "durationSec": 85,
+    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学史上的今天（1759年）：亚瑟·吉尼斯 (Arthur Guinnes…。故事要从研究人员观察到的具体线索说起：亚瑟·吉尼斯 (Arthur Guinness) 是一位爱尔兰酿酒商、企业家和慈善家。作为吉尼斯黑啤酒的发明者，他于 1759 年在圣詹姆斯门创立了吉尼斯啤酒厂。把这条线索放到整个发明的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大发明家并不是永远不犯错的超人，他们只是比别人更善于观察细节，甚至能从一次实验失误或一只小动物身上找到灵感。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-54444c6ff5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-54444c6ff5.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-018a55fb9f",
-    "topic": "地理",
-    "title": "南极洲上空形成近50年来最大的臭氧空洞之一",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，ScienceDaily Earth & Climate报道了一条关于“南极洲上空形成近50年来最大的臭氧空洞之一”的新进展。具体是怎么回事呢？原来，在异常强大且持续的极地涡旋的推动下，南极洲的臭氧空洞已扩大到近半个世纪以来最大的面积之一。然而卫星观测揭示了令人欣慰的消息：臭氧层的长期恢复仍在正常进行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-018a55fb9f.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-018a55fb9f.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-a2a2f2b4d7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-a2a2f2b4d7.mp3"
     }
   },
   {
@@ -1083,19 +1099,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261219-6683156344",
-    "topic": "发明",
-    "title": "Linux Mint 27 释出",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86207",
-    "date": "2026-12-19",
-    "publishedDate": "2026-12-19",
-    "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "当工程师遇到卡脖子的难题时，一个巧妙的小点子往往能打开全新的大门。最近，Solidot 奇客科学报道了一条关于“Linux Mint 27 释出”的新进展。具体是怎么回事呢？原来，代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？如果你在生活或学习中觉得某样东西用起来不够顺手，别急着抱怨，试着画张草图改一改——说不定下一个改变生活的发明就诞生在你的书桌上！",
+    "id": "daily-20261231-d0f79a41fe",
+    "topic": "生物",
+    "title": "海象为什么会因争夺配偶而长出象牙",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "medium",
+    "durationSec": 71,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“海象为什么会因争夺配偶而长出象牙”的新进展。具体是怎么回事呢？原来，关于海象如何获得象牙的一条线索来自于一只没有象牙的海象。Neotherium mirum 是从加州鲨鱼牙山骨床中超过 1500 万年前的化石中发现的，它已经以一种不寻常的方式生长出犬牙。在大多数其他食肉动物的牙齿停止生长后很长一段时间，它仍然可以在根部继续添加牙科材料。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261219-6683156344.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261219-6683156344.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-d0f79a41fe.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-d0f79a41fe.mp3"
+    }
+  },
+  {
+    "id": "daily-20261231-a82d9704fa",
+    "topic": "生物",
+    "title": "科学家发现废弃的草莓叶如何帮助对抗帕金森病",
+    "source": "ScienceDaily Plants & Animals",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据ScienceDaily Plants & Animals的最新分享，科学家发现废弃的草莓叶如何帮助对抗帕金森病。草莓叶比水果本身含有更多的抗氧化多酚，可能有助于保护脑细胞免受帕金森病相关的损害。研究人员发现，草莓叶提取物可以改善患有帕金森病样症状的小鼠的运动并减少神经细胞损伤。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-a82d9704fa.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-a82d9704fa.mp3"
     }
   },
   {
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261226-08ba113c0c",
-    "topic": "生物",
-    "title": "细菌可以共同防御病毒，这是噬菌体疗法的潜​​在障碍",
+    "id": "daily-20261231-214b8ef804",
+    "topic": "大自然",
+    "title": "研究发现可能加剧智利野火的入侵植物",
     "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
-    "date": "2026-12-26",
-    "publishedDate": "2026-12-26",
+    "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 62,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“细菌可以共同防御病毒，这是噬菌体疗法的潜​​在障碍”的新进展。具体是怎么回事呢？原来，如果您喉咙痛或因割伤而感染，您可以去看医生，开出青霉素处方，服用几片，很快就会恢复健康。您的细胞和身体中的感染已被清除，细菌也消失了。但如果不是那样呢。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 64,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Phys.org Biology报道了一条关于“研究发现可能加剧智利野火的入侵植物”的新进展。具体是怎么回事呢？原来，气候变化、长期干旱和日益炎热的夏季是增加智利野火风险并助长野火蔓延的因素之一。其他不太被广泛认可的因素也可能发挥作用，包括入侵性非本地植物的存在，它们可以改变火灾行为并增加生态系统的可燃性。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261226-08ba113c0c.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261226-08ba113c0c.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-214b8ef804.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-214b8ef804.mp3"
     }
   },
   {
-    "id": "daily-20261225-f0c87c8b7a",
-    "topic": "生物",
-    "title": "寄生虫如何改写蛋白质生产规则",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
-    "date": "2026-12-25",
-    "publishedDate": "2026-12-25",
+    "id": "daily-20261231-b8d2785689",
+    "topic": "大自然",
+    "title": "鸟类告诉我们哥伦比亚森林火灾后恢复情况的哪些信息",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“寄生虫如何改写蛋白质生产规则”的新进展。具体是怎么回事呢？原来，细胞用来制造蛋白质的分子机制在生物体中非常相似。然而怀特黑德研究所的研究人员发现，单细胞寄生虫调节蛋白质产生的方式与人类细胞完全不同，揭示了生物体控制基因表达的一种以前未被认识的方式。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 41,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，鸟类告诉我们哥伦比亚森林火灾后恢复情况的哪些信息。在哥伦比亚中部托利马省宏达的热带干燥森林中，鸟鸣声沿着步道回响。如果它们不在身边，植被就会保持沉默。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-f0c87c8b7a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-f0c87c8b7a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-b8d2785689.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-b8d2785689.mp3"
     }
   },
   {
@@ -1323,35 +1355,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261226-7c9c1e5675",
-    "topic": "大自然",
-    "title": "美国恶劣天气导致假日旅游混乱",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
-    "date": "2026-12-26",
-    "publishedDate": "2026-12-26",
+    "id": "daily-20261231-30202831ae",
+    "topic": "简单政治",
+    "title": "印度尼西亚法院裁定战略项目不能凌驾于环境和社区保护之上",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "short",
     "durationSec": 53,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Phys.org Earth报道了一条关于“美国恶劣天气导致假日旅游混乱”的新进展。具体是怎么回事呢？原来，周五，一场强大的冬季风暴可能会扰乱美国的节日庆祝活动，大雨、大雪和大风导致全国各地的航班中断。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Mongabay Wildlife的最新分享，印度尼西亚法院裁定战略项目不能凌驾于环境和社区保护之上。雅加达——印度尼西亚宪法法院限制对政府声称具有国家战略重要性的开发项目使用快速法律机制，称这一指定不能凌驾于环境保护、公众参与和受影响社区的权利之上。民间社会团体对这一裁决表示欢迎，并表示这一决定。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261226-7c9c1e5675.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261226-7c9c1e5675.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-30202831ae.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-30202831ae.mp3"
     }
   },
   {
-    "id": "daily-20261225-e2e21cfde8",
-    "topic": "大自然",
-    "title": "野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-    "date": "2026-12-25",
-    "publishedDate": "2026-12-25",
+    "id": "daily-20261231-fc797bab2a",
+    "topic": "简单政治",
+    "title": "科学史上的今天（1983年）：两位澳大利亚生物学家发表了一篇题为《澳大利亚…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair",
+    "date": "2026-12-31",
+    "publishedDate": "2026-12-31",
     "lengthCategory": "medium",
-    "durationSec": 74,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存”的新进展。具体是怎么回事呢？原来，科伦坡——在斯里兰卡各地，栅栏很少能阻止饥饿的大象。然而，巡逻这些边界的人们通常知道大象接下来会吃什么。将护林员日志视为严格的生态证据，为野生动物机构​​提供了一种更便宜的方法，可以在村庄失去一个季节的收入之前发现热点。对于那些追踪人象共存的人。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+    "durationSec": 93,
+    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1983年）：两位澳大利亚生物学家发表了一篇题为《澳大利亚…”的新进展。具体是怎么回事呢？原来，威尔斯和惠灵顿事件是关于1983年和1985年《澳大利亚爬行动物学杂志》发表三篇论文的争议。该期刊成立于1981年，是一份同行评审的科学期刊，专注于两栖动物和爬行动物（爬行动物学）的研究。前两期由澳大利亚新英格兰大学生物学一年级学生理查德·W·威尔斯 (Richard W. Wells) 担任编辑。此后，威尔斯与该杂志的编辑委员会停止沟通两年，然后于 1983 年和 1985 年突然在该杂志上发表了三篇未经同行评审的论文。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-e2e21cfde8.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-e2e21cfde8.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261231-fc797bab2a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261231-fc797bab2a.mp3"
     }
   },
   {
@@ -1448,38 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-0c4d583cda.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-0c4d583cda.mp3"
-    }
-  },
-  {
-    "id": "daily-20261222-9a96a97ee2",
-    "topic": "简单政治",
-    "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86231",
-    "date": "2026-12-22",
-    "publishedDate": "2026-12-22",
-    "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。根据Solidot 奇客科学的最新分享，EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容。EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261222-9a96a97ee2.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261222-9a96a97ee2.mp3"
-    }
-  },
-  {
-    "id": "daily-20261221-60a7c2cba1",
-    "topic": "简单政治",
-    "title": "悼念：94位献身于自然的生命",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "medium",
-    "durationSec": 76,
-    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，Mongabay Wildlife报道了一条关于“悼念：94位献身于自然的生命”的新进展。具体是怎么回事呢？原来，2026 年又是保护损失显着的一年。他们包括 Raoni Metuktire、Birutė Galdikas、Peter Raven 和 Ted Turner 等世界知名人士，以及 Justin Claude Rakotoarisoa、Marcilene Liana Guajajara、Mona Khalil 和 Filip Damen 等不太知名的人士。莉迪亚·莫克林霍夫 (Lydia Möcklinghoff) 和阿列克辛·科罗格利安 (Alexine Keuroghlian) 等人花了数十年时间主要研究一个单一的。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-60a7c2cba1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-60a7c2cba1.mp3"
     }
   }
 ];
