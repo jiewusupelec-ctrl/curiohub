@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20270101-6ba41e5327",
+    "topic": "科学",
+    "title": "职业经理人担任 CEO 的企业更可能降低薪水",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86311",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "short",
+    "durationSec": 54,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，职业经理人担任 CEO 的企业更可能降低薪水。马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-6ba41e5327.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-6ba41e5327.mp3"
+    }
+  },
+  {
+    "id": "daily-20270101-0afd2afe5e",
+    "topic": "科学",
+    "title": "太阳系之外的一颗行星可能会像地球的北极光一样发光",
+    "source": "Science News Explores",
+    "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "short",
+    "durationSec": 34,
+    "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Science News Explores的最新分享，太阳系之外的一颗行星可能会像地球的北极光一样发光。来自遥远气态巨行星的无线电波可能暗示着它的极光及其背后的超强磁场。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-0afd2afe5e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-0afd2afe5e.mp3"
+    }
+  },
+  {
     "id": "daily-20261231-ca3ad27f19",
     "topic": "科学",
     "title": "火星上的生命可能隐藏在地表以下几毫米处",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261228-84f0407770",
-    "topic": "科学",
-    "title": "科学家识别蜜蜂食物中缺少的营养",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86279",
-    "date": "2026-12-28",
-    "publishedDate": "2026-12-28",
+    "id": "daily-20270101-5c270a80ec",
+    "topic": "航天",
+    "title": "Artemis III SLS 短堆栈推出",
+    "source": "NASA Image of the Day",
+    "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
     "lengthCategory": "short",
-    "durationSec": 46,
-    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Solidot 奇客科学的最新分享，科学家识别蜜蜂食物中缺少的营养。气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 63,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，NASA Image of the Day报道了一条关于“Artemis III SLS 短堆栈推出”的新进展。具体是怎么回事呢？原来，2026 年 12 月 28 日星期一，NASA 的阿耳忒弥斯 III SLS（太空发射系统）火箭在佛罗里达州 NASA 肯尼迪航天中心从运载器装配大楼推出至 39B 号发射场时，以短叠堆配置形式亮相。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-84f0407770.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-84f0407770.mp3"
-    }
-  },
-  {
-    "id": "daily-20261228-2c014fd1e7",
-    "topic": "科学",
-    "title": "巴黎如何减少汽车使用量",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86275",
-    "date": "2026-12-28",
-    "publishedDate": "2026-12-28",
-    "lengthCategory": "short",
-    "durationSec": 35,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，巴黎如何减少汽车使用量。法国巴黎如今是一座自行车城市。2014 年巴黎有 430 英里的自行车道，很多是与汽车共享车道。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-2c014fd1e7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-2c014fd1e7.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-5c270a80ec.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-5c270a80ec.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261221-e44334c13e",
-    "topic": "航天",
-    "title": "科学史上的今天（1968年）：阿波罗8号从佛罗里达州肯尼迪航天中心发射升空…",
-    "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/Apollo_8",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
+    "id": "daily-20270101-4811db8ae0",
+    "topic": "太空",
+    "title": "最新动态：2027 年 1 月 NASA 的天空观测提示",
+    "source": "Spaceflight News · NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
     "lengthCategory": "short",
-    "durationSec": 47,
-    "script": "来自航天发射场与空间站的新消息，带我们看看人类是如何一步步走向太空的。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（1968年）：阿波罗8号从佛罗里达州肯尼迪航天中心发射升空…。阿波罗 8 号是第一艘离开地球引力影响范围的载人航天器，也是人类首次抵达月球的太空飞行。宇航员绕月球十圈没有着陆，然后返回地球。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 68,
+    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Spaceflight News · NASA报道了一条关于“最新动态：2027 年 1 月 NASA 的天空观测提示”的新进展。具体是怎么回事呢？原来，超级月亮、流星雨和彗星在新月附近寻找金星，观看象限仪流星雨，并探索今年最近的满月上的两个陨石坑。然后，寻找恩克彗星。天空观测亮点记录 黎明前金星在新月附近闪耀，新年的第一颗流星，超级月亮，以及。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-e44334c13e.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-e44334c13e.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-4811db8ae0.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-4811db8ae0.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261220-256b76e9a4",
-    "topic": "太空",
-    "title": "天文学家意外发现了迄今为止化学性质最原始的星系",
-    "source": "ScienceDaily All",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
-    "lengthCategory": "short",
-    "durationSec": 44,
-    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。根据ScienceDaily All的最新分享，天文学家意外发现了迄今为止化学性质最原始的星系。天文学家偶然发现了一个极其原始的星系，除了大爆炸产生的氢和氦之外几乎什么都没有。这一意外发现可能会解开最早恒星如何形成的秘密，并重塑我们对年轻宇宙的理解。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20270101-0d62c3b80e",
+    "topic": "AI",
+    "title": "朗兰兹纲领可能已部分解决",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86305",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 86,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“朗兰兹纲领可能已部分解决”的新进展。具体是怎么回事呢？原来，一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未发现错误。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-256b76e9a4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-256b76e9a4.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-0d62c3b80e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-0d62c3b80e.mp3"
+    }
+  },
+  {
+    "id": "daily-20270101-b852d02702",
+    "topic": "AI",
+    "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存…",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86304",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 84,
+    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存…。美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、23 和 24 组），除 P-384 或 P-521 之外的 ECC 密码学如 EC DH P-256、EC DSA P-256 或 Ed25519。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-b852d02702.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-b852d02702.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-e40fef01eb.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-e40fef01eb.mp3"
-    }
-  },
-  {
-    "id": "daily-20261228-ecbfac47af",
-    "topic": "AI",
-    "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86270",
-    "date": "2026-12-28",
-    "publishedDate": "2026-12-28",
-    "lengthCategory": "long",
-    "durationSec": 122,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：SHA-512 的 37 和 38 轮迭代可实现碰撞攻击。故事要从研究人员观察到的具体线索说起：SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-ecbfac47af.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-ecbfac47af.mp3"
-    }
-  },
-  {
-    "id": "daily-20261228-e4b594f5ef",
-    "topic": "AI",
-    "title": "三省堂年度词是被 AI 超越的 Gyurareru",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86269",
-    "date": "2026-12-28",
-    "publishedDate": "2026-12-28",
-    "lengthCategory": "medium",
-    "durationSec": 91,
-    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“三省堂年度词是被 AI 超越的 Gyurareru”的新进展。具体是怎么回事呢？原来，日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-e4b594f5ef.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-e4b594f5ef.mp3"
     }
   },
   {
@@ -715,6 +715,22 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20270101-72cfd0cbf7",
+    "topic": "金融",
+    "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86310",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 120,
+    "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Firefox 通过欧盟的浏览器选择法律获得 800 万新用户。故事要从研究人员观察到的具体线索说起：Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美国则为 3%。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-72cfd0cbf7.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-72cfd0cbf7.mp3"
+    }
+  },
+  {
     "id": "daily-20261231-dd067fc883",
     "topic": "金融",
     "title": "科学史上的今天（1998年）：欧洲汇率机制冻结了欧元区传统货币的汇率，确立…",
@@ -827,19 +843,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261220-a6526008d5",
-    "topic": "金融",
-    "title": "伊朗以暴力和裸露为由禁售 GTA 6",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86215",
-    "date": "2026-12-20",
-    "publishedDate": "2026-12-20",
-    "lengthCategory": "short",
-    "durationSec": 41,
-    "script": "用经济学家的眼光看生活，你会发现数字和价格背后有一套好玩的逻辑。根据Solidot 奇客科学的最新分享，伊朗以暴力和裸露为由禁售 GTA 6。伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。为什么这件事值得我们留意呢？因为它展示了金融领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20270101-22aed109b6",
+    "topic": "地理",
+    "title": "重力塑造了海洋世界的海底火山",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 80,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，Phys.org Earth报道了一条关于“重力塑造了海洋世界的海底火山”的新进展。具体是怎么回事呢？原来，当我们想到海洋世界时，我们经常会想到地球，因为这是我们所知道的唯一拥有海洋的行星。然而，虽然地球有表面海洋，但我们太阳系内的几个行星体也有地下海洋，这些海洋可能充满了我们所知的生命，甚至我们不知道的生命。其中包括木星的卫星欧罗巴和土星的卫星土卫二等世界，它们都拥有广阔的地下海洋。但这些有趣世界的海底是否与地球有相似的火山和地质特征，以及哪些过程可能导致它们的形成。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261220-a6526008d5.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261220-a6526008d5.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-22aed109b6.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-22aed109b6.mp3"
+    }
+  },
+  {
+    "id": "daily-20270101-ce718a9921",
+    "topic": "地理",
+    "title": "科学历史的今天（1892年）：纽约港埃利斯岛上的移民站开业，在其存在期间将…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Ellis_Island",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 116,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学历史的今天（1892年）：纽约港埃利斯岛上的移民站开业，在其存在期间将…。故事要从研究人员观察到的具体线索说起：埃利斯岛是纽约港的一个岛屿，位于美国新泽西州和纽约州境内。埃利斯岛归美国政府所有，是美国最繁忙的移民检查和处理站。从1892年到1954年，大约有1200万移民抵达纽约和新泽西港并在那里得到处理；据一项估计，五分之二的美国人可能是这些移民的后裔。自 1965 年以来，它一直是自由女神像国家纪念碑的一部分，只能通过渡轮向公众开放。岛的北侧是埃利斯岛国家移民博物馆，而岛的南侧包括埃利斯岛移民医院，通过导游向公众开放。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-ce718a9921.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-ce718a9921.mp3"
     }
   },
   {
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-7fffa192ce.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-7fffa192ce.mp3"
-    }
-  },
-  {
-    "id": "daily-20261225-8bd18a8d71",
-    "topic": "地理",
-    "title": "16,000头鲸鱼在北极发现了意想不到的觅食天堂",
-    "source": "ScienceDaily Earth & Climate",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-    "date": "2026-12-25",
-    "publishedDate": "2026-12-25",
-    "lengthCategory": "short",
-    "durationSec": 44,
-    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据ScienceDaily Earth & Climate的最新分享，16,000头鲸鱼在北极发现了意想不到的觅食天堂。海洋温度上升和海冰消失使东格陵兰岛意外地成为成千上万须鲸的觅食天堂。虽然这些巨大的新来者受益于鱼类丰富度的变化，但它们的到来可能会极大地重塑北极的食物网。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-8bd18a8d71.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-8bd18a8d71.mp3"
-    }
-  },
-  {
-    "id": "daily-20261224-954bcfa721",
-    "topic": "地理",
-    "title": "追踪消失的海洋如何在地幔中留下印记",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
-    "date": "2026-12-24",
-    "publishedDate": "2026-12-24",
-    "lengthCategory": "medium",
-    "durationSec": 87,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：追踪消失的海洋如何在地幔中留下印记。故事要从研究人员观察到的具体线索说起：古代海洋可能在地球深处留下了持久的印记，塑造了岩浆的产生和矿藏。在一篇新的综述中，中国科学院地质与地球物理研究所（IGGCAS）的万波教授及其同事通过现已消失的特提斯海洋追踪了这种联系。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261224-954bcfa721.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261224-954bcfa721.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20270101-e0507df489",
+    "topic": "生物",
+    "title": "将植物变成高效的生物工厂",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 84,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：将植物变成高效的生物工厂。故事要从研究人员观察到的具体线索说起：叶绿体基因工程的一个主要优点是能够将多个合成基因作为一条 DNA 同时引入叶绿体中。这为利用植物作为生物材料、高价值蛋白质和药品的生产平台提供了巨大的潜力。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-e0507df489.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-e0507df489.mp3"
+    }
+  },
+  {
+    "id": "daily-20270101-e9c7001226",
+    "topic": "生物",
+    "title": "分子图谱揭示了西非植物如何劫持甜味生物学",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "short",
+    "durationSec": 40,
+    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，分子图谱揭示了西非植物如何劫持甜味生物学。蛋白质也可能有糖味，包括索马甜，一种由西非水果制成的甜味蛋白质。分子对分子，它比普通食糖甜100,000倍以上。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-e9c7001226.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-e9c7001226.mp3"
+    }
+  },
+  {
     "id": "daily-20261231-d0f79a41fe",
     "topic": "生物",
     "title": "海象为什么会因争夺配偶而长出象牙",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261228-cbbaaff6a4",
-    "topic": "生物",
-    "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86273",
-    "date": "2026-12-28",
-    "publishedDate": "2026-12-28",
-    "lengthCategory": "medium",
-    "durationSec": 72,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，Solidot 奇客科学报道了一条关于“阻断一种蛋白质能显著增强免疫系统抗癌能力”的新进展。具体是怎么回事呢？原来，科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20270101-ecfaca5d3e",
+    "topic": "大自然",
+    "title": "在科摩罗，当农民采伐树木时，重新造林就扎根",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "short",
+    "durationSec": 41,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Mongabay Wildlife的最新分享，在科摩罗，当农民采伐树木时，重新造林就扎根。在科摩罗昂儒昂岛上的恩甘扎莱 (Ngandzale) 村庄上方的陡坡上，大雨常常冲走艾哈迈德·阿图曼 (Ahmed Attoumane) 的土壤。现在树根将其固定到位。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261228-cbbaaff6a4.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261228-cbbaaff6a4.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-ecfaca5d3e.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-ecfaca5d3e.mp3"
     }
   },
   {
-    "id": "daily-20261226-5b236d5999",
-    "topic": "生物",
-    "title": "斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象",
-    "source": "ScienceDaily Plants & Animals",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-    "date": "2026-12-26",
-    "publishedDate": "2026-12-26",
+    "id": "daily-20270101-64abe42cc1",
+    "topic": "大自然",
+    "title": "加州玫瑰花车游行因无情风暴首次推迟",
+    "source": "BBC Science & Environment",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
     "lengthCategory": "short",
-    "durationSec": 65,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。最近，ScienceDaily Plants & Animals报道了一条关于“斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象”的新进展。具体是怎么回事呢？原来，海鞘中发现的天然化合物可以改善老年小鼠的记忆力，减少大脑炎症，并刺激年轻的毛发生长。研究结果表明，缩醛磷脂可能有助于逆转与年龄相关的认知能力下降并促进大脑再生。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "durationSec": 36,
+    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据BBC Science & Environment的最新分享，加州玫瑰花车游行因无情风暴首次推迟。周四上午，全州超过 35,000 名客户断电，数十架航班延误。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261226-5b236d5999.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261226-5b236d5999.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-64abe42cc1.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-64abe42cc1.mp3"
     }
   },
   {
@@ -1323,35 +1355,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261227-0100c7130a",
-    "topic": "大自然",
-    "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86266",
-    "date": "2026-12-27",
-    "publishedDate": "2026-12-27",
-    "lengthCategory": "medium",
-    "durationSec": 76,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Solidot 奇客科学报道了一条关于“EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序”的新进展。具体是怎么回事呢？原来，流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+    "id": "daily-20270101-43dc99b2df",
+    "topic": "简单政治",
+    "title": "印度尼西亚新的包装废物规则可以促进再利用，但回收仍然是首要任务",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据Mongabay Wildlife的最新分享，印度尼西亚新的包装废物规则可以促进再利用，但回收仍然是首要任务。雅加达——印度尼西亚正在制定一项新法规，要求公司在收集和管理消费者使用其产品后的包装废物方面承担更大的责任。它还将为采用可重复使用包装系统的企业提供激励措施。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261227-0100c7130a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261227-0100c7130a.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-43dc99b2df.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-43dc99b2df.mp3"
     }
   },
   {
-    "id": "daily-20261226-95a6ef9380",
-    "topic": "大自然",
-    "title": "美国风暴导致数千人断电，圣诞节当天出行中断",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-26",
-    "publishedDate": "2026-12-26",
-    "lengthCategory": "short",
-    "durationSec": 38,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据BBC Science & Environment的最新分享，美国风暴导致数千人断电，圣诞节当天出行中断。东北地区受灾最严重，迄今已有2700多个航班延误、400多个航班取消。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "id": "daily-20270101-aae03bab21",
+    "topic": "简单政治",
+    "title": "“这是发挥作用的原住民主权”：加拿大北部保护的新模式",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "lengthCategory": "medium",
+    "durationSec": 91,
+    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：“这是发挥作用的原住民主权”：加拿大北部保护的新模式。故事要从研究人员观察到的具体线索说起：在世界各地，“永久性项目融资”模式已开始流行以支持保护项目。众所周知，PFP 模式旨在汇集长期的公共和私人资金来支持社区和原住民主导的保护，而不是依赖每隔几年到期的小额赠款。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261226-95a6ef9380.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261226-95a6ef9380.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270101-aae03bab21.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270101-aae03bab21.mp3"
     }
   },
   {
@@ -1448,38 +1480,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-f463e53b1b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-f463e53b1b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261225-d4393d24ff",
-    "topic": "简单政治",
-    "title": "科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…",
-    "source": "维基百科 · 科学史上的今天",
-    "url": "https://en.wikipedia.org/wiki/Longford",
-    "date": "2026-12-25",
-    "publishedDate": "2026-12-25",
-    "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "今天我们来聊聊社区与公共生活里的一个好办法，看看大家是如何商量着把事情办好的。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（2009年）：一场大火摧毁了朗福德19世纪的圣梅尔大教堂，…”的新进展。具体是怎么回事呢？原来，朗福德（Longford）是爱尔兰朗福德郡的县城。2022 年人口普查时人口为 10,952 人。它是该县最大的城镇，约占该县三分之一的人口。朗福德位于爱尔兰 N4 和 N5 公路的交汇处，这意味着都柏林和梅奥郡或北部罗斯康芒郡之间的交通会绕过该镇。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？公共生活不是只有大人才能关心的话题。学会倾听别人的需要、遵守共同的规则、用有条理的建议让学校和社区变得更好，就是最棒的公民素养。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-d4393d24ff.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-d4393d24ff.mp3"
-    }
-  },
-  {
-    "id": "daily-20261225-0c4d583cda",
-    "topic": "简单政治",
-    "title": "夫妇被告知搬走停在被洪水毁坏的家门外的大篷车",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25",
-    "publishedDate": "2026-12-25",
-    "lengthCategory": "short",
-    "durationSec": 56,
-    "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。最近，BBC Science & Environment报道了一条关于“夫妇被告知搬走停在被洪水毁坏的家门外的大篷车”的新进展。具体是怎么回事呢？原来，采石场爆炸引发洪水后，迈克·道林和林赛·詹金斯搬进了大篷车。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261225-0c4d583cda.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261225-0c4d583cda.mp3"
     }
   }
 ];
