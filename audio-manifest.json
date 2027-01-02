@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T16:50:47.074368+00:00",
+  "builtAt": "2027-01-02T02:52:48.089010+00:00",
   "targetDurationSec": 1200,
   "maxDurationSec": 1320,
   "maxDailyRefreshes": 5,
@@ -8,27 +8,242 @@
     "male": "zh-CN-YunxiNeural"
   },
   "defaultPlaylist": [
-    "daily-20261220-041997da85",
-    "daily-20261225-4e0405e7b4",
-    "daily-20270101-0d62c3b80e",
-    "daily-20261229-8d18d00aac",
-    "daily-20261220-a6526008d5",
-    "daily-20270101-ce718a9921",
-    "daily-20261219-6683156344",
-    "daily-20270101-e9c7001226",
-    "daily-20270101-ecfaca5d3e",
-    "daily-20270101-aae03bab21",
-    "daily-20270101-6ba41e5327",
-    "daily-20261229-7a31939b71",
-    "daily-20261224-75231b8e24",
-    "daily-20261228-ecbfac47af",
-    "daily-20261213-aed6a4f2b2",
-    "daily-20261213-41b5248342",
-    "daily-20261231-dba347fa5e",
-    "daily-20261230-441830dbf3",
-    "daily-20261230-c4bed470bb"
+    "daily-20270102-a4d44c972d",
+    "daily-20270102-687c9a6a1a",
+    "daily-20261224-3139b81164",
+    "daily-20261216-a59cc1eebc",
+    "daily-20270102-5cb0e98379",
+    "daily-20261226-6f96fc4058",
+    "daily-20270102-bea238d35c",
+    "daily-20270102-d1ccc45120",
+    "daily-20261222-9a96a97ee2",
+    "daily-20270102-1c40985d05",
+    "daily-20270102-7571a7caf4",
+    "daily-20261219-80795a4d96",
+    "daily-20270102-e57c730f90",
+    "daily-20261230-79f53fa444",
+    "daily-20261230-99ff2ead11",
+    "daily-20261230-6300fce4ee",
+    "daily-20261220-5e09d106f5",
+    "daily-20261229-f3e1135024"
   ],
   "stories": [
+    {
+      "id": "daily-20270102-bea238d35c",
+      "topic": "生物",
+      "title": "新研究发现常见细菌会扰乱生物钟的时间",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：新研究发现常见细菌会扰乱生物钟的时间。故事要从研究人员观察到的具体线索说起：加州大学圣克鲁斯分校的新研究表明，普通细菌可以与光、黑暗和一天中的时间一起控制我们的生物钟。这项研究将于 1 月 1 日发表在《科学进展》杂志上，报告称可溶性细菌成分直接改变昼夜节律，使哺乳动物细胞的内部时间发生数小时的改变。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+      "durationSec": 93,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-bea238d35c.mp3",
+        "male": "./audio/clips/male/daily-20270102-bea238d35c.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:19.862432+00:00"
+    },
+    {
+      "id": "daily-20270102-5cb0e98379",
+      "topic": "地理",
+      "title": "黑海鲟鱼获得格鲁吉亚河产卵场保护",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Mongabay Wildlife的最新分享，黑海鲟鱼获得格鲁吉亚河产卵场保护。佐治亚州建立了一个新的自然保护区，以保护该国里奥尼河中极度濒危的鲟鱼物种的产卵和育苗热点。里奥尼管理保护区位于佐治亚州西部萨姆特雷迪亚市，占地 554 公顷（1,369 英亩），于 2026 年 5 月获得议会批准后于 1 月 1 日生效。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 49,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-5cb0e98379.mp3",
+        "male": "./audio/clips/male/daily-20270102-5cb0e98379.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:20.308225+00:00"
+    },
+    {
+      "id": "daily-20270102-e57c730f90",
+      "topic": "AI",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。根据Solidot 奇客科学的最新分享，2026 年可能是程序员停止手写代码的第一年。InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 51,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-e57c730f90.mp3",
+        "male": "./audio/clips/male/daily-20270102-e57c730f90.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:20.523589+00:00"
+    },
+    {
+      "id": "daily-20270102-a4d44c972d",
+      "topic": "太空",
+      "title": "科学史上的今天（2004年）：星尘号太空探测器飞越维尔德2号彗星并从其彗发…",
+      "source": "维基百科 · 科学史上的今天",
+      "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（2004年）：星尘号太空探测器飞越维尔德2号彗星并从其彗发…。星尘号是美国宇航局于 1999 年 2 月 7 日发射的一个重 385 公斤的机器人太空探测器。它的主要任务是从维尔德 2 号彗星彗发中收集尘埃样本以及宇宙尘埃样本，并将其带回地球进行分析。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 51,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-a4d44c972d.mp3",
+        "male": "./audio/clips/male/daily-20270102-a4d44c972d.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:21.235316+00:00"
+    },
+    {
+      "id": "daily-20270102-7571a7caf4",
+      "topic": "航天",
+      "title": "APOD – 2027 年 1 月 1 日：南方夏季天空地图集",
+      "source": "Spaceflight News · NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据Spaceflight News · NASA的最新分享，APOD – 2027 年 1 月 1 日：南方夏季天空地图集。APOD 科学 APOD APOD – 2027 年 1 月 1 日：今天的 APOD 档案提交内容 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 52,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-7571a7caf4.mp3",
+        "male": "./audio/clips/male/daily-20270102-7571a7caf4.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:21.743578+00:00"
+    },
+    {
+      "id": "daily-20270102-c4c59c1ad4",
+      "topic": "生物",
+      "title": "新成像技术发现塑​​造大豆根的基因",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：新成像技术发现塑​​造大豆根的基因。故事要从研究人员观察到的具体线索说起：全球人口正在增长，我们需要食物来支持它。与此同时，极端天气变得越来越频繁，甚至在世界农业地区也增加了发生洪水和干旱的可能性。如果这些问题的解决方案一直在我们脚下发展怎么办。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+      "durationSec": 87,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-c4c59c1ad4.mp3",
+        "male": "./audio/clips/male/daily-20270102-c4c59c1ad4.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:21.877615+00:00"
+    },
+    {
+      "id": "daily-20270102-687c9a6a1a",
+      "topic": "AI",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "source": "Solidot 奇客科学",
+      "url": "https://www.solidot.org/story?sid=86315",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型”的新进展。具体是怎么回事呢？原来，美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；构建能与前沿闭源模型相媲美的开放权重模型。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+      "durationSec": 93,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-687c9a6a1a.mp3",
+        "male": "./audio/clips/male/daily-20270102-687c9a6a1a.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:21.950141+00:00"
+    },
+    {
+      "id": "daily-20270102-66d191d28d",
+      "topic": "大自然",
+      "title": "希望的快照：研究人员在 2026 年庆祝的 5 次野生动物目击事件",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Mongabay Wildlife报道了一条关于“希望的快照：研究人员在 2026 年庆祝的 5 次野生动物目击事件”的新进展。具体是怎么回事呢？原来，每年，Mongabay 都会报道为保护带来希望的野生动物目击事件：在数十年未曾见过的地方发现一种动物，首次在一个国家记录到一种鸟类，或者过去只记录了几次的物种的成功照片。以下是 Mongabay 的五处罕见野生动物目击事件。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
+      "durationSec": 66,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-66d191d28d.mp3",
+        "male": "./audio/clips/male/daily-20270102-66d191d28d.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:22.612192+00:00"
+    },
+    {
+      "id": "daily-20270102-a4a07b205c",
+      "topic": "科学",
+      "title": "气候变化如何使向世界上一些最贫困人口提供贷款变得更加复杂",
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "medium",
+      "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：气候变化如何使向世界上一些最贫困人口提供贷款变得更加复杂。故事要从研究人员观察到的具体线索说起：从更严重的洪水和野火到加剧的热浪和更长时间的干旱，气候变化使人们更难保护家园和谋生。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+      "durationSec": 81,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-a4a07b205c.mp3",
+        "male": "./audio/clips/male/daily-20270102-a4a07b205c.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:23.322040+00:00"
+    },
+    {
+      "id": "daily-20270102-1c40985d05",
+      "topic": "科学",
+      "title": "科学家发现“永久化学物质”隐藏的弱点",
+      "source": "ScienceDaily Earth & Climate",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Earth & Climate报道了一条关于“科学家发现“永久化学物质”隐藏的弱点”的新进展。具体是怎么回事呢？原来，科学家们捕捉到了以前难以捉摸的化学反应，揭示了“永久化学物质”如何在极热下分解。这一发现可以找到更有效的方法来破坏 PFAS，同时减少有害副产品、能源消耗和处理成本。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+      "durationSec": 64,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-1c40985d05.mp3",
+        "male": "./audio/clips/male/daily-20270102-1c40985d05.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:23.660324+00:00"
+    },
+    {
+      "id": "daily-20270102-d1ccc45120",
+      "topic": "大自然",
+      "title": "从郁金香到巨型睡莲：2026 年受威胁植物的四个故事",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“从郁金香到巨型睡莲：2026 年受威胁植物的四个故事”的新进展。具体是怎么回事呢？原来，植物产生我们呼吸的氧气。它们是我们食物链的基础。其中许多也受到威胁并迅速消失。2026 年，Mongabay 报道了全球数个此类濒危植物，以及人们正在采取哪些措施来帮助它们。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
+      "durationSec": 63,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-d1ccc45120.mp3",
+        "male": "./audio/clips/male/daily-20270102-d1ccc45120.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:24.271058+00:00"
+    },
+    {
+      "id": "daily-20270102-4f8b5d6adb",
+      "topic": "地理",
+      "title": "“我们靠什么生活？”智利小镇居民对稀土开采计划的反应",
+      "source": "Mongabay Wildlife",
+      "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+      "date": "2027-01-02",
+      "publishedDate": "2027-01-02",
+      "isToday": true,
+      "lengthCategory": "short",
+      "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Mongabay Wildlife的最新分享，“我们靠什么生活？”智利小镇居民对稀土开采计划的反应。2026 年 3 月美国与智利右翼总统何塞·安东尼奥·卡斯特达成协议后，智利南部稀土开采热潮重新燃起。该联合声明旨在确定“促进关键矿产供应链弹性和安全的行动”。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+      "durationSec": 47,
+      "audio": {
+        "female": "./audio/clips/female/daily-20270102-4f8b5d6adb.mp3",
+        "male": "./audio/clips/male/daily-20270102-4f8b5d6adb.mp3"
+      },
+      "updatedAt": "2027-01-02T02:52:24.629434+00:00"
+    },
     {
       "id": "daily-20270101-e0507df489",
       "topic": "生物",
@@ -37,7 +252,7 @@
       "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：将植物变成高效的生物工厂。故事要从研究人员观察到的具体线索说起：叶绿体基因工程的一个主要优点是能够将多个合成基因作为一条 DNA 同时引入叶绿体中。这为利用植物作为生物材料、高价值蛋白质和药品的生产平台提供了巨大的潜力。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
       "durationSec": 84,
@@ -55,7 +270,7 @@
       "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。根据Mongabay Wildlife的最新分享，在科摩罗，当农民采伐树木时，重新造林就扎根。在科摩罗昂儒昂岛上的恩甘扎莱 (Ngandzale) 村庄上方的陡坡上，大雨常常冲走艾哈迈德·阿图曼 (Ahmed Attoumane) 的土壤。现在树根将其固定到位。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 41,
@@ -73,7 +288,7 @@
       "url": "https://www.solidot.org/story?sid=86311",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据Solidot 奇客科学的最新分享，职业经理人担任 CEO 的企业更可能降低薪水。马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 54,
@@ -91,7 +306,7 @@
       "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，NASA Image of the Day报道了一条关于“Artemis III SLS 短堆栈推出”的新进展。具体是怎么回事呢？原来，2026 年 12 月 28 日星期一，NASA 的阿耳忒弥斯 III SLS（太空发射系统）火箭在佛罗里达州 NASA 肯尼迪航天中心从运载器装配大楼推出至 39B 号发射场时，以短叠堆配置形式亮相。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？在太空探索中，没有任何一个细节是小事。从一颗螺丝钉到几万行导航代码，正是无数工程师的严谨配合，才让人类能够飞向月球与更远的星辰。",
       "durationSec": 63,
@@ -109,7 +324,7 @@
       "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。根据Phys.org Biology的最新分享，分子图谱揭示了西非植物如何劫持甜味生物学。蛋白质也可能有糖味，包括索马甜，一种由西非水果制成的甜味蛋白质。分子对分子，它比普通食糖甜100,000倍以上。为什么这件事值得我们留意呢？因为它展示了生物领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 40,
@@ -127,7 +342,7 @@
       "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "从一条斑马线到跨国合作公约，好的公共决定能让每一个普通人都受到照顾。根据Mongabay Wildlife的最新分享，印度尼西亚新的包装废物规则可以促进再利用，但回收仍然是首要任务。雅加达——印度尼西亚正在制定一项新法规，要求公司在收集和管理消费者使用其产品后的包装废物方面承担更大的责任。它还将为采用可重复使用包装系统的企业提供激励措施。为什么这件事值得我们留意呢？因为它展示了简单政治领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 47,
@@ -145,7 +360,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。根据BBC Science & Environment的最新分享，加州玫瑰花车游行因无情风暴首次推迟。周四上午，全州超过 35,000 名客户断电，数十架航班延误。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 36,
@@ -163,7 +378,7 @@
       "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "在奇妙的科学世界里，往往藏着让人意想不到的真相。根据Science News Explores的最新分享，太阳系之外的一颗行星可能会像地球的北极光一样发光。来自遥远气态巨行星的无线电波可能暗示着它的极光及其背后的超强磁场。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 34,
@@ -181,7 +396,7 @@
       "url": "https://www.solidot.org/story?sid=86310",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "买东西、存零花钱、管理资源，日常生活里的每个选择其实都藏着经济学智慧。今天我们要深入聊聊来自Solidot 奇客科学的一篇特别报道：Firefox 通过欧盟的浏览器选择法律获得 800 万新用户。故事要从研究人员观察到的具体线索说起：Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美国则为 3%。把这条线索放到整个金融的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？懂得金融和经济知识，不是为了数钱，而是为了明白每一份劳动、每一份信任和每一次选择背后的价值，做自己时间和零花钱的聪明小主人。",
       "durationSec": 120,
@@ -199,7 +414,7 @@
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "short",
       "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Spaceflight News · NASA报道了一条关于“最新动态：2027 年 1 月 NASA 的天空观测提示”的新进展。具体是怎么回事呢？原来，超级月亮、流星雨和彗星在新月附近寻找金星，观看象限仪流星雨，并探索今年最近的满月上的两个陨石坑。然后，寻找恩克彗星。天空观测亮点记录 黎明前金星在新月附近闪耀，新年的第一颗流星，超级月亮，以及。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
       "durationSec": 68,
@@ -217,7 +432,7 @@
       "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。最近，Phys.org Earth报道了一条关于“重力塑造了海洋世界的海底火山”的新进展。具体是怎么回事呢？原来，当我们想到海洋世界时，我们经常会想到地球，因为这是我们所知道的唯一拥有海洋的行星。然而，虽然地球有表面海洋，但我们太阳系内的几个行星体也有地下海洋，这些海洋可能充满了我们所知的生命，甚至我们不知道的生命。其中包括木星的卫星欧罗巴和土星的卫星土卫二等世界，它们都拥有广阔的地下海洋。但这些有趣世界的海底是否与地球有相似的火山和地质特征，以及哪些过程可能导致它们的形成。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
       "durationSec": 80,
@@ -235,7 +450,7 @@
       "url": "https://www.solidot.org/story?sid=86305",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。最近，Solidot 奇客科学报道了一条关于“朗兰兹纲领可能已部分解决”的新进展。具体是怎么回事呢？原来，一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未发现错误。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
       "durationSec": 86,
@@ -253,7 +468,7 @@
       "url": "https://en.wikipedia.org/wiki/Ellis_Island",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。今天我们要深入聊聊来自维基百科 · 科学史上的今天的一篇特别报道：科学历史的今天（1892年）：纽约港埃利斯岛上的移民站开业，在其存在期间将…。故事要从研究人员观察到的具体线索说起：埃利斯岛是纽约港的一个岛屿，位于美国新泽西州和纽约州境内。埃利斯岛归美国政府所有，是美国最繁忙的移民检查和处理站。从1892年到1954年，大约有1200万移民抵达纽约和新泽西港并在那里得到处理；据一项估计，五分之二的美国人可能是这些移民的后裔。自 1965 年以来，它一直是自由女神像国家纪念碑的一部分，只能通过渡轮向公众开放。岛的北侧是埃利斯岛国家移民博物馆，而岛的南侧包括埃利斯岛移民医院，通过导游向公众开放。把这条线索放到整个地理的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？地球不是一块块孤立拼图的堆砌，沙漠的风、大洋的流、高山的雪都在互相影响。读懂了地理，你手里的地图就会变成一部立体的地球百科全书。",
       "durationSec": 116,
@@ -271,7 +486,7 @@
       "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "几百万人住在一起的城市和地球村，怎样才能既公平又温暖地运转？这离不开公共规则的智慧。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：“这是发挥作用的原住民主权”：加拿大北部保护的新模式。故事要从研究人员观察到的具体线索说起：在世界各地，“永久性项目融资”模式已开始流行以支持保护项目。众所周知，PFP 模式旨在汇集长期的公共和私人资金来支持社区和原住民主导的保护，而不是依赖每隔几年到期的小额赠款。把这条线索放到整个简单政治的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？好的规则既有尺度又有温度，既讲公平又照顾弱者。从班级里的一次分工到城市里的一条坡道，每个人都能为更友善的世界出一份力。",
       "durationSec": 91,
@@ -289,7 +504,7 @@
       "url": "https://www.solidot.org/story?sid=86304",
       "date": "2027-01-01",
       "publishedDate": "2027-01-01",
-      "isToday": true,
+      "isToday": false,
       "lengthCategory": "medium",
       "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。根据Solidot 奇客科学的最新分享，NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存…。美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、23 和 24 组），除 P-384 或 P-521 之外的 ECC 密码学如 EC DH P-256、EC DSA P-256 或 Ed25519。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
       "durationSec": 84,
@@ -1380,24 +1595,6 @@
       "updatedAt": "2026-12-27T01:49:15.737880+00:00"
     },
     {
-      "id": "daily-20261227-523ede396d",
-      "topic": "科学",
-      "title": "Freenet 1.0 释出",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86260",
-      "date": "2026-12-27",
-      "publishedDate": "2026-12-27",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，Solidot 奇客科学报道了一条关于“Freenet 1.0 释出”的新进展。具体是怎么回事呢？原来，诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-      "durationSec": 74,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261227-523ede396d.mp3",
-        "male": "./audio/clips/male/daily-20261227-523ede396d.mp3"
-      },
-      "updatedAt": "2026-12-27T01:49:20.265086+00:00"
-    },
-    {
       "id": "daily-20261227-4e71c51fef",
       "topic": "AI",
       "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
@@ -1416,24 +1613,6 @@
       "updatedAt": "2026-12-27T01:49:31.056087+00:00"
     },
     {
-      "id": "daily-20261227-1450f636c5",
-      "topic": "AI",
-      "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
-      "source": "Solidot 奇客科学",
-      "url": "https://www.solidot.org/story?sid=86255",
-      "date": "2026-12-27",
-      "publishedDate": "2026-12-27",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“2026 年日本网络攻击受害数两倍多于 2025 年”的新进展。具体是怎么回事呢？原来，安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？当AI帮科学家处理海量数据时，人类就能腾出更多精力去思考更有创造力的问题。善用工具、独立思考，你也能和AI一起探索未知世界。",
-      "durationSec": 85,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261227-1450f636c5.mp3",
-        "male": "./audio/clips/male/daily-20261227-1450f636c5.mp3"
-      },
-      "updatedAt": "2026-12-27T01:49:34.903392+00:00"
-    },
-    {
       "id": "daily-20261227-0100c7130a",
       "topic": "大自然",
       "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
@@ -1450,24 +1629,6 @@
         "male": "./audio/clips/male/daily-20261227-0100c7130a.mp3"
       },
       "updatedAt": "2026-12-27T15:30:23.595527+00:00"
-    },
-    {
-      "id": "daily-20261226-7358792f2c",
-      "topic": "科学",
-      "title": "赞比亚最近发生的采矿废物泄漏事件引发了对环境监管的担忧",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-      "date": "2026-12-26",
-      "publishedDate": "2026-12-26",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。根据Mongabay Wildlife的最新分享，赞比亚最近发生的采矿废物泄漏事件引发了对环境监管的担忧。赞比亚的铜带省又发生了一起储存采矿废料或尾矿的事件，在该国雄心勃勃地扩大铜产量之际，引发了人们对环境监管的新担忧。最近发生的这起事件至少是两年内的第四起，该事件将采矿废物排入当地水道，恰逢赞比亚寻求更多。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-      "durationSec": 51,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261226-7358792f2c.mp3",
-        "male": "./audio/clips/male/daily-20261226-7358792f2c.mp3"
-      },
-      "updatedAt": "2026-12-26T02:34:20.639573+00:00"
     },
     {
       "id": "daily-20261226-95a6ef9380",
@@ -1522,24 +1683,6 @@
         "male": "./audio/clips/male/daily-20261226-78e04fb76f.mp3"
       },
       "updatedAt": "2026-12-26T02:34:22.283082+00:00"
-    },
-    {
-      "id": "daily-20261226-ab814d6e2d",
-      "topic": "AI",
-      "title": "只需三种简单的食物交换即可让您的膳食更健康且便宜高达 34%",
-      "source": "ScienceDaily AI & Math",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-      "date": "2026-12-26",
-      "publishedDate": "2026-12-26",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？今天我们要深入聊聊来自ScienceDaily AI & Math的一篇特别报道：只需三种简单的食物交换即可让您的膳食更健康且便宜高达 34%。故事要从研究人员观察到的具体线索说起：研究人员开发了一种人工智能系统，只需更换一到三种成分即可使日常饮食变得更健康、更实惠。计算测试表明，这些简单的改变可以将营养质量提高 10%，同时降低膳食成本高达 34%。把这条线索放到整个AI的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-      "durationSec": 92,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261226-ab814d6e2d.mp3",
-        "male": "./audio/clips/male/daily-20261226-ab814d6e2d.mp3"
-      },
-      "updatedAt": "2026-12-26T02:34:25.878242+00:00"
     },
     {
       "id": "daily-20261226-5b236d5999",
@@ -1614,42 +1757,6 @@
       "updatedAt": "2026-12-26T15:01:28.634766+00:00"
     },
     {
-      "id": "daily-20261225-f0c87c8b7a",
-      "topic": "生物",
-      "title": "寄生虫如何改写蛋白质生产规则",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
-      "date": "2026-12-25",
-      "publishedDate": "2026-12-25",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "在地球数十亿年的生命演化中，动物、植物和微生物练就了令人惊叹的生存绝活。最近，Phys.org Biology报道了一条关于“寄生虫如何改写蛋白质生产规则”的新进展。具体是怎么回事呢？原来，细胞用来制造蛋白质的分子机制在生物体中非常相似。然而怀特黑德研究所的研究人员发现，单细胞寄生虫调节蛋白质产生的方式与人类细胞完全不同，揭示了生物体控制基因表达的一种以前未被认识的方式。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
-      "durationSec": 65,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261225-f0c87c8b7a.mp3",
-        "male": "./audio/clips/male/daily-20261225-f0c87c8b7a.mp3"
-      },
-      "updatedAt": "2026-12-25T02:44:40.970391+00:00"
-    },
-    {
-      "id": "daily-20261225-e2e21cfde8",
-      "topic": "大自然",
-      "title": "野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-      "date": "2026-12-25",
-      "publishedDate": "2026-12-25",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。最近，Mongabay Wildlife报道了一条关于“野生动物护林员对饥饿大象的了解可能会重塑斯里兰卡的共存”的新进展。具体是怎么回事呢？原来，科伦坡——在斯里兰卡各地，栅栏很少能阻止饥饿的大象。然而，巡逻这些边界的人们通常知道大象接下来会吃什么。将护林员日志视为严格的生态证据，为野生动物机构​​提供了一种更便宜的方法，可以在村庄失去一个季节的收入之前发现热点。对于那些追踪人象共存的人。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-      "durationSec": 74,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261225-e2e21cfde8.mp3",
-        "male": "./audio/clips/male/daily-20261225-e2e21cfde8.mp3"
-      },
-      "updatedAt": "2026-12-25T02:44:42.293007+00:00"
-    },
-    {
       "id": "daily-20261225-8ce6807d7f",
       "topic": "航天",
       "title": "近地轨道的圣诞节",
@@ -1684,42 +1791,6 @@
         "male": "./audio/clips/male/daily-20261225-d4393d24ff.mp3"
       },
       "updatedAt": "2026-12-25T02:44:45.750702+00:00"
-    },
-    {
-      "id": "daily-20261225-11298c564f",
-      "topic": "生物",
-      "title": "为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
-      "date": "2026-12-25",
-      "publishedDate": "2026-12-25",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。最近，Phys.org Biology报道了一条关于“为什么有些哺乳动物的瞳孔是垂直的？对 700 多个物种的研究挑战了旧的解释”的新进展。具体是怎么回事呢？原来，我们可能不得不重新思考为什么一些哺乳动物有垂直瞳孔的想法。几十年来，科学家们一直认为它们有助于保护夜行动物敏感的视网膜免受强光的影响。一些人还提出，垂直瞳孔有助于伏击掠食者（例如家猫）判断与猎物的距离。然而，一项针对 700 多种哺乳动物的新研究发现几乎没有证据支持这两种解释，研究人员有另一个想法。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
-      "durationSec": 79,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261225-11298c564f.mp3",
-        "male": "./audio/clips/male/daily-20261225-11298c564f.mp3"
-      },
-      "updatedAt": "2026-12-25T02:44:49.323995+00:00"
-    },
-    {
-      "id": "daily-20261225-6fe5f4d82b",
-      "topic": "大自然",
-      "title": "洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性",
-      "source": "Mongabay Wildlife",
-      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-      "date": "2026-12-25",
-      "publishedDate": "2026-12-25",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。今天我们要深入聊聊来自Mongabay Wildlife的一篇特别报道：洋红色兰花的发现凸显了坦桑尼亚山区丰富的生物多样性。故事要从研究人员观察到的具体线索说起：植物学家在坦桑尼亚发现了一种新的兰花品种，这种兰花具有洋红色的花朵和单片宽叶，生长在乌宗瓦山脉南部两个山谷的湍急水流喷射区内。没有其他兰花种群，估计总共有大约 1,000 株兰花生长在一些孤立的区域中。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
-      "durationSec": 88,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261225-6fe5f4d82b.mp3",
-        "male": "./audio/clips/male/daily-20261225-6fe5f4d82b.mp3"
-      },
-      "updatedAt": "2026-12-25T02:44:50.829033+00:00"
     },
     {
       "id": "daily-20261225-4e0405e7b4",
@@ -1956,24 +2027,6 @@
       "updatedAt": "2026-12-22T16:00:31.961555+00:00"
     },
     {
-      "id": "daily-20261221-018a55fb9f",
-      "topic": "地理",
-      "title": "南极洲上空形成近50年来最大的臭氧空洞之一",
-      "source": "ScienceDaily Earth & Climate",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "date": "2026-12-21",
-      "publishedDate": "2026-12-21",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，ScienceDaily Earth & Climate报道了一条关于“南极洲上空形成近50年来最大的臭氧空洞之一”的新进展。具体是怎么回事呢？原来，在异常强大且持续的极地涡旋的推动下，南极洲的臭氧空洞已扩大到近半个世纪以来最大的面积之一。然而卫星观测揭示了令人欣慰的消息：臭氧层的长期恢复仍在正常进行。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-      "durationSec": 62,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261221-018a55fb9f.mp3",
-        "male": "./audio/clips/male/daily-20261221-018a55fb9f.mp3"
-      },
-      "updatedAt": "2026-12-21T18:02:15.015943+00:00"
-    },
-    {
       "id": "daily-20261221-e44334c13e",
       "topic": "航天",
       "title": "科学史上的今天（1968年）：阿波罗8号从佛罗里达州肯尼迪航天中心发射升空…",
@@ -1990,24 +2043,6 @@
         "male": "./audio/clips/male/daily-20261221-e44334c13e.mp3"
       },
       "updatedAt": "2026-12-21T18:02:16.385873+00:00"
-    },
-    {
-      "id": "daily-20261221-b0c8cb45f3",
-      "topic": "地理",
-      "title": "随着磷虾渔业的转变，南极海冰的消失重塑了海洋生态系统",
-      "source": "Phys.org Earth",
-      "url": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
-      "date": "2026-12-21",
-      "publishedDate": "2026-12-21",
-      "isToday": false,
-      "lengthCategory": "medium",
-      "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。最近，Phys.org Earth报道了一条关于“随着磷虾渔业的转变，南极海冰的消失重塑了海洋生态系统”的新进展。具体是怎么回事呢？原来，尽管南极洲地处偏远，但由于其对气候和养分流的全球影响，这片冰冷的大陆及其生态系统的发生与日常生活密切相关。它巨大的冰盖和周围的南大洋调节着整个地球的温度，其营养丰富的水域为浮游生物和其他微小生物提供了食物，这些生物构成了全球海洋食物网的基础。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-      "durationSec": 72,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261221-b0c8cb45f3.mp3",
-        "male": "./audio/clips/male/daily-20261221-b0c8cb45f3.mp3"
-      },
-      "updatedAt": "2026-12-21T18:02:17.739568+00:00"
     },
     {
       "id": "daily-20261221-ac9e7a3356",
@@ -2370,24 +2405,6 @@
       "updatedAt": "2026-12-17T15:15:45.514189+00:00"
     },
     {
-      "id": "daily-20261216-5b27956bf3",
-      "topic": "航天",
-      "title": "欧空局为未来航天做出“历史性决定”",
-      "source": "Spaceflight News · SpacePolicyOnline.com",
-      "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
-      "date": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。最近，Spaceflight News · SpacePolicyOnline.com报道了一条关于“欧空局为未来航天做出“历史性决定””的新进展。具体是怎么回事呢？原来，欧洲航天局 23 个成员国今天同意发展自己的能力，将宇航员送入太空并进行其他人类和机器人太空飞行，这是一项“历史性决定”。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？每一次航天任务的突破，都是把不可能变成可能的过程。也许十几年后，热爱科学的你也能参与设计飞向深空的下一代探测器！",
-      "durationSec": 57,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261216-5b27956bf3.mp3",
-        "male": "./audio/clips/male/daily-20261216-5b27956bf3.mp3"
-      },
-      "updatedAt": "2026-12-16T03:49:53.210895+00:00"
-    },
-    {
       "id": "daily-20261216-521a276946",
       "topic": "太空",
       "title": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
@@ -2440,24 +2457,6 @@
         "male": "./audio/clips/male/daily-20261216-a59cc1eebc.mp3"
       },
       "updatedAt": "2026-12-16T19:01:24.799218+00:00"
-    },
-    {
-      "id": "daily-20261215-44556536f3",
-      "topic": "太空",
-      "title": "科学史上的今天（1970年）：苏联航天器金星7号在金星表面着陆，这是航天器…",
-      "source": "维基百科 · 科学史上的今天",
-      "url": "https://en.wikipedia.org/wiki/Venera_7",
-      "date": "2026-12-15",
-      "publishedDate": "2026-12-15",
-      "isToday": false,
-      "lengthCategory": "short",
-      "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。最近，维基百科 · 科学史上的今天报道了一条关于“科学史上的今天（1970年）：苏联航天器金星7号在金星表面着陆，这是航天器…”的新进展。具体是怎么回事呢？原来，金星 7 号是一艘苏联航天器，是金星金星系列探测器的一部分。当它于 1970 年 12 月 15 日降落在金星表面时，它成为第一个在另一个行星上成功软着陆的航天器，也是第一个将数据从那里传输回地球的航天器。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？从太阳系的行星风暴到遥远星系的脉冲信号，每一束穿越太空来到地球的光，都在告诉我们地球家园是多么独特而珍贵。",
-      "durationSec": 68,
-      "audio": {
-        "female": "./audio/clips/female/daily-20261215-44556536f3.mp3",
-        "male": "./audio/clips/male/daily-20261215-44556536f3.mp3"
-      },
-      "updatedAt": "2026-12-15T05:24:43.140586+00:00"
     },
     {
       "id": "daily-20261215-0b8cdfecbc",

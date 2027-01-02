@@ -75,6 +75,38 @@ const ART_TOPICS = {
 
 const BUNDLED_STORIES = [
   {
+    "id": "daily-20270102-a4a07b205c",
+    "topic": "科学",
+    "title": "气候变化如何使向世界上一些最贫困人口提供贷款变得更加复杂",
+    "source": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "medium",
+    "durationSec": 81,
+    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。今天我们要深入聊聊来自Phys.org Earth的一篇特别报道：气候变化如何使向世界上一些最贫困人口提供贷款变得更加复杂。故事要从研究人员观察到的具体线索说起：从更严重的洪水和野火到加剧的热浪和更长时间的干旱，气候变化使人们更难保护家园和谋生。把这条线索放到整个科学的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-a4a07b205c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-a4a07b205c.mp3"
+    }
+  },
+  {
+    "id": "daily-20270102-1c40985d05",
+    "topic": "科学",
+    "title": "科学家发现“永久化学物质”隐藏的弱点",
+    "source": "ScienceDaily Earth & Climate",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 64,
+    "script": "如果把日常习以为常的现象放到放大镜下，你会发现一个好玩的科学问题。最近，ScienceDaily Earth & Climate报道了一条关于“科学家发现“永久化学物质”隐藏的弱点”的新进展。具体是怎么回事呢？原来，科学家们捕捉到了以前难以捉摸的化学反应，揭示了“永久化学物质”如何在极热下分解。这一发现可以找到更有效的方法来破坏 PFAS，同时减少有害副产品、能源消耗和处理成本。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-1c40985d05.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-1c40985d05.mp3"
+    }
+  },
+  {
     "id": "daily-20270101-6ba41e5327",
     "topic": "科学",
     "title": "职业经理人担任 CEO 的企业更可能降低薪水",
@@ -171,35 +203,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261229-26fc75b321",
-    "topic": "科学",
-    "title": "小型研究发现，一些房屋油漆会释放空气中的“永久化学物质”",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。最近，Phys.org Earth报道了一条关于“小型研究发现，一些房屋油漆会释放空气中的“永久化学物质””的新进展。具体是怎么回事呢？原来，即使油漆标有“低 VOC”或“零 VOC”，挥发性有机化合物 (VOC) 也会从干燥的油漆中蒸发到空气中。一些房屋油漆含有 PFAS 和其他氟化化合物，因为这些物质有助于形成光滑或有光泽的饰面。“考虑到油漆在室内环境中的广泛使用，我们开始有兴趣研究这些材料在干燥过程中是否会向空气中释放氟化化合物，”《环境科学与技术》上发表的一项研究的通讯作者 Emanuela Gionfriddo 说。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？你看，无论是大实验还是小观察，只要多问一句“为什么会这样”，平平无奇的生活角落也会变成你的科学实验室。今天听到的小原理，晚上吃饭时可以考考爸爸妈妈哦！",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-26fc75b321.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-26fc75b321.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-f9f85d01fb",
-    "topic": "科学",
-    "title": "科学家发现一种仅存在于一个维度的奇怪形式的磁性",
-    "source": "ScienceDaily Matter & Energy",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
+    "id": "daily-20270102-7571a7caf4",
+    "topic": "航天",
+    "title": "APOD – 2027 年 1 月 1 日：南方夏季天空地图集",
+    "source": "Spaceflight News · NASA",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
     "lengthCategory": "short",
-    "durationSec": 45,
-    "script": "今天我们来聊一个既有趣又可以跟家人一起讨论的科学新发现。根据ScienceDaily Matter & Energy的最新分享，科学家发现一种仅存在于一个维度的奇怪形式的磁性。科学家们在超氧化钠中发现了一种奇怪的量子磁性形式，它仅在一个维度上有效地起作用。当冷却到极低的温度时，随着相邻电子自旋配对，材料似乎进入一种不寻常的非磁性状态。为什么这件事值得我们留意呢？因为它展示了科学领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 52,
+    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据Spaceflight News · NASA的最新分享，APOD – 2027 年 1 月 1 日：南方夏季天空地图集。APOD 科学 APOD APOD – 2027 年 1 月 1 日：今天的 APOD 档案提交内容 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-f9f85d01fb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-f9f85d01fb.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-7571a7caf4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-7571a7caf4.mp3"
     }
   },
   {
@@ -315,19 +331,19 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261223-c0ca51f7e1",
-    "topic": "航天",
-    "title": "国际空间站冷却泵故障，将执行紧急太空行走更换",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86237",
-    "date": "2026-12-23",
-    "publishedDate": "2026-12-23",
+    "id": "daily-20270102-a4d44c972d",
+    "topic": "太空",
+    "title": "科学史上的今天（2004年）：星尘号太空探测器飞越维尔德2号彗星并从其彗发…",
+    "source": "维基百科 · 科学史上的今天",
+    "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
     "lengthCategory": "short",
-    "durationSec": 43,
-    "script": "每一次火箭点火和探测器飞行背后，都藏着航天工程师的巧妙构思。根据Solidot 奇客科学的最新分享，国际空间站冷却泵故障，将执行紧急太空行走更换。国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。为什么这件事值得我们留意呢？因为它展示了航天领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "durationSec": 51,
+    "script": "今天我们的太空望远镜对准了宇宙深处，去看看那里的星辰与行星。根据维基百科 · 科学史上的今天的最新分享，科学史上的今天（2004年）：星尘号太空探测器飞越维尔德2号彗星并从其彗发…。星尘号是美国宇航局于 1999 年 2 月 7 日发射的一个重 385 公斤的机器人太空探测器。它的主要任务是从维尔德 2 号彗星彗发中收集尘埃样本以及宇宙尘埃样本，并将其带回地球进行分析。为什么这件事值得我们留意呢？因为它展示了太空领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261223-c0ca51f7e1.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261223-c0ca51f7e1.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-a4d44c972d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-a4d44c972d.mp3"
     }
   },
   {
@@ -443,19 +459,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261221-ac9e7a3356",
-    "topic": "太空",
-    "title": "APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系",
-    "source": "Spaceflight News · NASA",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-    "date": "2026-12-21",
-    "publishedDate": "2026-12-21",
-    "lengthCategory": "medium",
-    "durationSec": 75,
-    "script": "用空间望远镜看向浩瀚宇宙，远方的星球远比科幻故事还要奇妙。最近，Spaceflight News · NASA报道了一条关于“APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系”的新进展。具体是怎么回事呢？原来，APOD 科学 APOD APOD：2026 年 12 月 21 日 – NGC… 今天的 APOD 存档提交索引 搜索日历 RSS 教育 关于 讨论 APOD 天文学 每日图片 探索宇宙。每天都会展示我们迷人的宇宙的不同图像或照片，以及由专业天文学家撰写的简短说明。NGC 1365：。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？宇宙浩瀚无垠，人类目前读懂的还只是万里星空中的小小一页。保持对夜空的好奇，每次抬头看星星时，你也在和天文学家一起眺望宇宙的历史。",
+    "id": "daily-20270102-e57c730f90",
+    "topic": "AI",
+    "title": "2026 年可能是程序员停止手写代码的第一年",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86317",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 51,
+    "script": "今天我们来看看人工智能实验室里刚刚发生的一件新鲜事。根据Solidot 奇客科学的最新分享，2026 年可能是程序员停止手写代码的第一年。InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261221-ac9e7a3356.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261221-ac9e7a3356.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-e57c730f90.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-e57c730f90.mp3"
+    }
+  },
+  {
+    "id": "daily-20270102-687c9a6a1a",
+    "topic": "AI",
+    "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+    "source": "Solidot 奇客科学",
+    "url": "https://www.solidot.org/story?sid=86315",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "medium",
+    "durationSec": 93,
+    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？最近，Solidot 奇客科学报道了一条关于“美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型”的新进展。具体是怎么回事呢？原来，美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；构建能与前沿闭源模型相媲美的开放权重模型。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-687c9a6a1a.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-687c9a6a1a.mp3"
     }
   },
   {
@@ -552,38 +584,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261230-eb7e259c0b.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261230-eb7e259c0b.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-59b17599b7",
-    "topic": "AI",
-    "title": "OpenSSH 10.7 释出",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86280",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "medium",
-    "durationSec": 86,
-    "script": "人工智能不仅能聊天和画画，科学家正教它学习解决真正的科学难题。最近，Solidot 奇客科学报道了一条关于“OpenSSH 10.7 释出”的新进展。具体是怎么回事呢？原来，OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并新增了对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？人工智能是人类造出的强大助手，但它依然需要人类的好奇心、判断力和责任感来引导。学会提出好问题、核实真证据，才是未来最重要的本领。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-59b17599b7.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-59b17599b7.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-e40fef01eb",
-    "topic": "AI",
-    "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
-    "source": "Solidot 奇客科学",
-    "url": "https://www.solidot.org/story?sid=86278",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "short",
-    "durationSec": 51,
-    "script": "当计算机拥有了向海量数据学习的本领，它会怎样帮人类观察世界呢？根据Solidot 奇客科学的最新分享，微软将 AI 辅助开发的照片应用称之为 VibePhotos。微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。为什么这件事值得我们留意呢？因为它展示了AI领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-e40fef01eb.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-e40fef01eb.mp3"
     }
   },
   {
@@ -843,6 +843,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20270102-5cb0e98379",
+    "topic": "地理",
+    "title": "黑海鲟鱼获得格鲁吉亚河产卵场保护",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 49,
+    "script": "今天我们跟着地理学家的脚步，去探索地球上一个奇特的角落。根据Mongabay Wildlife的最新分享，黑海鲟鱼获得格鲁吉亚河产卵场保护。佐治亚州建立了一个新的自然保护区，以保护该国里奥尼河中极度濒危的鲟鱼物种的产卵和育苗热点。里奥尼管理保护区位于佐治亚州西部萨姆特雷迪亚市，占地 554 公顷（1,369 英亩），于 2026 年 5 月获得议会批准后于 1 月 1 日生效。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-5cb0e98379.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-5cb0e98379.mp3"
+    }
+  },
+  {
+    "id": "daily-20270102-4f8b5d6adb",
+    "topic": "地理",
+    "title": "“我们靠什么生活？”智利小镇居民对稀土开采计划的反应",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 47,
+    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。根据Mongabay Wildlife的最新分享，“我们靠什么生活？”智利小镇居民对稀土开采计划的反应。2026 年 3 月美国与智利右翼总统何塞·安东尼奥·卡斯特达成协议后，智利南部稀土开采热潮重新燃起。该联合声明旨在确定“促进关键矿产供应链弹性和安全的行动”。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-4f8b5d6adb.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-4f8b5d6adb.mp3"
+    }
+  },
+  {
     "id": "daily-20270101-22aed109b6",
     "topic": "地理",
     "title": "重力塑造了海洋世界的海底火山",
@@ -936,38 +968,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261230-6300fce4ee.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261230-6300fce4ee.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-0ef8fb451a",
-    "topic": "地理",
-    "title": "2027 年倒计时：四",
-    "source": "NASA Earth Observatory",
-    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "short",
-    "durationSec": 52,
-    "script": "旋转地球仪，高山、深海、沙漠和季风正在地球表面上演跨越千里的联动。最近，NASA Earth Observatory报道了一条关于“2027 年倒计时：四”的新进展。具体是怎么回事呢？原来，熊河谷急剧弯曲并与支流汇合，类似于犹他州和怀俄明州边界上的数字“4”。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？跨越山海的地理故事告诉我们，哪怕相隔万里，不同大陆的气候与生态也紧紧相连。爱护我们身边的环境，就是在守护整颗蓝色星球。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-0ef8fb451a.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-0ef8fb451a.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-7fffa192ce",
-    "topic": "地理",
-    "title": "海底扩张的初始阶段不一定很热",
-    "source": "Phys.org Earth",
-    "url": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "short",
-    "durationSec": 48,
-    "script": "地图上的每一条海岸线、每一座雪山，都有一段跨越百万年的地理传奇。根据Phys.org Earth的最新分享，海底扩张的初始阶段不一定很热。由日本产业技术研究院的研究人员组成的多机构团队进行了高精度反射地震勘测，并测量了冲绳海槽南部的地壳热流，证明即使岩浆活动有限，海底扩张也可以继续进行。这些发现的详细信息发表在《地球与行星科学进展》杂志上。为什么这件事值得我们留意呢？因为它展示了地理领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-7fffa192ce.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-7fffa192ce.mp3"
     }
   },
   {
@@ -1099,6 +1099,38 @@ const BUNDLED_STORIES = [
     }
   },
   {
+    "id": "daily-20270102-bea238d35c",
+    "topic": "生物",
+    "title": "新研究发现常见细菌会扰乱生物钟的时间",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "medium",
+    "durationSec": 93,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：新研究发现常见细菌会扰乱生物钟的时间。故事要从研究人员观察到的具体线索说起：加州大学圣克鲁斯分校的新研究表明，普通细菌可以与光、黑暗和一天中的时间一起控制我们的生物钟。这项研究将于 1 月 1 日发表在《科学进展》杂志上，报告称可溶性细菌成分直接改变昼夜节律，使哺乳动物细胞的内部时间发生数小时的改变。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-bea238d35c.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-bea238d35c.mp3"
+    }
+  },
+  {
+    "id": "daily-20270102-c4c59c1ad4",
+    "topic": "生物",
+    "title": "新成像技术发现塑​​造大豆根的基因",
+    "source": "Phys.org Biology",
+    "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "medium",
+    "durationSec": 87,
+    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：新成像技术发现塑​​造大豆根的基因。故事要从研究人员观察到的具体线索说起：全球人口正在增长，我们需要食物来支持它。与此同时，极端天气变得越来越频繁，甚至在世界农业地区也增加了发生洪水和干旱的可能性。如果这些问题的解决方案一直在我们脚下发展怎么办。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "audio": {
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-c4c59c1ad4.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-c4c59c1ad4.mp3"
+    }
+  },
+  {
     "id": "daily-20270101-e0507df489",
     "topic": "生物",
     "title": "将植物变成高效的生物工厂",
@@ -1195,35 +1227,35 @@ const BUNDLED_STORIES = [
     }
   },
   {
-    "id": "daily-20261229-ec166945e0",
-    "topic": "生物",
-    "title": "新型生物墨水平衡打印稳定性和细胞动力学",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "medium",
-    "durationSec": 93,
-    "script": "今天我们走进奇妙的生物圈，去认识一位身怀绝技的生命朋友。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：新型生物墨水平衡打印稳定性和细胞动力学。故事要从研究人员观察到的具体线索说起：挤压生物打印提供了一种通过在基于水凝胶的生物墨水中沉积活细胞来构建组织样结构的有前途的方法。然而，一个主要挑战是生物墨水必须具有足够的机械稳定性以保持打印形状，同时在分子水平上保持动态以适应细胞扩散和增殖。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？每一种生物都是历经千万年自然选择留下的生命奇迹。尊重生命、保护生物多样性，不仅是在保护动物和植物，也是在留住大自然最宝贵的智慧库。",
+    "id": "daily-20270102-66d191d28d",
+    "topic": "大自然",
+    "title": "希望的快照：研究人员在 2026 年庆祝的 5 次野生动物目击事件",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 66,
+    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。最近，Mongabay Wildlife报道了一条关于“希望的快照：研究人员在 2026 年庆祝的 5 次野生动物目击事件”的新进展。具体是怎么回事呢？原来，每年，Mongabay 都会报道为保护带来希望的野生动物目击事件：在数十年未曾见过的地方发现一种动物，首次在一个国家记录到一种鸟类，或者过去只记录了几次的物种的成功照片。以下是 Mongabay 的五处罕见野生动物目击事件。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？不用等到去遥远的保护区，窗外的云朵、雨后的泥土和迁徙的候鸟，每天都在上演大自然的纪录片，等着细心的你去发现。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-ec166945e0.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-ec166945e0.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-66d191d28d.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-66d191d28d.mp3"
     }
   },
   {
-    "id": "daily-20261229-f3e1135024",
-    "topic": "生物",
-    "title": "开放式全球声音库捕捉 53 种蚊子的嗡嗡声",
-    "source": "Phys.org Biology",
-    "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "medium",
-    "durationSec": 98,
-    "script": "生命世界远比我们想象的更聪明，每一种生物身体里都藏着精妙的科学密码。今天我们要深入聊聊来自Phys.org Biology的一篇特别报道：开放式全球声音库捕捉 53 种蚊子的嗡嗡声。故事要从研究人员观察到的具体线索说起：蚊媒疾病给人类和动物健康带来极其沉重的负担。近年来，已经开发了多种监测蚊子媒介的技术，包括用于检测蚊子并识别其物种的基于深度学习的技术。这些技术可以使用照片（整个蚊子或其翅膀的照片），或者有趣的是，可以使用声音。然而，人工智能模型需要大型数据库来进行训练和验证。把这条线索放到整个生物的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？从深海到森林，生命总能找到令人惊叹的出路。去公园或郊外时，带着安静和礼貌去观察小生物，你会发现一个热闹非凡的微观世界。",
+    "id": "daily-20270102-d1ccc45120",
+    "topic": "大自然",
+    "title": "从郁金香到巨型睡莲：2026 年受威胁植物的四个故事",
+    "source": "Mongabay Wildlife",
+    "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+    "date": "2027-01-02",
+    "publishedDate": "2027-01-02",
+    "lengthCategory": "short",
+    "durationSec": 63,
+    "script": "今天的大自然探索，带大家去看看地球生态圈里的一场奇妙变化。最近，Mongabay Wildlife报道了一条关于“从郁金香到巨型睡莲：2026 年受威胁植物的四个故事”的新进展。具体是怎么回事呢？原来，植物产生我们呼吸的氧气。它们是我们食物链的基础。其中许多也受到威胁并迅速消失。2026 年，Mongabay 报道了全球数个此类濒危植物，以及人们正在采取哪些措施来帮助它们。看到这样的发现，研究团队并没有只停留在表面现象上，而是进一步追问背后的原理：这个现象需要满足什么样的条件？如果换一个环境，结果还会一样吗？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
     "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-f3e1135024.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-f3e1135024.mp3"
+      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20270102-d1ccc45120.mp3",
+      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20270102-d1ccc45120.mp3"
     }
   },
   {
@@ -1320,38 +1352,6 @@ const BUNDLED_STORIES = [
     "audio": {
       "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261230-595448dd49.mp3",
       "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261230-595448dd49.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-69a5c8dd06",
-    "topic": "大自然",
-    "title": "卢旺达和坦桑尼亚的研究开发了一种“更公平”的树木计数方法",
-    "source": "Mongabay Wildlife",
-    "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "short",
-    "durationSec": 54,
-    "script": "只要停下脚步仔细倾听和观察，森林、海洋和天空就会给你讲一段动人的自然故事。根据Mongabay Wildlife的最新分享，卢旺达和坦桑尼亚的研究开发了一种“更公平”的树木计数方法。邻国卢旺达和坦桑尼亚与上面的情况截然不同：较小的卢旺达多山，人口稠密，布满小农场；坦桑尼亚面积更大、地势平坦，拥有茂密的林地和广阔的稀树草原。尽管存在这些差异，但这两个国家有一个共同的目标：两国都在努力增加境内树木的数量，以便。为什么这件事值得我们留意呢？因为它展示了大自然领域里一个正在发生的具体变化，让我们看到科学家和研究者是如何一步步用真实数据解开谜题的。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-69a5c8dd06.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-69a5c8dd06.mp3"
-    }
-  },
-  {
-    "id": "daily-20261229-c1affd856d",
-    "topic": "大自然",
-    "title": "美国东北部准备迎接另一场强大的冬季风暴",
-    "source": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29",
-    "publishedDate": "2026-12-29",
-    "lengthCategory": "medium",
-    "durationSec": 81,
-    "script": "大自然是最神奇的设计师，风、雨、雷电和万物生灵每时每刻都在默契配合。今天我们要深入聊聊来自BBC Science & Environment的一篇特别报道：美国东北部准备迎接另一场强大的冬季风暴。故事要从研究人员观察到的具体线索说起：在强烈的东北风暴席卷该地区之前，包括纽约、费城和华盛顿在内的主要城市都处于洪水监视之下。把这条线索放到整个大自然的大地图里来看，你会发现科学研究从来不是一蹴而就的。在得出结论之前，科研人员往往要先设计对照实验或者长期观测方案，把可能干扰结果的因素一个个排除掉，还要把测量数据公开出来，请世界各地的同行一起检验。对于我们十岁左右的小读者来说，理解这条新发现最好的办法，就是先抓住它最核心的那个变化：它到底解决了什么旧难题，或者推翻了哪一个过去的猜想？大自然里的每一滴雨、每一只鸟、每一棵树都处在微妙的平衡之中。当我们学会像生态学家一样思考，就会更加懂得如何与自然温柔相处。",
-    "audio": {
-      "female": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/female/daily-20261229-c1affd856d.mp3",
-      "male": "https://jiewusupelec-ctrl.github.io/curiohub/audio/clips/male/daily-20261229-c1affd856d.mp3"
     }
   },
   {
